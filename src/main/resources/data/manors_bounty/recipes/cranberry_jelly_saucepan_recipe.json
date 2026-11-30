@@ -1,0 +1,30 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "tag": "forge:fruits/cranberry"
+    },
+    {
+      "tag": "forge:fruits/cranberry"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:cranberry_jelly"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_swamp",
+  "features": "manors_bounty:wild_rice_crop",
+  "step": "vegetal_decoration"
+}

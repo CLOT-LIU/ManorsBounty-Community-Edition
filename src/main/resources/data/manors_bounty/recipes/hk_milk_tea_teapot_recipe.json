@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:black_tea_leaves"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:hk_milk_tea"
+  }
+}

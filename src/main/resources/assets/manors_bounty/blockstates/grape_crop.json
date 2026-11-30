@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "blockstate=0": {
+      "model": "manors_bounty:block/grape_crop"
+    },
+    "blockstate=1": {
+      "model": "manors_bounty:block/grape_crop_state_blockstate_0"
+    },
+    "blockstate=2": {
+      "model": "manors_bounty:block/grape_crop_state_blockstate_1"
+    },
+    "blockstate=3": {
+      "model": "manors_bounty:block/grape_crop_state_blockstate_2"
+    }
+  }
+}

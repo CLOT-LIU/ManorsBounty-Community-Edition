@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:brown_sugar"
+    },
+    {
+      "item": "manors_bounty:cinnamon_powder"
+    },
+    {
+      "item": "manors_bounty:cream_cheese"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:cinnamon_roll"
+  },
+  "temperature": 200
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/beer",
+  "textures": {
+    "all": "manors_bounty:block/beer_block",
+    "particle": "manors_bounty:block/beer_block",
+    "0": "manors_bounty:block/beer_block"
+  },
+  "render_type": "cutout"
+}

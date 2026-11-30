@@ -1,0 +1,36 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:reactive_glaze_mug",
+    {
+      "id": "#manors_bounty:ice_cream_and_cone",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_bowl",
+      "required": false
+    },
+    "manors_bounty:deformed_wine_bottle",
+    {
+      "id": "#manors_bounty:can_place_glasses",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_mugs",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:glass_of_wine",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:buckets",
+      "required": false
+    },
+    "manors_bounty:deformed_glass_bottle",
+    {
+      "id": "#manors_bounty:wine",
+      "required": false
+    }
+  ]
+}

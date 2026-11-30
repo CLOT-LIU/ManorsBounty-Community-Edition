@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:nut_level_5",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:nut_level_6",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:nut_level_1",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:nut_level_2",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:nut_level_3",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:nut_level_4",
+      "required": false
+    }
+  ]
+}

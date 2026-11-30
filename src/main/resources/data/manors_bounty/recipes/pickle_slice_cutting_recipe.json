@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:pickle"
+  },
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:pickle_slice"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

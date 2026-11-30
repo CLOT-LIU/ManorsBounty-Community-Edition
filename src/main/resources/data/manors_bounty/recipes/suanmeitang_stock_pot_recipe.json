@@ -1,0 +1,33 @@
+{
+  "type": "manors_bounty_machine:stock_pot",
+  "container": {
+    "item": "manors_bounty:fruitwood_bowl"
+  },
+  "cookingTime": 200,
+  "mainInput": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:umeboshi"
+    },
+    {
+      "item": "manors_bounty:dried_hawthorn"
+    },
+    {
+      "item": "manors_bounty:dried_hawthorn"
+    },
+    {
+      "item": "minecraft:sugar_cane"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:suanmeitang"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:espresso_con_panna"
+    },
+    {
+      "item": "manors_bounty:pumpkin_slice"
+    },
+    {
+      "item": "manors_bounty:cinnamon"
+    },
+    {
+      "item": "manors_bounty:nutmeg_powder"
+    },
+    {
+      "item": "manors_bounty:clove"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:pumpkin_spice_latte"
+  }
+}

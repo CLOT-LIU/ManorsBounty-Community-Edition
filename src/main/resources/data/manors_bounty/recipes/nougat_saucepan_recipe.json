@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:marshmallow"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "tag": "forge:edible_nuts"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:nougat"
+  }
+}

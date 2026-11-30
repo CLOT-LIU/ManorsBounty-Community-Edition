@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:cooked_rice"
+  },
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:mochi"
+  },
+  "tool": {
+    "tag": "forge:tools/rolling_pins"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:sandwich_bread_slice"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:kiwifruit_slice"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "item": "manors_bounty:orange_segment"
+    },
+    {
+      "item": "manors_bounty:sandwich_bread_slice"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:fruit_sandwich"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

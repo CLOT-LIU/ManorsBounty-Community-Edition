@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:fruits/black_olive",
+      "required": false
+    },
+    {
+      "id": "#forge:fruits/green_olive",
+      "required": false
+    }
+  ]
+}

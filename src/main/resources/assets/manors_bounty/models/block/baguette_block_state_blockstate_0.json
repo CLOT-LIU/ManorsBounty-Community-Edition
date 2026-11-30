@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/baguette_2",
+  "textures": {
+    "all": "manors_bounty:block/baguette_block",
+    "particle": "manors_bounty:block/baguette_block",
+    "0": "manors_bounty:block/baguette_block"
+  },
+  "render_type": "cutout"
+}

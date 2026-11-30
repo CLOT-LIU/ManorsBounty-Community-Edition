@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "ded"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:paper"
+    },
+    "b": {
+      "item": "minecraft:sugar"
+    },
+    "c": {
+      "item": "minecraft:magma_cream"
+    },
+    "d": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "e": {
+      "item": "minecraft:dragon_breath"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:coca_cola",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:all_fruits",
+      "required": false
+    }
+  ]
+}

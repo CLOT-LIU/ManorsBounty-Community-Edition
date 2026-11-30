@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:wheat"
+    },
+    "b": {
+      "tag": "forge:fruits/cranberry"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:cranberry_cookie",
+    "count": 2
+  }
+}

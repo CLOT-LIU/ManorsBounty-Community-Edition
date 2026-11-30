@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:donut/fried",
+      "required": false
+    },
+    "manors_bounty:fried_chicken",
+    "manors_bounty:fried_porkchop",
+    "manors_bounty:fried_tempura",
+    "manors_bounty:fried_drumstick",
+    "manors_bounty:fried_abalone",
+    "manors_bounty:durian_crisp",
+    "manors_bounty:fried_banana",
+    "manors_bounty:karaage",
+    "manors_bounty:fries",
+    "manors_bounty:nori",
+    "manors_bounty:fried_fish",
+    "manors_bounty:tostada_shell",
+    "manors_bounty:you_tiao",
+    "manors_bounty:pineapple_pies",
+    "manors_bounty:fried_steak",
+    "manors_bounty:senbei"
+  ]
+}

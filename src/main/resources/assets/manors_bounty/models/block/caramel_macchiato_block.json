@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/caramel_macchiato",
+  "textures": {
+    "all": "manors_bounty:block/caramel_macchiato_block",
+    "particle": "manors_bounty:block/caramel_macchiato_block",
+    "2": "manors_bounty:block/caramel_macchiato_block"
+  },
+  "render_type": "cutout_mipped"
+}

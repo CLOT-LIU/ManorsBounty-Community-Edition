@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "tag": "forge:fruits/pomelo"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 4,
+    "item": "manors_bounty:buntan_ame"
+  }
+}

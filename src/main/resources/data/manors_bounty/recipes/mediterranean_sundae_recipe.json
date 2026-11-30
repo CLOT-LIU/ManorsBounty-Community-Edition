@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ddd",
+    " e "
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/grape"
+    },
+    "b": {
+      "tag": "forge:fruits/cherry"
+    },
+    "c": {
+      "item": "manors_bounty:fig_slice"
+    },
+    "d": {
+      "item": "manors_bounty:scoop_of_chocolate_ice_cream"
+    },
+    "e": {
+      "item": "manors_bounty:deformed_glass_bottle"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:mediterranean_sundae",
+    "count": 1
+  }
+}

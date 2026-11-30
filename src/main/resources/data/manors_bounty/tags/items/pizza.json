@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:vanilla_pizza",
+    "manors_bounty:cheesy_mushroom_bacon_pizza",
+    "manors_bounty:supreme_pizza",
+    "manors_bounty:hawaiian_pizza",
+    "manors_bounty:seafood_pizza",
+    "manors_bounty:pepperoni_pizza",
+    "manors_bounty:durian_pizza"
+  ]
+}

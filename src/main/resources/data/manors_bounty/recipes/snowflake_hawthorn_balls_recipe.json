@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:sugar"
+    },
+    "b": {
+      "item": "manors_bounty:hawthorn"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:snowflake_hawthorn_balls",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:cherries_cookie",
+    "manors_bounty:checkerboard_cookie",
+    "manors_bounty:lemon_cookie",
+    "manors_bounty:rainbow_cookie",
+    "manors_bounty:matcha_cookie",
+    "minecraft:cookie",
+    "manors_bounty:butter_cookie",
+    "manors_bounty:blueberry_cookie",
+    "manors_bounty:cranberry_cookie"
+  ]
+}

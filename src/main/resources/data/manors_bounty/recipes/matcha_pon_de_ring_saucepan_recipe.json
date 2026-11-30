@@ -1,0 +1,24 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:matcha_powder"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:pon_de_ring"
+    },
+    {
+      "item": "manors_bounty:ganache"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:matcha_pon_de_ring"
+  }
+}

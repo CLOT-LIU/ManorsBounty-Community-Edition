@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:wrapped_candy",
+    {
+      "id": "#manors_bounty:chocolate_chips",
+      "required": false
+    },
+    "manors_bounty:licorice_candy",
+    "manors_bounty:tanghulu",
+    "manors_bounty:marshmallow_skewer",
+    "manors_bounty:campfire_marshmallow",
+    "manors_bounty:candy_corn",
+    "manors_bounty:ringo_ame",
+    "manors_bounty:magic_rock_candy",
+    "manors_bounty:snowflake_hawthorn_balls",
+    "manors_bounty:buntan_ame",
+    "manors_bounty:eyeball_jelly",
+    "manors_bounty:taffy_apple",
+    "manors_bounty:marshmallow",
+    {
+      "id": "#forge:bar_of_chocolate",
+      "required": false
+    },
+    "manors_bounty:gummy_worm"
+  ]
+}

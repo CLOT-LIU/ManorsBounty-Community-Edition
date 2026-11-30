@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bab",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:hawthorn_tree_planks"
+    },
+    "b": {
+      "item": "manors_bounty:hawthorn_tree_trapdoor"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:hawthorn_tree_cabinet",
+    "count": 1
+  }
+}

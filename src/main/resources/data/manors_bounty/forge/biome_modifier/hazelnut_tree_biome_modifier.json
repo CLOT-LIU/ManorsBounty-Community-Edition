@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "birch_forest",
+    "old_growth_birch_forest"
+  ],
+  "features": "manors_bounty:hazelnut_tree",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "mainInput": [
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:cocoa_powder"
+  },
+  "outgrowth": {
+    "count": 1,
+    "item": "manors_bounty:cocoa_butter"
+  },
+  "outgrowthChance": 1.0
+}

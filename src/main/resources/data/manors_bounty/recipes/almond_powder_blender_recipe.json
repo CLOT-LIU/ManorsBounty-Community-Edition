@@ -1,0 +1,18 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "mainInput": [
+    {
+      "item": "manors_bounty:cooked_almond"
+    },
+    {
+      "item": "manors_bounty:cooked_almond"
+    },
+    {
+      "item": "manors_bounty:cooked_almond"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:almond_powder"
+  }
+}

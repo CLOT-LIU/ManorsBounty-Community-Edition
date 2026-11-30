@@ -1,0 +1,36 @@
+{
+  "type": "manors_bounty_machine:stock_pot",
+  "container": {
+    "item": "manors_bounty:marble_bowl"
+  },
+  "cookingTime": 200,
+  "mainInput": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:dragon_fruit_cactus_flower"
+    },
+    {
+      "item": "manors_bounty:pear_slice"
+    },
+    {
+      "item": "manors_bounty:pear_slice"
+    },
+    {
+      "tag": "forge:fruits/fig"
+    },
+    {
+      "item": "manors_bounty:apricot_kernel"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:canton_bloom_soup"
+  }
+}

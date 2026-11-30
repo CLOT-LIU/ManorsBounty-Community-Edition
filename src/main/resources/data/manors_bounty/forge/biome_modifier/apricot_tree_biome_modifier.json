@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cherry_grove",
+  "features": "manors_bounty:apricot_tree",
+  "step": "vegetal_decoration"
+}

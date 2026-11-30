@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghg"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:pickle_slice"
+    },
+    "b": {
+      "item": "manors_bounty:grenadine"
+    },
+    "c": {
+      "item": "manors_bounty:fries"
+    },
+    "d": {
+      "item": "manors_bounty:yogurt"
+    },
+    "e": {
+      "tag": "forge:cooked_mutton"
+    },
+    "f": {
+      "item": "manors_bounty:tomato_slice"
+    },
+    "g": {
+      "tag": "manors_bounty:bell_pepper_slices"
+    },
+    "h": {
+      "item": "manors_bounty:naan"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:shawarma",
+    "count": 1
+  }
+}

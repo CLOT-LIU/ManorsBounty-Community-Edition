@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sniffer_egg",
+    "minecraft:turtle_egg",
+    "minecraft:egg"
+  ]
+}

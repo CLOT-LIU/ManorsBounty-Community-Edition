@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:pearl_rock_block"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:pearl_rock",
+    "count": 9
+  }
+}

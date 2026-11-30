@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "blockstate=0": {
+      "model": "manors_bounty:custom/banana_tree_bunch_particle"
+    },
+    "blockstate=1": {
+      "model": "manors_bounty:block/banana_tree_bunch_blockstate_0"
+    },
+    "blockstate=2": {
+      "model": "manors_bounty:block/banana_tree_bunch_blockstate_1"
+    }
+  }
+}

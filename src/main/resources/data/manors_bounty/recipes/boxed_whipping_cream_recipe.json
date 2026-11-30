@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:boxed_whipping_cream",
+    "count": 1
+  }
+}

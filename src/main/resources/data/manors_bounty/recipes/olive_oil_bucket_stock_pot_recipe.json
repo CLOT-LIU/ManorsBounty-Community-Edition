@@ -1,0 +1,36 @@
+{
+  "type": "manors_bounty_machine:stock_pot",
+  "container": {
+    "item": "minecraft:bucket"
+  },
+  "cookingTime": 200,
+  "mainInput": [
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    },
+    {
+      "item": "manors_bounty:olive_fruit"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:olive_oil_bucket"
+  }
+}

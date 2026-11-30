@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:sumeshi"
+    },
+    {
+      "item": "manors_bounty:tropical_fish_slice"
+    },
+    {
+      "item": "manors_bounty:nori"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:tekka_maki"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

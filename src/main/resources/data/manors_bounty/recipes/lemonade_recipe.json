@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:lemonade",
+    "count": 1
+  }
+}

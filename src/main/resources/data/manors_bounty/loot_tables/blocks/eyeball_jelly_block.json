@@ -1,0 +1,106 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "name": "pool1",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:eyeball_jelly",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:eyeball_jelly_block",
+              "properties": {
+                "blockstate": 0
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pool2",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:eyeball_jelly",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:eyeball_jelly_block",
+              "properties": {
+                "blockstate": 1
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pool3",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:eyeball_jelly",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:eyeball_jelly_block",
+              "properties": {
+                "blockstate": 2
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pool4",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:eyeball_jelly",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:eyeball_jelly_block",
+              "properties": {
+                "blockstate": 3
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "manors_bounty:blocks/eyeball_jelly_block"
+}

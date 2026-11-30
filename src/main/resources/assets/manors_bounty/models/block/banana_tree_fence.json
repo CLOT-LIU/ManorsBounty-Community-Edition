@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_side",
+  "textures": {
+    "texture": "manors_bounty:block/bananatree_planks",
+    "particle": "manors_bounty:block/bananatree_planks"
+  },
+  "render_type": "solid"
+}

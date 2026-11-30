@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:passion_fruit_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:pineapple_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:banana_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:mango_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:coconut_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:starfruit_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:dragon_fruit_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:durian_foods",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:orange_leaves",
+    "manors_bounty:chestnut_leaves",
+    "manors_bounty:peach_leaves",
+    "manors_bounty:cashew_leaves",
+    "manors_bounty:pistachio_leaves",
+    "manors_bounty:coconut_tree_leaves",
+    "manors_bounty:olive_tree_leaves",
+    {
+      "id": "#manors_bounty:leaves",
+      "required": false
+    },
+    "manors_bounty:scots_pine_leaves",
+    "manors_bounty:apple_leaves",
+    "manors_bounty:lemon_leaves",
+    "manors_bounty:hazelnut_leaves",
+    "manors_bounty:holly_tree_leaves",
+    "manors_bounty:durian_tree_leaves",
+    "manors_bounty:cherries_tree_leaves",
+    "manors_bounty:walpecan_leaves",
+    "manors_bounty:starfruit_tree_leaves",
+    "manors_bounty:myriclave_tree_leaves",
+    "manors_bounty:cinnise_tree_leaves",
+    "manors_bounty:almond_leaves",
+    "manors_bounty:pear_leaves",
+    "manors_bounty:alpine_tree_leaves"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "blockstate=0": {
+      "model": "manors_bounty:custom/supreme_pizza_particle"
+    },
+    "blockstate=1": {
+      "model": "manors_bounty:block/supreme_pizza_blockstate_0"
+    },
+    "blockstate=2": {
+      "model": "manors_bounty:block/supreme_pizza_blockstate_1"
+    },
+    "blockstate=3": {
+      "model": "manors_bounty:block/supreme_pizza_blockstate_2"
+    }
+  }
+}

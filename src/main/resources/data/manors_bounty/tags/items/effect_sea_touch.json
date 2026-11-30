@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:grape_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:fig_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:olive_fruit_foods",
+      "required": false
+    }
+  ]
+}

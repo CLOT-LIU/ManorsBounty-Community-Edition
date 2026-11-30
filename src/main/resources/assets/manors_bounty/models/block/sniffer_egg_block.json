@@ -1,0 +1,14 @@
+{
+  "parent": "manors_bounty:custom/sniffer_egg_block",
+  "textures": {
+    "all": "minecraft:block/sniffer_egg_not_cracked_north",
+    "particle": "minecraft:block/sniffer_egg_not_cracked_north",
+    "east": "minecraft:block/sniffer_egg_not_cracked_east",
+    "top": "minecraft:block/sniffer_egg_not_cracked_top",
+    "south": "minecraft:block/sniffer_egg_not_cracked_south",
+    "bottom": "minecraft:block/sniffer_egg_not_cracked_bottom",
+    "north": "minecraft:block/sniffer_egg_not_cracked_north",
+    "west": "minecraft:block/sniffer_egg_not_cracked_west"
+  },
+  "render_type": "solid"
+}

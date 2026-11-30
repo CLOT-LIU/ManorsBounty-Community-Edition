@@ -1,0 +1,67 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+!.idea/runConfigurations/
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+run-data
+
+# build-time patched addon jar (generated from JitPack, see build.gradle)
+patched-libs
+
+# local gradle distribution (wrapper will use it locally, no need to upload)
+gradle-8.8
+
+# logs
+*.log
+
+# editor workspace
+.vscode
+
+# system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# backup/temp files
+*.bak
+*.tmp
+*.orig
+local.properties
+
+# Files from Forge MDK
+forge*changelog.txt
+
+# JVM / game crash artifacts
+*.hprof
+hs_err_pid*
+replay_pid*
+crash-reports/
+
+# eclipse annotation processing
+.factorypath
+
+# root-level logs
+logs/
+
+# archives
+*.zip
+*.7z
+*.rar

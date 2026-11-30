@@ -1,0 +1,14 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:fruits/grape"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:raisins"
+  },
+  "temperature": 150
+}

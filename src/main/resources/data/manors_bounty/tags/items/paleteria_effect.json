@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:scoop_of_ice_cream",
+      "required": false
+    },
+    "manors_bounty:sweet_berry_cake_slice",
+    "manors_bounty:goofy_goober_sundae",
+    "manors_bounty:halloween_parfait",
+    "manors_bounty:affogato",
+    "manors_bounty:banana_shake",
+    "manors_bounty:pudding_a_la_mode",
+    {
+      "id": "#manors_bounty:paleteria",
+      "required": false
+    },
+    "manors_bounty:coffee_jelly",
+    "manors_bounty:grimace_shake",
+    "manors_bounty:mediterranean_sundae",
+    "manors_bounty:avocado_shake",
+    "manors_bounty:banana_split",
+    "manors_bounty:melon_soda",
+    "manors_bounty:sweet_berry_cake",
+    "manors_bounty:strawberry_shake"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:banana_tree_stalk",
+    "manors_bounty:stripped_coconut_tree_log",
+    "manors_bounty:hawthorn_tree_log",
+    {
+      "id": "#manors_bounty:holly_tree_logs",
+      "required": false
+    },
+    "manors_bounty:scots_pine_log",
+    "manors_bounty:stripped_alpine_tree_log",
+    "manors_bounty:olive_tree_log",
+    "manors_bounty:durian_tree_log",
+    "manors_bounty:stripped_hawthorn_tree_log",
+    "manors_bounty:stripped_starfruit_tree_log",
+    "manors_bounty:stripped_banana_tree_stalk",
+    "manors_bounty:coconut_tree_log",
+    "manors_bounty:starfruit_tree_log",
+    "manors_bounty:mango_tree_log",
+    "manors_bounty:stripped_avocado_tree_log",
+    "manors_bounty:avocado_tree_log",
+    "manors_bounty:pomegranate_tree_log",
+    "manors_bounty:stripped_olive_tree_log",
+    "manors_bounty:stripped_hawthorn_tree_wood",
+    "manors_bounty:stripped_rosaceae_tree_log",
+    {
+      "id": "#manors_bounty:nut_tree_logs",
+      "required": false
+    },
+    "manors_bounty:stripped_scots_pine_log",
+    "manors_bounty:fig_tree_log",
+    "manors_bounty:stripped_kiwifruit_tree_log",
+    "manors_bounty:stripped_pomegranate_tree_log",
+    {
+      "id": "#manors_bounty:myriclave_tree_logs",
+      "required": false
+    },
+    "manors_bounty:alpine_tree_log",
+    "manors_bounty:rutaceae_tree_log",
+    "manors_bounty:stripped_mango_tree_log",
+    "manors_bounty:cherries_tree_log",
+    "manors_bounty:stripped_rutaceae_tree_log",
+    {
+      "id": "#manors_bounty:cinnise_tree_logs",
+      "required": false
+    },
+    "manors_bounty:stripped_fig_tree_log",
+    "manors_bounty:kiwifruit_tree_log",
+    "manors_bounty:stripped_cherries_tree_log",
+    "manors_bounty:rosaceae_tree_log",
+    "manors_bounty:stripped_durian_tree_log",
+    "manors_bounty:hawthorn_tree_wood"
+  ]
+}

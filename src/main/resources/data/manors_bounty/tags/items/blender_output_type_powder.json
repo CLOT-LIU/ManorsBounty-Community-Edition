@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:cocoa_powder",
+    "manors_bounty:corn_flour",
+    "manors_bounty:nutmeg_powder",
+    "manors_bounty:apricot_kernel_powder",
+    "manors_bounty:flour",
+    "manors_bounty:coffee_powder",
+    "manors_bounty:matcha_powder",
+    "manors_bounty:jalapeno_powder"
+  ]
+}

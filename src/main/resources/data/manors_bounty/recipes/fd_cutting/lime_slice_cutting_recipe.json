@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:lime"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:lime_slice",
+      "count": 3
+    },
+    {
+      "item": "manors_bounty:lemon_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

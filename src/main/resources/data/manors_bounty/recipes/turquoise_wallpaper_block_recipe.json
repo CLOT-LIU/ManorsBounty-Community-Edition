@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "tag": "manors_bounty:wallpaper_block"
+    },
+    "b": {
+      "item": "manors_bounty:turquoise_dye"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:turquoise_wallpaper_block",
+    "count": 8
+  }
+}

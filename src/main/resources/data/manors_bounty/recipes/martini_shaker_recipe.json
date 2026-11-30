@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:glass_of_gin"
+    },
+    {
+      "item": "manors_bounty:glass_of_absinthe"
+    },
+    {
+      "item": "manors_bounty:stuffed_olive"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:martini"
+  }
+}

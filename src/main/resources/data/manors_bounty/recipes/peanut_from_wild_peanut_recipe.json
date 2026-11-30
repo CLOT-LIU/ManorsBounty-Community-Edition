@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:wild_peanut"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:peanut",
+    "count": 3
+  }
+}

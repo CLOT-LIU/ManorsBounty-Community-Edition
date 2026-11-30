@@ -1,0 +1,30 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "minecraft:stick"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:green_apple"
+    },
+    {
+      "item": "manors_bounty:coconut_sugar_caramel"
+    },
+    {
+      "item": "manors_bounty:coconut_sugar_caramel"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "tag": "forge:edible_nuts"
+    },
+    {
+      "item": "manors_bounty:rainbow_chocolate_candies"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:taffy_apple"
+  }
+}

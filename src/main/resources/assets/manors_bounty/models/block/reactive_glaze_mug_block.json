@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/reactive_glaze_mug",
+  "textures": {
+    "all": "manors_bounty:block/reactive_glaze_mug_block",
+    "particle": "manors_bounty:block/reactive_glaze_mug_block",
+    "0": "manors_bounty:block/reactive_glaze_mug_block"
+  },
+  "render_type": "solid"
+}

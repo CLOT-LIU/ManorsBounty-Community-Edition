@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:kombucha",
+    "manors_bounty:green_tea",
+    "manors_bounty:black_tea",
+    "manors_bounty:earl_grey_tea",
+    "manors_bounty:bubble_tea",
+    "manors_bounty:suutei_tsai",
+    "manors_bounty:fruit_flavored_kombucha",
+    "manors_bounty:yuenyeung",
+    "manors_bounty:boxed_lemon_tea",
+    "manors_bounty:saffron_tea",
+    "manors_bounty:nata_de_coco_milk_tea",
+    "manors_bounty:thai_tea",
+    "manors_bounty:russian_tea",
+    "manors_bounty:po_cha",
+    "manors_bounty:jasmine_tea",
+    "manors_bounty:floral_kombucha",
+    "manors_bounty:hk_milk_tea",
+    "manors_bounty:matcha"
+  ]
+}

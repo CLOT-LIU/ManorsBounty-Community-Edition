@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:slow_fry",
+  "input": {
+    "item": "manors_bounty:raw_chicken_breast"
+  },
+  "output": {
+    "item": "manors_bounty:karaage"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "cookingTime": 600,
+  "input": [
+    {
+      "item": "manors_bounty:tarako"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    },
+    {
+      "item": "manors_bounty:jalapeno_powder"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:mentaiko"
+  }
+}

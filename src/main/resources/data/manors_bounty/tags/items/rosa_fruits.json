@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:ume",
+    "manors_bounty:plum",
+    "manors_bounty:peach",
+    "manors_bounty:apricot",
+    "manors_bounty:pear",
+    "manors_bounty:green_apple",
+    "minecraft:apple"
+  ]
+}

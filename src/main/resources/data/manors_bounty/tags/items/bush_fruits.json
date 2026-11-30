@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:blackcurrant",
+    "manors_bounty:cranberry",
+    "manors_bounty:gooseberry",
+    "manors_bounty:blueberry",
+    "manors_bounty:pineberry",
+    "manors_bounty:raspberry",
+    "manors_bounty:strawberry",
+    "manors_bounty:blackberry"
+  ]
+}

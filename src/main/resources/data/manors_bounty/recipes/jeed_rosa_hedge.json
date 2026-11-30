@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:rosa_hedge",
+  "providers": [
+    { "tag": "manors_bounty:effect_rosa_hedge" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:wrapped_candy",
+    "minecraft:green_dye",
+    "minecraft:red_dye",
+    "minecraft:white_dye",
+    "minecraft:blue_dye",
+    "minecraft:yellow_dye",
+    "minecraft:clock",
+    "minecraft:black_dye"
+  ]
+}

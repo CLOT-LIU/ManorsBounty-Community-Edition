@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:chorus_fruit_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:blackcurrant_foods",
+      "required": false
+    }
+  ]
+}

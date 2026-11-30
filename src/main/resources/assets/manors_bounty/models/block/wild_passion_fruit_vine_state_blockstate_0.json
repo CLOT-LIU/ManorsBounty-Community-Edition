@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "manors_bounty:block/wild_passion_fruit_vine",
+    "particle": "manors_bounty:block/wild_passion_fruit_vine_bottom"
+  },
+  "render_type": "cutout_mipped"
+}

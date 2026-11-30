@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghg"
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/strawberry"
+    },
+    "b": {
+      "item": "manors_bounty:kiwifruit_slice"
+    },
+    "c": {
+      "item": "manors_bounty:hamimelon_slice"
+    },
+    "d": {
+      "item": "manors_bounty:scoop_of_ice_cream"
+    },
+    "e": {
+      "tag": "forge:fruits/cherry"
+    },
+    "f": {
+      "item": "manors_bounty:apple_slice"
+    },
+    "g": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "h": {
+      "item": "manors_bounty:pudding"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:pudding_a_la_mode",
+    "count": 1
+  }
+}

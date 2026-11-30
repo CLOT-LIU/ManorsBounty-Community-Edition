@@ -1,0 +1,57 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_normalfoods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:pizza",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_bowl",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_wine",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_glass_of_wine",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_helloween_blocks",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_musk",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_glasses",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_mugs",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_pie",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_cakes",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_fruits",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:stem_fruits",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:mediterranean_fruits",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:tropical_fruits",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:bush_fruits",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:tree_fruits",
+      "required": false
+    }
+  ]
+}

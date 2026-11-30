@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/durian_leaves_e",
+  "textures": {
+    "all": "manors_bounty:block/durian_leaves_fruit",
+    "particle": "manors_bounty:block/durian_leaves_c",
+    "4": "manors_bounty:block/durian_leaves_fruit"
+  },
+  "render_type": "cutout_mipped"
+}

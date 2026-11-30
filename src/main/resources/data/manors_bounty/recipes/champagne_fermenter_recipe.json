@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 1200,
+  "input": [
+    {
+      "item": "manors_bounty:white_wine"
+    },
+    {
+      "item": "minecraft:dragon_breath"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:champagne"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "manors_bounty:custom/turtle_egg_block",
+  "textures": {
+    "all": "minecraft:block/turtle_egg",
+    "particle": "minecraft:block/turtle_egg"
+  },
+  "render_type": "solid"
+}

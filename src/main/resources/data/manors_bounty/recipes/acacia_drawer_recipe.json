@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:acacia_planks"
+    },
+    "b": {
+      "item": "minecraft:acacia_trapdoor"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:acacia_drawer",
+    "count": 1
+  }
+}

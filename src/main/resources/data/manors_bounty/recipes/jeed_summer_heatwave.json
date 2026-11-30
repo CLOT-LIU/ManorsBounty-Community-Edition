@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:summer_heatwave",
+  "providers": [
+    { "tag": "manors_bounty:effect_summer_heatwave" }
+  ]
+}

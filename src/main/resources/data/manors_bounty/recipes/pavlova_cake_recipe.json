@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "adc",
+    "eee"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:kiwifruit_slice"
+    },
+    "b": {
+      "item": "manors_bounty:passion_fruit_slice"
+    },
+    "c": {
+      "tag": "forge:fruits/strawberry"
+    },
+    "d": {
+      "tag": "forge:fruits/raspberry"
+    },
+    "e": {
+      "item": "manors_bounty:meringue"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:pavlova_cake",
+    "count": 1
+  }
+}

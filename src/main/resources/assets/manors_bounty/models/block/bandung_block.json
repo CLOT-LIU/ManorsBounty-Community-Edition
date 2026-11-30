@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/bandung",
+  "textures": {
+    "all": "manors_bounty:block/bandung_block",
+    "particle": "manors_bounty:block/bandung_block",
+    "1": "manors_bounty:block/bandung_block"
+  },
+  "render_type": "cutout_mipped"
+}

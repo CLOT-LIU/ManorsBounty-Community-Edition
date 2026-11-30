@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:yogurt"
+    },
+    {
+      "tag": "forge:fruits/blueberry"
+    },
+    {
+      "tag": "forge:fruits/blueberry"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:blueberry_yogurt"
+  }
+}

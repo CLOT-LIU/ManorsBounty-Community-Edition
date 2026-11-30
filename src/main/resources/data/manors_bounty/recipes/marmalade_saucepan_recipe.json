@@ -1,0 +1,28 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "tag": "forge:fruits/orange"
+    },
+    {
+      "tag": "forge:fruits/orange"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:marmalade"
+  }
+}

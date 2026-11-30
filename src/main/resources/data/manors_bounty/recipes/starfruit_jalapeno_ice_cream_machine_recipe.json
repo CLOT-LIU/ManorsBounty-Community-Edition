@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:ice_cream",
+  "container": {
+    "item": "manors_bounty:ice_cream_cone"
+  },
+  "fluid": {
+    "Amount": 250,
+    "FluidName": "manors_bounty:vanilla_ice_cream_fluid"
+  },
+  "input": [
+    {
+    "item": "manors_bounty:starfruit_slice"
+    },
+    {
+    "item": "manors_bounty:jalapeno_slice"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:starfruit_jalapeno_ice_cream"
+  }
+}

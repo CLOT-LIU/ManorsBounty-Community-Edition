@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/grape_crop_3",
+  "textures": {
+    "all": "manors_bounty:block/grape_crop_3",
+    "particle": "manors_bounty:block/grape_crop_1",
+    "3": "manors_bounty:block/grape_crop_3"
+  },
+  "render_type": "cutout_mipped"
+}

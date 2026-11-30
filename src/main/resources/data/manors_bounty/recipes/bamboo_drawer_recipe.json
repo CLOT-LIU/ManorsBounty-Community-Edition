@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:bamboo_planks"
+    },
+    "b": {
+      "item": "minecraft:bamboo_trapdoor"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:bamboo_drawer",
+    "count": 1
+  }
+}

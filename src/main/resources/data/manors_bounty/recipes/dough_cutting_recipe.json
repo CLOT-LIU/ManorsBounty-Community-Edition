@@ -1,0 +1,19 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "isShaped": false,
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:dough"
+  }
+}

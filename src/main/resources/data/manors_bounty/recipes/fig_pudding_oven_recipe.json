@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "item": "manors_bounty:fig_slice"
+    },
+    {
+      "item": "manors_bounty:raisins"
+    },
+    {
+      "tag": "forge:fruits/holly_berry"
+    },
+    {
+      "item": "manors_bounty:custard"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:fig_pudding"
+  },
+  "temperature": 150
+}

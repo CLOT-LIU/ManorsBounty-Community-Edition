@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:bursting_berry",
+  "providers": [
+    { "tag": "manors_bounty:effect_bursting_berry" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:cherry_blossoms_weeping",
+  "providers": [
+    { "tag": "manors_bounty:effect_cherry_blossoms_weeping" }
+  ]
+}

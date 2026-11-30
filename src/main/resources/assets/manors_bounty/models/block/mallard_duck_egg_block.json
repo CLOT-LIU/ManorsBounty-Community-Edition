@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/mallard_duck_egg_block",
+  "textures": {
+    "all": "manors_bounty:block/mallard_duck_egg_block",
+    "particle": "manors_bounty:block/mallard_duck_egg_block",
+    "0": "manors_bounty:block/mallard_duck_egg_block"
+  },
+  "render_type": "solid"
+}

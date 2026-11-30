@@ -1,0 +1,39 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:apricot_kernel_drink"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "tag": "forge:fruits/cherry"
+    },
+    {
+      "item": "manors_bounty:orange_segment"
+    },
+    {
+      "item": "manors_bounty:pineapple_slice"
+    },
+    {
+      "tag": "forge:fruits/apricot"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:apricot_kernel_tofu"
+  }
+}

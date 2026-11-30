@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:half_of_kiwifruit"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:kiwifruit_slice",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:kiwifruit_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

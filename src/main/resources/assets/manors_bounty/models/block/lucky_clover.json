@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/flowerbed",
+  "textures": {
+    "all": "manors_bounty:block/lucky_clover",
+    "particle": "manors_bounty:block/lucky_clover",
+    "flowerbed": "manors_bounty:block/lucky_clover"
+  },
+  "render_type": "cutout"
+}

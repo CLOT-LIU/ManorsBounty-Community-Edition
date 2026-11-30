@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/lavender_latte",
+  "textures": {
+    "all": "manors_bounty:block/lavender_latte_block",
+    "particle": "manors_bounty:block/lavender_latte_block",
+    "1": "manors_bounty:block/lavender_latte_block"
+  },
+  "render_type": "cutout"
+}

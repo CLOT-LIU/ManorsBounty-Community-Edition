@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "manors_bounty:suspicious_mold"
+    },
+    {
+      "item": "manors_bounty:cinder"
+    },
+    {
+      "item": "minecraft:dirt"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:black_dirt",
+    "count": 2
+  }
+}

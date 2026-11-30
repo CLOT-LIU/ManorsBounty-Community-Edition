@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:hamimelon_slice"
+    },
+    {
+      "item": "minecraft:dragon_breath"
+    },
+    {
+      "item": "minecraft:lime_dye"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:scoop_of_ice_cream"
+    },
+    {
+      "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:melon_soda"
+  }
+}

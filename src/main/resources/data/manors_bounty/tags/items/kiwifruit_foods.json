@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:kiwifruit",
+    "manors_bounty:kiwifruit_paleteria",
+    "manors_bounty:jewellery_box_salad",
+    "manors_bounty:pavlova_cake_slice",
+    "manors_bounty:pudding_a_la_mode",
+    "manors_bounty:gold_kiwifruit_slice",
+    "manors_bounty:kiwifruit_juice",
+    "manors_bounty:kiwifruit_slice",
+    "manors_bounty:gold_kiwifruit",
+    "manors_bounty:half_of_kiwifruit",
+    "manors_bounty:half_of_gold_kiwifruit",
+    "manors_bounty:pavlova_cake",
+    "manors_bounty:fruit_sandwich",
+    "manors_bounty:primary_colors_salad"
+  ]
+}

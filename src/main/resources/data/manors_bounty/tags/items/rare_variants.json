@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:ume",
+    "manors_bounty:green_apple_slice",
+    "manors_bounty:plum",
+    "manors_bounty:gooseberry",
+    "manors_bounty:muscat_grape",
+    "manors_bounty:enchanted_golden_apple_slice",
+    "manors_bounty:lime",
+    "manors_bounty:lime_slice",
+    "manors_bounty:gold_kiwifruit_slice",
+    "manors_bounty:blackberry",
+    "manors_bounty:grapefruit_slice",
+    "manors_bounty:gold_kiwifruit",
+    "manors_bounty:half_of_gold_kiwifruit",
+    "minecraft:enchanted_golden_apple",
+    "manors_bounty:grapefruit",
+    "manors_bounty:plum_slice",
+    "manors_bounty:pineberry",
+    "manors_bounty:green_apple",
+    "manors_bounty:black_olive_fruit"
+  ]
+}

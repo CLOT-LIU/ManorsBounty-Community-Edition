@@ -1,0 +1,9 @@
+{
+  "parent": "block/template_glass_pane_side",
+  "textures": {
+    "particle": "manors_bounty:block/turquoise_glass",
+    "pane": "manors_bounty:block/turquoise_glass",
+    "edge": "manors_bounty:block/turquoise_glass_pine_top"
+  },
+  "render_type": "translucent"
+}

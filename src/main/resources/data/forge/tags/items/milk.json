@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:milk_bucket",
+    "manors_bounty:boxed_milk"
+  ]
+}

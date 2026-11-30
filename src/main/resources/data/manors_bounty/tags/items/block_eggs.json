@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:turkey_egg",
+    "manors_bounty:bresse_chicken_egg",
+    "manors_bounty:mallard_duck_egg",
+    "manors_bounty:pink_bresse_chicken_egg"
+  ]
+}

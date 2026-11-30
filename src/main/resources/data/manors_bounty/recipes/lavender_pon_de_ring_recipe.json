@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:pon_de_ring"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:lavender_essential_oil"
+    },
+    {
+      "item": "manors_bounty:lavender_dye"
+    },
+    {
+      "item": "manors_bounty:grated_coconut"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:lavender_pon_de_ring",
+    "count": 1
+  }
+}

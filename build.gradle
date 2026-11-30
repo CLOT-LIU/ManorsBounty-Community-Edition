@@ -1,0 +1,383 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+// Mojang ships Java 17 to end users in 1.18+, so your mod should target Java 17.
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+println "Java: ${System.getProperty 'java.version'}, JVM: ${System.getProperty 'java.vm.version'} (${System.getProperty 'java.vendor'}), Arch: ${System.getProperty 'os.arch'}"
+minecraft {
+    // The mappings can be changed at any time and must be in the following format.
+    // Channel:   Version:
+    // official   MCVersion             Official field/method names from Mojang mapping files
+    // parchment  YYYY.MM.DD-MCVersion  Open community-sourced parameter names and javadocs layered on top of official
+    //
+    // You must be aware of the Mojang license when using the 'official' or 'parchment' mappings.
+    // See more information here: https://github.com/MinecraftForge/MCPConfig/blob/master/Mojang.md
+    //
+    // Parchment is an unofficial project maintained by ParchmentMC, separate from MinecraftForge
+    // Additional setup is needed to use their mappings: https://parchmentmc.org/docs/getting-started
+    //
+    // Use non-default mappings at your own risk. They may not always work.
+    // Simply re-run your setup task after changing the mappings to update your workspace.
+    mappings channel: mapping_channel, version: mapping_version
+
+    // When true, this property will have all Eclipse/IntelliJ IDEA run configurations run the "prepareX" task for the given run configuration before launching the game.
+    // In most cases, it is not necessary to enable.
+    // enableEclipsePrepareRuns = true
+    // enableIdeaPrepareRuns = true
+
+    // This property allows configuring Gradle's ProcessResources task(s) to run on IDE output locations before launching the game.
+    // It is REQUIRED to be set to true for this template to function.
+    // See https://docs.gradle.org/current/dsl/org.gradle.language.jvm.tasks.ProcessResources.html
+    copyIdeResources = true
+
+    // When true, this property will add the folder name of all declared run configurations to generated IDE run configurations.
+    // The folder name can be set on a run configuration using the "folderName" property.
+    // By default, the folder name of a run configuration is the name of the Gradle project containing it.
+    // generateRunFolders = true
+
+    // This property enables access transformers for use in development.
+    // They will be applied to the Minecraft artifact.
+    // The access transformer file can be anywhere in the project.
+    // However, it must be at "META-INF/accesstransformer.cfg" in the final mod jar to be loaded by Forge.
+    // This default location is a best practice to automatically put the file in the right place in the final jar.
+    // See https://docs.minecraftforge.net/en/latest/advanced/accesstransformers/ for more information.
+    accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+
+    // Default run configurations.
+    // These can be tweaked, removed, or duplicated as needed.
+    runs {
+        // applies to all the run configs below
+        configureEach {
+            workingDirectory project.file('run')
+
+            // Recommended logging data for a userdev environment
+            // The markers can be added/remove as needed separated by commas.
+            // "SCAN": For mods scan.
+            // "REGISTRIES": For firing of registry events.
+            // "REGISTRYDUMP": For getting the contents of all registries.
+            property 'forge.logging.markers', 'REGISTRIES'
+
+            // Recommended logging level for the console
+            // You can set various levels here.
+            // Please read: https://stackoverflow.com/questions/2031163/when-to-use-the-different-log-levels
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+            property("terminal.jline", "true")
+        }
+
+        client {
+            // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--nogui'
+        }
+
+        // This run config launches GameTestServer and runs all registered gametests, then exits.
+        // By default, the server will crash when no gametests are provided.
+        // The gametest system is also enabled by default for other run configs under the /test command.
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        data {
+            // example of overriding the workingDirectory set in configureEach above
+            workingDirectory project.file('run-data')
+
+            // Specify the modid for data generation, where to output the resulting resource, and where to look for existing resources.
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+// All mod resources live under src/main/resources (no datagen output)
+
+// ---------------------------------------------------------------------------
+// Patch the JitPack-built Manor's Bounty Machine addon BEFORE dependency
+// resolution. Its original mods.toml requires forge [47.4,) and geckolib
+// [4.7.4,), which rejects packs running Forge 47.3.x / GeckoLib 4.7.
+// The bytecode itself is compatible; only the declared ranges are too tight.
+// Patched jar is written to ./patched-libs (outside build/) as a local Maven-layout repo.
+// ---------------------------------------------------------------------------
+def machineGroup = 'com.github.CLOT-LIU'
+def machineGroupPath = machineGroup.replace('.', '/')
+def machineArtifact = 'ManorsBountyMachine'
+def machineVersion = '2fd0f4a441'
+// NOTE: output lives OUTSIDE build/ on purpose - the `clean` task wipes build/ during the
+// execution phase (after this configuration-phase patch runs), which would make jarJar fall
+// back to the unpatched JitPack jar. This dir is git-ignored and is laid out as a local
+// Maven repo (flatDir is not honoured by ForgeGradle's jarJar resolver).
+def patchedRepoDir = new File(projectDir, 'patched-libs')
+def machinePatchedJar = new File(patchedRepoDir,
+        "${machineGroupPath}/${machineArtifact}/${machineVersion}/${machineArtifact}-${machineVersion}.jar")
+if (!machinePatchedJar.exists()) {
+    machinePatchedJar.parentFile.mkdirs()
+    logger.lifecycle("Patching Manor's Bounty Machine addon: relaxing forge/geckolib version ranges")
+    def rawJar = File.createTempFile('raw_machine', '.jar')
+    new URL("https://jitpack.io/${machineGroupPath}/${machineArtifact}/${machineVersion}/${machineArtifact}-${machineVersion}.jar").withInputStream { ins ->
+        rawJar.withOutputStream { os -> os << ins }
+    }
+    def tmpDir = new File(rawJar.parentFile, "raw_machine_${machineVersion}")
+    if (tmpDir.exists()) tmpDir.deleteDir()
+    ant.unzip(src: rawJar, dest: tmpDir)
+    def tomlFile = new File(tmpDir, 'META-INF/mods.toml')
+    def toml = tomlFile.getText('UTF-8')
+            .replace('versionRange = "[47.4,)"', 'versionRange = "[47,)"')
+            .replace('versionRange = "[4.7.4,)"', 'versionRange = "[4.7,)"')
+    tomlFile.setText(toml, 'UTF-8')
+    ant.jar(basedir: tmpDir, destfile: machinePatchedJar, compress: true)
+    tmpDir.deleteDir()
+    rawJar.delete()
+    // Minimal POM: without it Gradle treats the module as absent in this repo and falls
+    // back to the unpatched JitPack jar.
+    def pomFile = new File(machinePatchedJar.parentFile, "${machineArtifact}-${machineVersion}.pom")
+    pomFile.setText("""<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>${machineGroup}</groupId>
+  <artifactId>${machineArtifact}</artifactId>
+  <version>${machineVersion}</version>
+  <packaging>jar</packaging>
+</project>
+""", 'UTF-8')
+}
+
+repositories {
+    // Put repositories for dependencies here
+    // ForgeGradle automatically adds the Forge maven and Maven Central for you
+
+    // 本地 patch 后的附属 jar（标准 maven 布局，优先于 JitPack 命中）
+    maven {
+        name = 'patchedLibs'
+        url = uri(patchedRepoDir)
+    }
+
+    // 国内镜像源（阿里云）- 加速下载
+    maven { url 'https://maven.aliyun.com/repository/public' }
+    maven { url 'https://maven.aliyun.com/repository/central' }
+
+    // JitPack（厨房用具附属从 GitHub 源码构建）
+    maven {
+        name = "JitPack"
+        url = "https://jitpack.io"
+    }
+
+    maven {
+        url = 'https://maven.minecraftforge.net/'
+    }
+    maven {
+        url = 'https://repo.spongepowered.org/repository/maven-public/'
+    }
+
+    maven {
+        name = "AzureDoom Mods"
+        url = "https://maven.azuredoom.com/mods"
+    }
+
+    // GeckoLib 官方仓库
+    maven {
+        name = "GeckoLib"
+        url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/"
+    }
+
+    // JEI
+    maven {
+        name = "BlameJared"
+        url = "https://maven.blamejared.com/"
+    }
+
+    // Jade（Snownee 官方 maven 无法访问，改用 Modrinth Maven）
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+    }
+
+    // MixinExtras forge wrapper 在 Maven Central 上
+    mavenCentral()
+}
+
+dependencies {
+    // Specify the version of Minecraft to use.
+    // Any artifact can be supplied so long as it has a "userdev" classifier artifact and is a compatible patcher artifact.
+    // The "userdev" classifier will be requested and setup by ForgeGradle.
+    // If the group id is "net.minecraft" and the artifact id is one of ["client", "server", "joined"],
+    // then special handling is done to allow a setup of a vanilla dependency without the use of an external repository.
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // Example mod dependency with JEI - using fg.deobf() ensures the dependency is remapped to your development mappings
+    // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
+    // compileOnly fg.deobf("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
+    // compileOnly fg.deobf("mezz.jei:jei-${mc_version}-forge-api:${jei_version}")
+    // runtimeOnly fg.deobf("mezz.jei:jei-${mc_version}-forge:${jei_version}")
+
+    // Example mod dependency using a mod jar from ./libs with a flat dir repository
+    // This maps to ./libs/coolmod-${mc_version}-${coolmod_version}.jar
+    // The group id is ignored when searching -- in this case, it is "blank"
+    // implementation fg.deobf("blank:coolmod-${mc_version}:${coolmod_version}")
+
+    // For more info:
+    // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
+    // http://www.gradle.org/docs/current/userguide/dependency_management.html
+    // GeckoLib (animation library). Pinned to 4.7 - the lowest version we support (target modpack
+    // ships 4.7). Compiling against the lowest version guarantees runtime compatibility with 4.7+.
+    implementation fg.deobf('software.bernie.geckolib:geckolib-forge-1.20.1:4.7')
+
+    // JEI - compile+dev runtime against the lowest supported version (modpack ships 15.20.0.129)
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-forge:15.20.0.129')
+    runtimeOnly fg.deobf('mezz.jei:jei-1.20.1-forge:15.20.0.129')
+
+    // Jade (tooltip mod) - optional compat, compile time only, via Modrinth Maven.
+    // Pinned to 11.12.3 to match the target modpack.
+    compileOnly fg.deobf('maven.modrinth:jade:11.12.3+forge')
+
+    // Farmer's Delight (cutting board compat) - optional compat, compile time only, via Modrinth Maven.
+    // FD classes are not obfuscated, no fg.deobf needed; mixin target only exists when FD is installed.
+    compileOnly 'maven.modrinth:farmers-delight:1.20.1-1.3.4'
+
+    // MixinExtras: common jar (API + injectors) and forge platform glue both from Maven Central.
+    // Both must be on the dev runtime classpath so the injection handlers register with the Mixin bus.
+    implementation 'io.github.llamalad7:mixinextras-common:0.5.5'
+    implementation fg.deobf('io.github.llamalad7:mixinextras-forge:0.5.5')
+    // Bundled at runtime in the production jar via JarJar.
+    // Range must stay open-ended ([0.5.0,)): modpacks (esp. Sinytra Connector packs) contain many
+    // mods bundling different MixinExtras versions (0.2.x ~ 0.5.4+). Forge's JarSelector picks one
+    // version satisfying ALL ranges; a capped range like [0.5.0,0.5.1) makes resolution fail and
+    // crashes the entire JarJar dependency scan. MixinExtras is backward compatible at runtime.
+    jarJar('io.github.llamalad7:mixinextras-forge:0.5.5') {
+        version { strictly '[0.5.0,)' }
+    }
+
+    // Manor's Bounty Machine - bundled addon mod via jarjar.
+    // runtimeOnly makes Forge discover its @Mod in the dev runtime (adds the creative tab and
+    // registers its items/recipe types); jarJar keeps bundling it inside the production jar.
+    // The artifact resolves from the local patched Maven repo (./patched-libs, built at the top
+    // of this script with relaxed forge/geckolib ranges), not directly from JitPack.
+    // @jar skips Gradle module metadata (.module), whose variants otherwise recurse forever
+    // inside ForgeGradle's deobfuscating repository wrapper.
+    def machineDep = 'com.github.CLOT-LIU:ManorsBountyMachine:2fd0f4a441@jar'
+    compileOnly fg.deobf(machineDep)
+    runtimeOnly fg.deobf(machineDep)
+    // NOTE: jarJar must use the raw production jar (NOT fg.deobf), so the bundled addon keeps
+    // production SRG mappings.
+    jarJar(machineDep) {
+        version { strictly '[2fd0f4a441]' }
+    }
+
+// Mixin annotation processor: generates the refmap so @Inject/@WrapMethod target names
+// (MCP) are translated to SRG at compile time. Required for production (obfuscated) runtime.
+// MixinGradle 0.7.38 + ForgeGradle 47.3.x does not auto-register the processor with
+// Gradle's incremental compile. Explicitly set it on compileJava's AP path and add the
+// Mixin AP dependency to compileJava's classpath to force annotation processing.
+annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+compileOnly 'org.spongepowered:mixin:0.8.5'
+}
+
+// Explicitly bind the mixin annotation processor to compileJava's AP path.
+// ForgeGradle 47.3.x does not auto-discover annotationProcessor configuration entries
+// the way 47.4+ does, so the refmap is silently skipped unless we wire it explicitly.
+compileJava {
+    options.annotationProcessorPath = configurations.annotationProcessor
+}
+
+// This block of code expands all declared replace properties in the specified resource targets.
+// A missing property will result in an error. Properties are expanded using ${} Groovy notation.
+// When "copyIdeResources" is enabled, this will also run before the game launches in IDE environments.
+// See https://docs.gradle.org/current/dsl/org.gradle.language.jvm.tasks.ProcessResources.html
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version: forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors: mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+// Example for how to get properties into the manifest for reading at runtime.
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1', // We are version 1 of ourselves
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors,
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+
+    // The plain jar is replaced by the jarJar task output below (which contains the mod classes
+    // plus META-INF/jarjar nested jars). Keep this task configured (jarJar inherits its manifest)
+    // but do not let it produce a conflicting artifact. Its reobfJar finalizer is no longer needed;
+    // jarJar is re-mapped by the pre-registered reobfJarJar task attached to :assemble.
+    enabled = false
+}
+
+// ForgeGradle registers the jarJar task disabled by default; enable it so the build produces the
+// fat jar. It already includes the main sourceSet output and nests jarJar-configuration deps.
+tasks.named('jarJar').configure {
+    enabled = true
+    archiveClassifier.set('') // produce manors_bounty-<version>.jar instead of *-all.jar
+}
+// Drop the reobfJar finalizer that the template wired onto the now-disabled jar task.
+// reobfJar is registered by ForgeGradle during afterEvaluate, so look it up lazily.
+afterEvaluate {
+    tasks.named('reobfJar').configure { enabled = false }
+}
+
+// However if you are in a multi-project build, dev time needs unobfed jar files, so you can delay the obfuscation until publishing by doing:
+// tasks.named('publish').configure {
+//     dependsOn 'reobfJar'
+// }
+
+// Example configuration to allow publishing using the maven-publish plugin
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            artifact jar
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/mcmodsrepo"
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+    options.compilerArgs += ['-Xlint:-removal', '-Xlint:-deprecation']
+}
+
+mixin {
+    add sourceSets.main, "manors_bounty.refmap.json"
+    config "manors_bounty.mixins.json"
+    config "usermixins.manors_bounty.json"
+}

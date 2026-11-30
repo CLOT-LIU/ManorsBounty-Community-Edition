@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:glass_of_white_wine",
+    "manors_bounty:glass_of_starfruit_wine",
+    "manors_bounty:glass_of_vodka",
+    "manors_bounty:glass_of_sake",
+    "manors_bounty:glass_of_whiskey",
+    "manors_bounty:glass_of_umeshu",
+    "manors_bounty:glass_of_absinthe",
+    "manors_bounty:glass_of_brandy",
+    "manors_bounty:glass_of_kvass",
+    "manors_bounty:glass_of_beer",
+    "manors_bounty:glass_of_creme_de_cassis",
+    "manors_bounty:glass_of_champagne",
+    "manors_bounty:glass_of_red_wine",
+    "manors_bounty:glass_of_rum",
+    "manors_bounty:glass_of_gin"
+  ]
+}

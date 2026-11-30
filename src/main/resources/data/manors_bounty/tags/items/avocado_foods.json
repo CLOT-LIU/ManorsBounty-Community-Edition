@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:half_of_avocado",
+    "manors_bounty:avocado",
+    "manors_bounty:avocado_nigiri",
+    "manors_bounty:avocado_egg_bake",
+    "manors_bounty:avocado_shake",
+    "manors_bounty:taco",
+    "manors_bounty:avocado_slice"
+  ]
+}

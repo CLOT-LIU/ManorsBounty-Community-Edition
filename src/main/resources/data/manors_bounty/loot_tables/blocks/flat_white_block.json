@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "manors_bounty:blocks/flat_white_block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:flat_white"
+        }
+      ]
+    }
+  ]
+}

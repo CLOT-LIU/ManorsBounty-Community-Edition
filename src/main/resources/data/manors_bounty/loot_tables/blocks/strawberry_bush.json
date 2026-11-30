@@ -1,0 +1,95 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "name": "age0-3",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:strawberry_seed",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:strawberry_bush",
+              "properties": {
+                "age": {
+                  "min": 0,
+                  "max": 3
+                }
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "age4",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:strawberry",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:strawberry_bush",
+              "properties": {
+                "age": 4,
+                "rare": false
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 3,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rare",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:pineberry",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:strawberry_bush",
+              "properties": {
+                "age": 4,
+                "rare": true
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 3,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "manors_bounty:blocks/strawberry_bush"
+}

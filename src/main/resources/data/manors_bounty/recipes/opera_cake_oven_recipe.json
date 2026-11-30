@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "manors_bounty:almond_powder"
+    },
+    {
+      "item": "manors_bounty:espresso"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:ganache"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:opera_cake"
+  },
+  "temperature": 200
+}

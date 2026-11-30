@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "manors_bounty:lemon_cookie"
+  },
+  "temperature": 200
+}

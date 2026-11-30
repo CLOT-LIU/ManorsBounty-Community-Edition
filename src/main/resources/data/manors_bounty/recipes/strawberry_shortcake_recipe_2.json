@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:strawberry_shortcake_slice"
+    },
+    {
+      "item": "manors_bounty:strawberry_shortcake_slice"
+    },
+    {
+      "item": "manors_bounty:strawberry_shortcake_slice"
+    },
+    {
+      "item": "manors_bounty:strawberry_shortcake_slice"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:strawberry_shortcake",
+    "count": 1
+  }
+}

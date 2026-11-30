@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:dough",
+    "count": 2
+  }
+}

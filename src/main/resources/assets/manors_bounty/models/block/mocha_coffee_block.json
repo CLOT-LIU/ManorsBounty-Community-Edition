@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/mocha_coffee",
+  "textures": {
+    "all": "manors_bounty:block/mocha_coffee_block",
+    "particle": "manors_bounty:block/mocha_coffee_block",
+    "3": "manors_bounty:block/mocha_coffee_block"
+  },
+  "render_type": "cutout_mipped"
+}

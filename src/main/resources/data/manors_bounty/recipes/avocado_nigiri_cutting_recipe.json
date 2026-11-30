@@ -1,0 +1,19 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:sumeshi"
+    },
+    {
+      "item": "manors_bounty:avocado_slice"
+    },
+    {
+      "item": "manors_bounty:nori"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:avocado_nigiri"
+  }
+}

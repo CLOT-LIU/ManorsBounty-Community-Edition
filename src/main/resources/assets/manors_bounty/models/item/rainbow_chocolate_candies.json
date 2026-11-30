@@ -1,0 +1,32 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "manors_bounty:item/rainbow_chocolate_candies_1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "manors_bounty:rainbow_chocolate_candies_texture_number": 0
+      },
+      "model": "manors_bounty:item/rainbow_chocolate_candies_0"
+    },
+    {
+      "predicate": {
+        "manors_bounty:rainbow_chocolate_candies_texture_number": 1
+      },
+      "model": "manors_bounty:item/rainbow_chocolate_candies_1"
+    },
+    {
+      "predicate": {
+        "manors_bounty:rainbow_chocolate_candies_texture_number": 2
+      },
+      "model": "manors_bounty:item/rainbow_chocolate_candies_2"
+    },
+    {
+      "predicate": {
+        "manors_bounty:rainbow_chocolate_candies_texture_number": 3
+      },
+      "model": "manors_bounty:item/rainbow_chocolate_candies_3"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:almond_powder"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:meringue"
+    },
+    {
+      "tag": "forge:fruits/raspberry"
+    },
+    {
+      "item": "manors_bounty:cream_cheese"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:raspberry_macaron"
+  },
+  "temperature": 150
+}

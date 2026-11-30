@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "soul_sand_valley",
+  "features": "manors_bounty:hawthorn_tree",
+  "step": "vegetal_decoration"
+}

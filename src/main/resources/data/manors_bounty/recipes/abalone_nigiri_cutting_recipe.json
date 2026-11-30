@@ -1,0 +1,16 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:sumeshi"
+    },
+    {
+      "item": "manors_bounty:cooked_abalone"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:abalone_nigiri"
+  }
+}

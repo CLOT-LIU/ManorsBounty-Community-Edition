@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:apple_leaves",
+    "manors_bounty:orange_leaves",
+    "manors_bounty:lemon_leaves",
+    "manors_bounty:apricot_leaves",
+    "manors_bounty:peach_leaves",
+    "manors_bounty:olive_tree_leaves"
+  ]
+}

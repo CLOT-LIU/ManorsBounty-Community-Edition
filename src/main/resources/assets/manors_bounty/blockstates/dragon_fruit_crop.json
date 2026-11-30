@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "age=0": { "model": "manors_bounty:block/dragon_fruit_crop" },
+    "age=1": { "model": "manors_bounty:block/dragon_fruit_crop_state_blockstate_0" },
+    "age=2": { "model": "manors_bounty:block/dragon_fruit_crop_state_blockstate_1" }
+  }
+}

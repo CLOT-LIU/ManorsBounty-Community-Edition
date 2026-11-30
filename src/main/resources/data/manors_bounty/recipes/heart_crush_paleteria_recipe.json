@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "acd",
+    "ed "
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/peach"
+    },
+    "b": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "c": {
+      "item": "manors_bounty:scoop_of_ice_cream"
+    },
+    "d": {
+      "tag": "forge:fruits/cherry"
+    },
+    "e": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:heart_crush_paleteria",
+    "count": 1
+  }
+}

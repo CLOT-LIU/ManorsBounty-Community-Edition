@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/cabinet_open",
+  "textures": {
+    "all": "manors_bounty:block/starfruit_tree_cabinet",
+    "particle": "manors_bounty:block/starfruit_tree_cabinet",
+    "2": "manors_bounty:block/starfruit_tree_cabinet"
+  },
+  "render_type": "solid"
+}

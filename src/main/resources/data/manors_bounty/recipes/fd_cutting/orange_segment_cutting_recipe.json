@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/orange"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:orange_segment",
+      "count": 3
+    },
+    {
+      "item": "manors_bounty:orange_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

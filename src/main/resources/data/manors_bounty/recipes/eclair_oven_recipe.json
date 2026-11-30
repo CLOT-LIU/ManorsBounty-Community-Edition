@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:flour"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:custard"
+    },
+    {
+      "item": "manors_bounty:ganache"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:eclair"
+  },
+  "temperature": 200
+}

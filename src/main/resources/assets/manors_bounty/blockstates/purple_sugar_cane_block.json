@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "age=0,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=0,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=1,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=1,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=2,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=2,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=3,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=3,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=4,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=4,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=5,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=5,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=6,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=6,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" },
+    "age=7,top=true":  { "model": "manors_bounty:block/purple_sugar_cane_block" },
+    "age=7,top=false": { "model": "manors_bounty:block/purple_sugar_cane_block_state_blockstate_0" }
+  }
+}

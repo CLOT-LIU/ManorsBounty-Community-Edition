@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " e "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:cherries"
+    },
+    "b": {
+      "item": "minecraft:pink_banner"
+    },
+    "c": {
+      "item": "minecraft:white_banner"
+    },
+    "d": {
+      "item": "manors_bounty:checkerboard_cookie"
+    },
+    "e": {
+      "item": "manors_bounty:chocolate"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:pastry_chef_hat_helmet",
+    "count": 1
+  }
+}

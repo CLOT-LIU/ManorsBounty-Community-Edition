@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "name": "all",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:coffee_berry",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:coffee_berry_crop",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "age7",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:coffee_berry",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:coffee_berry_crop",
+              "properties": {
+                "half": "lower",
+                "age": "7"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 3,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "manors_bounty:blocks/coffee_berry_crop"
+}

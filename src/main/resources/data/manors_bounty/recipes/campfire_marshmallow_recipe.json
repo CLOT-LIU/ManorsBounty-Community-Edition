@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "misc",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "manors_bounty:marshmallow_skewer"
+  },
+  "result": "manors_bounty:campfire_marshmallow"
+}

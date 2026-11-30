@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:coffee"
+    },
+    {
+      "item": "manors_bounty:brown_sugar"
+    },
+    {
+      "item": "manors_bounty:glass_of_whiskey"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:nutmeg_powder"
+    },
+    {
+      "item": "manors_bounty:cinnamon"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:irish_coffee"
+  }
+}

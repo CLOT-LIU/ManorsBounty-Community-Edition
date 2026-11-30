@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    },
+    {
+      "item": "manors_bounty:empty_popcorn_bucket"
+    },
+    {
+      "item": "manors_bounty:popcorn"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:popcorn_bucket",
+    "count": 1
+  }
+}

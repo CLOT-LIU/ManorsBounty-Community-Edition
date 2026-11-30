@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "savanna_plateau",
+  "features": "manors_bounty:wild_baby_corn_bush",
+  "step": "vegetal_decoration"
+}

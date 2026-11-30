@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+  	[
+    	{
+      	"item": "manors_bounty:strawberry"
+    	},
+    	{
+      	"item": "manors_bounty:pineberry"
+    	}
+    ]
+  ],
+  "result": {
+    "item": "manors_bounty:strawberry_seed",
+    "count": 2
+  }
+}

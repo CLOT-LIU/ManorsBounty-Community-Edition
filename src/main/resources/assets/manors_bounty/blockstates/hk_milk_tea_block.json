@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "manors_bounty:block/hk_milk_tea_block"
+    },
+    "facing=east": {
+      "model": "manors_bounty:block/hk_milk_tea_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "manors_bounty:block/hk_milk_tea_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "manors_bounty:block/hk_milk_tea_block",
+      "y": 270
+    }
+  }
+}

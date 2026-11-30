@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "aca",
+    "da "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:pomegranate_seed"
+    },
+    "b": {
+      "item": "minecraft:oxeye_daisy"
+    },
+    "c": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "d": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:pom_bloom_paleteria",
+    "count": 1
+  }
+}

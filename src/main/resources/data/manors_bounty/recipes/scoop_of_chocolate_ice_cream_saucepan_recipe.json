@@ -1,0 +1,28 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "no_need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:vanilla_ice_cream_fluid_bucket"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "manors_bounty:scoop_of_chocolate_ice_cream"
+  }
+}

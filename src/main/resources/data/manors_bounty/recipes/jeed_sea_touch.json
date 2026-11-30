@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:sea_touch",
+  "providers": [
+    { "tag": "manors_bounty:effect_sea_touch" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:mango_tree_planks"
+    },
+    "b": {
+      "item": "manors_bounty:mango_tree_trapdoor"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:mango_tree_drawer",
+    "count": 1
+  }
+}

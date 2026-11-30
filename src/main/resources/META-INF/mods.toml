@@ -1,0 +1,61 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://manorsbounty.com"
+logoFile="logo.png"
+credits="Created by DJInfinite."
+authors="${mod_authors}"
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    mandatory=true
+    versionRange="[4.7,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jade"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Farmer's Delight is an optional dependency: the cutting board mixins only apply when it is present.
+# NOTE: keep this file ASCII-only. processResources reads it with the platform encoding (GBK on CN Windows),
+# so non-ASCII comments get re-encoded and end up as invalid UTF-8 in the built jar.
+# The version range is not enforced here because FD reports versions like "1.20.1-1.3.4";
+# writing [1.2.8,1.4) would be mis-compared by Forge's Maven version check and reject the mod.
+# Compatible versions [1.2.8, 1.4) are checked in ManorsBountyMixinConfigPlugin, which skips the mixin otherwise.
+[[dependencies.${mod_id}]]
+    modId="farmersdelight"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"

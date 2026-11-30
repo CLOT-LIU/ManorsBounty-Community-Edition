@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "manors_bounty:item/green_bell_pepper"
+  },
+  "render_type": "translucent"
+}

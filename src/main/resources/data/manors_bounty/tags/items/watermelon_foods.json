@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:melon_slice",
+    "manors_bounty:watermelon_juice",
+    "minecraft:melon",
+    "manors_bounty:watermelon_paleteria",
+    "manors_bounty:melon_salad"
+  ]
+}

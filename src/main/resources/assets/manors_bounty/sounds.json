@@ -1,0 +1,149 @@
+{
+  "gift_pumpkin_open": {
+    "subtitle": "subtitles.gift_pumpkin_open",
+    "sounds": [
+      {
+        "name": "manors_bounty:gift_pumpkin_open",
+        "stream": false
+      }
+    ]
+  },
+  "fall_into_water": {
+    "subtitle": "subtitles.fall_into_water",
+    "sounds": [
+      {
+        "name": "manors_bounty:fall_into_water",
+        "stream": false
+      }
+    ]
+  },
+  "halloween_of_the_pumpkins_1940": {
+    "sounds": [
+      {
+        "name": "manors_bounty:halloween_of_the_pumpkins_1940",
+        "stream": true
+      }
+    ]
+  },
+  "musk_spraying": {
+    "subtitle": "subtitles.musk_spraying",
+    "sounds": [
+      {
+        "name": "manors_bounty:musk_spraying",
+        "stream": false
+      }
+    ]
+  },
+  "entity.duck.ambient": {
+    "subtitle": "subtitles.entity.duck.ambient",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.duck.ambient_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.duck.ambient_1",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.duck.ambient_2",
+        "stream": false
+      }
+    ]
+  },
+  "entity.duck.hurt": {
+    "subtitle": "subtitles.entity.duck.hurt",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.duck.hurt_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.duck.hurt_1",
+        "stream": false
+      }
+    ]
+  },
+  "entity.duck.step": {
+    "subtitle": "subtitles.entity.duck.step",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.duck.step_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.duck.step_1",
+        "stream": false
+      }
+    ]
+  },
+  "entity.duck.death": {
+    "subtitle": "subtitles.entity.duck.death",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.duck.death_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.duck.death_1",
+        "stream": false
+      }
+    ]
+  },
+  "entity.turkey.ambient": {
+    "subtitle": "subtitles.entity.turkey.ambient",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.turkey.ambient_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.turkey.ambient_1",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.turkey.ambient_2",
+        "stream": false
+      }
+    ]
+  },
+  "entity.turkey.hurt": {
+    "subtitle": "subtitles.entity.turkey.hurt",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.turkey.hurt_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.turkey.hurt_1",
+        "stream": false
+      }
+    ]
+  },
+  "entity.turkey.death": {
+    "subtitle": "subtitles.entity.turkey.death",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.turkey.death_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.turkey.death_1",
+        "stream": false
+      }
+    ]
+  },
+  "entity.turkey.step": {
+    "subtitle": "subtitles.entity.turkey.step",
+    "sounds": [
+      {
+        "name": "manors_bounty:entity.turkey.step_0",
+        "stream": false
+      },
+      {
+        "name": "manors_bounty:entity.turkey.step_1",
+        "stream": false
+      }
+    ]
+  }
+}

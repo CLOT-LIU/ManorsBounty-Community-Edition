@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:glass_of_creme_de_cassis"
+    },
+    {
+      "item": "manors_bounty:glass_of_champagne"
+    },
+    {
+      "item": "manors_bounty:blackberry"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:kir_royal"
+  }
+}

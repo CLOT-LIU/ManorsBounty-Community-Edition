@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "age=0,half=lower": { "model": "manors_bounty:block/jalapeno_crop" },
+    "age=1,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_0" },
+    "age=2,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_1" },
+    "age=3,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_2" },
+    "age=4,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_3" },
+    "age=5,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_4" },
+    "age=6,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_5" },
+    "age=7,half=lower": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_6" },
+    "age=0,half=upper": { "model": "manors_bounty:block/jalapeno_crop" },
+    "age=1,half=upper": { "model": "manors_bounty:block/jalapeno_crop" },
+    "age=2,half=upper": { "model": "manors_bounty:block/jalapeno_crop" },
+    "age=3,half=upper": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_7" },
+    "age=4,half=upper": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_8" },
+    "age=5,half=upper": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_9" },
+    "age=6,half=upper": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_10" },
+    "age=7,half=upper": { "model": "manors_bounty:block/jalapeno_crop_state_blockstate_11" }
+  }
+}

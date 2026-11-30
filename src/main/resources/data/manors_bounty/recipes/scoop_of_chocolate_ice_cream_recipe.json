@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:vanilla_ice_cream_fluid_bucket"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:scoop_of_chocolate_ice_cream",
+    "count": 4
+  }
+}

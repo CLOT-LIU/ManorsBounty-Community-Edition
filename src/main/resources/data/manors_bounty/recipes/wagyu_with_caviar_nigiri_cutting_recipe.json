@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:sumeshi"
+    },
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "manors_bounty:caviar"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:wagyu_with_caviar_nigiri"
+  }
+}

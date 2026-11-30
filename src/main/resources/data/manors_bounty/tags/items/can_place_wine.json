@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:deformed_wine_bottle",
+    {
+      "id": "#manors_bounty:wine",
+      "required": false
+    }
+  ]
+}

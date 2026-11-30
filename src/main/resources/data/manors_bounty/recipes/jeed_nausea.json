@@ -1,0 +1,8 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "minecraft:nausea",
+  "providers": [
+    { "tag": "manors_bounty:wine" },
+    { "tag": "manors_bounty:glass_of_wine_effect" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:corn_seed",
+    "manors_bounty:fig_seed",
+    "manors_bounty:grape_seed",
+    "manors_bounty:cucumber_seed",
+    "manors_bounty:apple_seed",
+    "manors_bounty:orange_seed",
+    "manors_bounty:pomegranate_seed",
+    "manors_bounty:hawthorn_seed",
+    "manors_bounty:strawberry_seed",
+    "manors_bounty:olive_fruit_seed",
+    "manors_bounty:alfalfa_seed",
+    "manors_bounty:lemon_seed",
+    "manors_bounty:mango_seed",
+    "manors_bounty:starfruit_seed",
+    "manors_bounty:avocado_seed",
+    "manors_bounty:cherries_seed",
+    "manors_bounty:pear_seed",
+    "manors_bounty:yuzumelo_seed",
+    "manors_bounty:peach_seed",
+    "manors_bounty:kiwifruit_seed",
+    "manors_bounty:jalapeno_seed",
+    "manors_bounty:apricot_seed",
+    "manors_bounty:tomato_seed",
+    "manors_bounty:bell_pepper_seed",
+    "manors_bounty:hamimelon_seed",
+    "manors_bounty:durian_seed"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "mainInput": [
+    {
+      "item": "manors_bounty:coffee_beans"
+    },
+    {
+      "item": "manors_bounty:coffee_beans"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:coffee_powder"
+  }
+}

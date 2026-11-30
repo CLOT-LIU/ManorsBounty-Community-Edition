@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cbd",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:muscat_grape"
+    },
+    "b": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "c": {
+      "item": "minecraft:stick"
+    },
+    "d": {
+      "item": "manors_bounty:grape"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:grape_twin_paleteria",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/deformed_glass_bottle",
+  "textures": {
+    "all": "manors_bounty:block/deformed_glass_bottle_block",
+    "particle": "manors_bounty:block/deformed_glass_bottle_block",
+    "3": "manors_bounty:block/deformed_glass_bottle_block"
+  },
+  "render_type": "translucent"
+}

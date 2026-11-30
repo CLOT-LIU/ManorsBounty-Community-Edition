@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "manors_bounty:block/raspberry_crop_rare",
+    "particle": "manors_bounty:block/raspberry_crop_1"
+  },
+  "render_type": "cutout_mipped"
+}

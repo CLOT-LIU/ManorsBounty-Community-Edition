@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:scoop_of_tiger_tail_ice_cream"
+    },
+    "b": {
+      "item": "manors_bounty:marshmallow"
+    },
+    "c": {
+      "item": "manors_bounty:starfruit_slice"
+    },
+    "d": {
+      "item": "manors_bounty:grenadine"
+    },
+    "e": {
+      "item": "manors_bounty:eyeball_jelly"
+    },
+    "f": {
+      "item": "manors_bounty:grape_paleteria"
+    },
+    "g": {
+      "item": "manors_bounty:pumpkin_slice"
+    },
+    "h": {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    "i": {
+      "item": "manors_bounty:rainbow_cookie"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:halloween_parfait",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "manors_bounty:block/turquoise_wool"
+  }
+}

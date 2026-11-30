@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:slow_fry",
+  "input": {
+    "item": "manors_bounty:corn_dough"
+  },
+  "output": {
+    "item": "manors_bounty:tostada_shell"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ded",
+    "fgh"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:orange_segment"
+    },
+    "b": {
+      "tag": "forge:fruits/cherry"
+    },
+    "c": {
+      "item": "manors_bounty:vanilla_ice_cream"
+    },
+    "d": {
+      "tag": "forge:fruits/strawberry"
+    },
+    "e": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "f": {
+      "item": "manors_bounty:banana_slice"
+    },
+    "g": {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    "h": {
+      "item": "manors_bounty:mango_slice"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:colorful_fruit_parfait",
+    "count": 1
+  }
+}

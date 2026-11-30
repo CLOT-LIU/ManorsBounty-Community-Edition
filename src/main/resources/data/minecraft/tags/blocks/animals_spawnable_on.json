@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:snow",
+    "manors_bounty:black_dirt",
+    "manors_bounty:snowy_black_dirt"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "manors_bounty:item/jalapeno_powder"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "damage": 0.25
+      },
+      "model": "manors_bounty:item/jalapeno_powder_0"
+    },
+    {
+      "predicate": {
+        "damage": 0.5
+      },
+      "model": "manors_bounty:item/jalapeno_powder_1"
+    },
+    {
+      "predicate": {
+        "damage": 0.75
+      },
+      "model": "manors_bounty:item/jalapeno_powder_2"
+    }
+  ]
+}

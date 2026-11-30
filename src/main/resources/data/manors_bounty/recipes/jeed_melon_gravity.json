@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:melon_gravity",
+  "providers": [
+    { "tag": "manors_bounty:effect_melon_gravity" }
+  ]
+}

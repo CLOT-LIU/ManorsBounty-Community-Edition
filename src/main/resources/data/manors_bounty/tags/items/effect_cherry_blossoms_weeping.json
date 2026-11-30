@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:cherries_foods",
+      "required": false
+    }
+  ]
+}

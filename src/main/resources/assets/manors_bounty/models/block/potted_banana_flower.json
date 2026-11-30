@@ -1,0 +1,11 @@
+{
+  "parent": "manors_bounty:custom/potted_banana_flower",
+  "textures": {
+    "all": "manors_bounty:block/potted_banana_flower",
+    "particle": "manors_bounty:block/potted_banana_flower",
+    "0": "manors_bounty:block/potted_banana_flower",
+    "flower_pot": "minecraft:block/flower_pot",
+    "dirt": "minecraft:block/dirt"
+  },
+  "render_type": "cutout"
+}

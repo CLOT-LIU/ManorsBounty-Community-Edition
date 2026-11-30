@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:wild_jalapeno_slice"
+    },
+    "b": {
+      "item": "manors_bounty:chamoy"
+    },
+    "c": {
+      "item": "manors_bounty:tomato_slice"
+    },
+    "d": {
+      "item": "manors_bounty:cucumber_slice"
+    },
+    "e": {
+      "item": "manors_bounty:cooked_beef_patty"
+    },
+    "f": {
+      "item": "manors_bounty:avocado_slice"
+    },
+    "g": {
+      "item": "manors_bounty:cheddar_cheese_slice"
+    },
+    "h": {
+      "item": "manors_bounty:tostada_shell"
+    },
+    "i": {
+      "item": "manors_bounty:yogurt"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:taco",
+    "count": 1
+  }
+}

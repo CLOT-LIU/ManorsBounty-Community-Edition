@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "minecraft:bucket"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:condensed_milk"
+    },
+    {
+      "item": "minecraft:snowball"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:vanilla_ice_cream_fluid_bucket"
+  }
+}

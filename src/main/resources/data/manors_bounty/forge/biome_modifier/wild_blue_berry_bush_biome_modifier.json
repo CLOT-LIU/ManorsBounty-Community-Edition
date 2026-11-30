@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_coniferous",
+  "features": "manors_bounty:wild_blue_berry_bush",
+  "step": "vegetal_decoration"
+}

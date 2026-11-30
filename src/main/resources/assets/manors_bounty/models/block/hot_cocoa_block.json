@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/hot_cocoa",
+  "textures": {
+    "all": "manors_bounty:block/hot_cocoa_block",
+    "particle": "manors_bounty:block/hot_cocoa_block",
+    "0": "manors_bounty:block/hot_cocoa_block"
+  },
+  "render_type": "solid"
+}

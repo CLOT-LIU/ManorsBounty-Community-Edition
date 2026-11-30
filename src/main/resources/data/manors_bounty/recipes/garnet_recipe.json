@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:garnet_block"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:garnet",
+    "count": 9
+  }
+}

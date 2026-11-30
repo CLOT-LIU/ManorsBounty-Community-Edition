@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:rice_panicle"
+  },
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:raw_rice"
+  },
+  "outgrowths": [
+  {
+    "chance": 0.5,
+    "count": 1,
+    "item": "manors_bounty:raw_rice"
+  }
+],
+  "tool": {
+    "tag": "forge:tools/rolling_pins"
+  }
+}

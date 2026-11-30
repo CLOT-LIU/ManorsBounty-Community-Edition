@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 100,
+  "input": [
+    {
+      "item": "manors_bounty:vanilla_pizza"
+    },
+    {
+      "item": "manors_bounty:cooked_beef_cubes"
+    },
+    {
+      "item": "manors_bounty:green_bell_pepper_slice"
+    },
+    {
+      "item": "manors_bounty:black_olive_fruit"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:supreme_pizza"
+  },
+  "temperature": 150
+}

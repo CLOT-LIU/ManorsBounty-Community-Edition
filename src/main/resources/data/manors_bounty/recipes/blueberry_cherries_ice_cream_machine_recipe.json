@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:ice_cream",
+  "container": {
+    "item": "manors_bounty:ice_cream_cone"
+  },
+  "fluid": {
+    "Amount": 250,
+    "FluidName": "manors_bounty:vanilla_ice_cream_fluid"
+  },
+  "input": [
+    {
+  	  "tag": "forge:fruits/blueberry"
+    },
+    {
+  	  "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:blueberry_cherries_ice_cream"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:bottled_olive_oil"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:castella"
+  },
+  "temperature": 150
+}

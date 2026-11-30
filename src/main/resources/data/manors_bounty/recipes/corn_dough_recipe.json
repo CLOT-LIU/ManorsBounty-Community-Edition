@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:corn_flour"
+    },
+    {
+      "item": "manors_bounty:corn_flour"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:corn_dough",
+    "count": 2
+  }
+}

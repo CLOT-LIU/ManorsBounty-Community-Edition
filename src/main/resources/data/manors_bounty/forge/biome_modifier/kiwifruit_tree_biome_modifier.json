@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_hill",
+  "features": "manors_bounty:kiwifruit_tree",
+  "step": "vegetal_decoration"
+}

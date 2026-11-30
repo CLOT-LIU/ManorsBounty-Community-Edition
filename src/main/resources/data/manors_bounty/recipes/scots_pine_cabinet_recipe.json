@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bab",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:scots_pine_planks"
+    },
+    "b": {
+      "item": "manors_bounty:scots_pine_trapdoor"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:scots_pine_cabinet",
+    "count": 1
+  }
+}

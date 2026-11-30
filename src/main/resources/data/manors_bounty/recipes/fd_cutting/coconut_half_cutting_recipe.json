@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:coconut"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:half_of_coconut",
+      "count": 2
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/axes"
+  }
+}

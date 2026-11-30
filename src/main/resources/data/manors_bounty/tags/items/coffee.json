@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:espresso_con_panna",
+    "manors_bounty:latte",
+    "manors_bounty:americano",
+    "manors_bounty:affogato",
+    "manors_bounty:lavender_latte",
+    "manors_bounty:caramel_macchiato",
+    "manors_bounty:flat_white",
+    "manors_bounty:yuenyeung",
+    "manors_bounty:egg_coffee",
+    "manors_bounty:cappuccino",
+    "manors_bounty:cafe_au_lait",
+    "manors_bounty:mocha_coffee",
+    "manors_bounty:espresso",
+    "manors_bounty:bulletproof_coffee",
+    "manors_bounty:coffee",
+    "manors_bounty:einspanner",
+    "manors_bounty:pumpkin_spice_latte"
+  ]
+}

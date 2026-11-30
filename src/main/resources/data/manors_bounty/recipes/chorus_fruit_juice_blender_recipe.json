@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:ice_cube"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:chorus_fruit_juice"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:rutin_lemonene",
+  "providers": [
+    { "tag": "manors_bounty:effect_rutin_lemonene" }
+  ]
+}

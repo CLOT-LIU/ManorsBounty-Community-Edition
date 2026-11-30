@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    },
+    {
+      "item": "manors_bounty:glass_of_rum"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:canele"
+  },
+  "temperature": 250
+}

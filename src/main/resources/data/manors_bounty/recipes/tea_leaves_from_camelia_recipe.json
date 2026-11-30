@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:camelia"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:tea_leaves",
+    "count": 2
+  }
+}

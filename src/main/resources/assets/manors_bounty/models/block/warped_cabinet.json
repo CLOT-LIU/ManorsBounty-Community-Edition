@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/cabinet",
+  "textures": {
+    "all": "manors_bounty:block/warped_cabinet",
+    "particle": "manors_bounty:block/warped_cabinet",
+    "2": "manors_bounty:block/warped_cabinet"
+  },
+  "render_type": "solid"
+}

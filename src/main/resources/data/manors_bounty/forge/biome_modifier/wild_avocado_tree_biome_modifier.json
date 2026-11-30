@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "sparse_jungle",
+  "features": "manors_bounty:wild_avocado_tree",
+  "step": "vegetal_decoration"
+}

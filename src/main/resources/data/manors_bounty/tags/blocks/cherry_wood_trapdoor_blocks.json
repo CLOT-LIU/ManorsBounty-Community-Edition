@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:cherry_drawer",
+    "manors_bounty:cherries_tree_drawer",
+    "manors_bounty:cherry_cabinet",
+    "manors_bounty:cherries_tree_cabinet"
+  ]
+}

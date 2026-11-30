@@ -1,0 +1,28 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "no_need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:vanilla_ice_cream_fluid_bucket"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+  	  "tag": "forge:fruits/cherry"
+    },
+    {
+  	  "tag": "forge:fruits/cherry"
+    },
+    {
+  	  "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "manors_bounty:scoop_of_cherries_ice_cream"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:fired_foods",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables",
+      "required": false
+    },
+    {
+      "id": "#forge:cookies",
+      "required": false
+    },
+    {
+      "id": "#forge:candy",
+      "required": false
+    },
+    {
+      "id": "#forge:fruits",
+      "required": false
+    }
+  ]
+}

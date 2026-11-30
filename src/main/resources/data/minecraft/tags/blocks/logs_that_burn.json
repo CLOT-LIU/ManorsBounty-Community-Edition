@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:holly_tree_logs",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:nut_tree_logs",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:cinnise_tree_logs",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:myriclave_tree_logs",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/vine_stake_seed",
+  "textures": {
+    "all": "manors_bounty:block/vine_stake_seed",
+    "particle": "manors_bounty:block/vine_stake_none",
+    "0": "manors_bounty:block/vine_stake_seed"
+  },
+  "render_type": "cutout"
+}

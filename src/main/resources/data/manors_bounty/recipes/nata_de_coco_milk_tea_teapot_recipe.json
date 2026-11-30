@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:black_tea_leaves"
+    },
+    {
+      "item": "manors_bounty:nata_de_coco"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:nata_de_coco_milk_tea"
+  }
+}

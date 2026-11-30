@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:corn_flour"
+    },
+    {
+      "item": "manors_bounty:licorice"
+    },
+    {
+      "item": "manors_bounty:brown_sugar"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:licorice_candy",
+    "count": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "experience": 0.35,
+  "cookingtime": 600,
+  "ingredient": {
+    "item": "manors_bounty:pistachio"
+  },
+  "result": "manors_bounty:cooked_pistachio"
+}

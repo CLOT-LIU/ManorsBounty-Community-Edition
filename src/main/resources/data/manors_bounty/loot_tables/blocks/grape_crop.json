@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "name": "state2",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:grape",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:grape_crop",
+              "properties": {
+                "blockstate": 2
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "state3",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:muscat_grape",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:grape_crop",
+              "properties": {
+                "blockstate": 3
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "manors_bounty:blocks/grape_crop"
+}

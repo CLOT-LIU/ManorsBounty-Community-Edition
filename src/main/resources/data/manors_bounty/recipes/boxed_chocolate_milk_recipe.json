@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:boxed_milk"
+    },
+    "b": {
+      "item": "manors_bounty:sweet_hot_cocoa"
+    },
+    "c": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:boxed_chocolate_milk",
+    "count": 1
+  }
+}

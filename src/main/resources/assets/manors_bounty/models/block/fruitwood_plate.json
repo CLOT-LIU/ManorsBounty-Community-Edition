@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/fruitwood_plate",
+  "textures": {
+    "all": "manors_bounty:block/fruitwood_plate",
+    "particle": "manors_bounty:block/fruitwood_plate",
+    "1": "manors_bounty:block/fruitwood_plate"
+  },
+  "render_type": "solid"
+}

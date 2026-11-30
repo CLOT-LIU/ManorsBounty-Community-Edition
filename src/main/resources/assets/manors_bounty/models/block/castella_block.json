@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/castella",
+  "textures": {
+    "all": "manors_bounty:block/castella_block",
+    "particle": "manors_bounty:block/castella_block",
+    "0": "manors_bounty:block/castella_block"
+  },
+  "render_type": "cutout"
+}

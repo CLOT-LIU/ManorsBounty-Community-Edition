@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "nether_wastes",
+  "features": "manors_bounty:pomegranate_tree",
+  "step": "vegetal_decoration"
+}

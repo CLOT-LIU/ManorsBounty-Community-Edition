@@ -1,0 +1,38 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "manors_bounty:mango_slice"
+    },
+    {
+      "item": "manors_bounty:mango_slice"
+    },
+    {
+      "item": "manors_bounty:lime_slice"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:mango_slice"
+    },
+    {
+      "item": "manors_bounty:jalapeno_powder"
+    },
+    {
+      "item": "manors_bounty:chamoy"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:mangonada"
+  }
+}

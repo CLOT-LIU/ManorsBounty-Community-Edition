@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:wooden_slabs",
+      "required": false
+    },
+    "manors_bounty:polished_marble_brick_slab",
+    "manors_bounty:polished_marble_slab",
+    "manors_bounty:marble_slab"
+  ]
+}

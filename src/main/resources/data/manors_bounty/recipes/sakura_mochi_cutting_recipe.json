@@ -1,0 +1,19 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:cooked_rice"
+    },
+    {
+      "item": "manors_bounty:sakura"
+    },
+    {
+      "item": "minecraft:big_dripleaf"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:sakura_mochi"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:wild_vines",
+      "required": false
+    },
+    "manors_bounty:hamimelon_stem",
+    "manors_bounty:vine_stake",
+    "manors_bounty:vine_arbor",
+    "minecraft:bamboo_sapling",
+    {
+      "id": "#manors_bounty:fruit_leaves",
+      "required": false
+    },
+    "minecraft:bamboo",
+    {
+      "id": "#manors_bounty:vine_fruits",
+      "required": false
+    }
+  ]
+}

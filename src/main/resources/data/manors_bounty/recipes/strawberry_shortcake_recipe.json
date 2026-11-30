@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/strawberry"
+    },
+    "b": {
+      "item": "manors_bounty:chocolate"
+    },
+    "c": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "d": {
+      "item": "minecraft:wheat"
+    },
+    "e": {
+      "tag": "forge:edible_eggs"
+    },
+    "f": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:strawberry_shortcake",
+    "count": 1
+  }
+}

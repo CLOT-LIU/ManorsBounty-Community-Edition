@@ -1,0 +1,24 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:donut"
+    },
+    {
+      "item": "manors_bounty:ganache"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:strawberry_donut"
+  }
+}

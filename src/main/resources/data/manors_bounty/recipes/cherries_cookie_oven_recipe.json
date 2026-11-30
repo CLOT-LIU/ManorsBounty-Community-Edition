@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "manors_bounty:cherries_cookie"
+  },
+  "temperature": 200
+}

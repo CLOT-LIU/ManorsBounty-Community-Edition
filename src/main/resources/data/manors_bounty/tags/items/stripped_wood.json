@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:stripped_hawthorn_tree_wood",
+    "manors_bounty:stripped_mango_tree_wood",
+    "manors_bounty:stripped_alpine_tree_wood",
+    "manors_bounty:stripped_avocado_tree_wood",
+    "manors_bounty:stripped_rosaceae_tree_wood",
+    "manors_bounty:stripped_coconut_tree_wood",
+    "manors_bounty:stripped_banana_tree_stalk",
+    "manors_bounty:stripped_pomegranate_tree_wood",
+    "manors_bounty:stripped_starfruit_tree_wood",
+    "manors_bounty:stripped_durian_tree_wood",
+    "manors_bounty:stripped_fig_tree_wood",
+    "manors_bounty:stripped_scots_pine_wood",
+    "manors_bounty:stripped_kiwifruit_tree_wood",
+    "manors_bounty:stripped_olive_tree_wood",
+    "manors_bounty:stripped_rutaceae_tree_wood",
+    "manors_bounty:stripped_cherries_tree_wood"
+  ]
+}

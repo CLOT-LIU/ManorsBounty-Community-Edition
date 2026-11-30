@@ -1,0 +1,18 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "manors_bounty:raw_beef_cubes"
+    },
+    {
+      "item": "manors_bounty:raw_beef_cubes"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:raw_beef_patty"
+  }
+}

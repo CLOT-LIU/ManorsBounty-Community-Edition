@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:coconut_blossom"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:coconut_sugar_caramel",
+    "count": 1
+  }
+}

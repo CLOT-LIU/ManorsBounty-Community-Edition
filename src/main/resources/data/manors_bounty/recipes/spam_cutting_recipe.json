@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:raw_chicken_breast"
+    },
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    }
+  ],
+  "isShaped": false,
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:spam"
+  },
+  "tool": {
+    "tag": "forge:tools/rolling_pins"
+  }
+}

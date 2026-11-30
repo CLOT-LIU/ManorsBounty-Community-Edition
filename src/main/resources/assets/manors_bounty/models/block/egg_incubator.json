@@ -1,0 +1,10 @@
+{
+  "parent": "manors_bounty:custom/egg_incubator",
+  "textures": {
+    "all": "manors_bounty:block/egg_incubator",
+    "particle": "manors_bounty:block/egg_incubator",
+    "0": "manors_bounty:block/egg_incubator",
+    "1": "minecraft:block/redstone_lamp_on"
+  },
+  "render_type": "cutout"
+}

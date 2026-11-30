@@ -1,0 +1,8 @@
+{
+  "parent": "block/flower_pot_cross",
+  "textures": {
+    "plant": "manors_bounty:block/hyacinth",
+    "particle": "manors_bounty:block/hyacinth"
+  },
+  "render_type": "cutout"
+}

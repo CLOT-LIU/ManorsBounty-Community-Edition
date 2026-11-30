@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:dark_chocolate"
+    },
+    "b": {
+      "item": "manors_bounty:cooked_pistachio"
+    },
+    "c": {
+      "item": "manors_bounty:kadayif"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:dubai_chocolate",
+    "count": 2
+  }
+}

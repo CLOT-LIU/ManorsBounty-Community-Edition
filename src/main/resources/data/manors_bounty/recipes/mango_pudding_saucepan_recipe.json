@@ -1,0 +1,30 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:mango_juice"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:mango_slice"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:mango_pudding"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cda",
+    "ec "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:chocolate_chips"
+    },
+    "b": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "c": {
+      "item": "manors_bounty:pineberry"
+    },
+    "d": {
+      "item": "manors_bounty:scoop_of_ice_cream"
+    },
+    "e": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:pink_snowman_paleteria",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:almond_powder"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:meringue"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "item": "manors_bounty:custard"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:lemon_macaron"
+  },
+  "temperature": 150
+}

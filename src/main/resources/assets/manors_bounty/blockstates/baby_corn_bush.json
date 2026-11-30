@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "age=0,rare=false,trimmed=false": { "model": "manors_bounty:block/baby_corn_bush" },
+    "age=1,rare=false,trimmed=false": { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_0" },
+    "age=2,rare=false,trimmed=false": { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_1" },
+    "age=3,rare=false,trimmed=false": { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_2" },
+    "age=4,rare=false,trimmed=false": { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_3" },
+    "age=0,rare=false,trimmed=true":  { "model": "manors_bounty:block/baby_corn_bush" },
+    "age=1,rare=false,trimmed=true":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_0" },
+    "age=2,rare=false,trimmed=true":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_1" },
+    "age=3,rare=false,trimmed=true":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_2" },
+    "age=4,rare=false,trimmed=true":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_3" },
+    "age=0,rare=true,trimmed=false":  { "model": "manors_bounty:block/baby_corn_bush" },
+    "age=1,rare=true,trimmed=false":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_0" },
+    "age=2,rare=true,trimmed=false":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_1" },
+    "age=3,rare=true,trimmed=false":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_2" },
+    "age=4,rare=true,trimmed=false":  { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_3" },
+    "age=0,rare=true,trimmed=true":   { "model": "manors_bounty:block/baby_corn_bush" },
+    "age=1,rare=true,trimmed=true":   { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_0" },
+    "age=2,rare=true,trimmed=true":   { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_1" },
+    "age=3,rare=true,trimmed=true":   { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_2" },
+    "age=4,rare=true,trimmed=true":   { "model": "manors_bounty:block/baby_corn_bush_state_blockstate_3" }
+  }
+}

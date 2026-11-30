@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:wallpaper_block",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:panelled_wallpaper_block",
+      "required": false
+    }
+  ]
+}

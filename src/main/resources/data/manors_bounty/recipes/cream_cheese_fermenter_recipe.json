@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "cookingTime": 2400,
+  "input": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "manors_bounty:yogurt"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:cream_cheese"
+  }
+}

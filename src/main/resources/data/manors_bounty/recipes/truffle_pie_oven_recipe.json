@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:truffle"
+    },
+    {
+      "item": "manors_bounty:truffle"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:truffle_pie"
+  },
+  "temperature": 200
+}

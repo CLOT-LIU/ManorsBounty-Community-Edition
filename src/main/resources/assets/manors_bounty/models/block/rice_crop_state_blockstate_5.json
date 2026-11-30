@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "manors_bounty:block/rice_crop_7_bottom",
+    "particle": "manors_bounty:block/rice_crop_1"
+  },
+  "render_type": "cutout"
+}

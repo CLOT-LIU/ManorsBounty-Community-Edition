@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:coconut_sugar_caramel"
+    },
+    {
+      "item": "manors_bounty:coconut_sugar_caramel"
+    },
+    {
+      "item": "manors_bounty:custard"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:caramel_chocolate_cake"
+  },
+  "temperature": 150
+}

@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:fast_fry",
+  "input": {
+    "item": "minecraft:baked_potato"
+  },
+  "output": {
+    "item": "manors_bounty:fries"
+  }
+}

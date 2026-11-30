@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:wool_carpets"
+    },
+    {
+      "item": "manors_bounty:lavender_dye"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:lavender_carpet",
+    "count": 1
+  }
+}

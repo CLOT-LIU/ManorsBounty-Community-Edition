@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:baguette"
+  },
+  "temperature": 250
+}

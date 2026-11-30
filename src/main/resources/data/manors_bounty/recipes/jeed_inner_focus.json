@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:inner_focus",
+  "providers": [
+    { "tag": "manors_bounty:coffee_effect" }
+  ]
+}

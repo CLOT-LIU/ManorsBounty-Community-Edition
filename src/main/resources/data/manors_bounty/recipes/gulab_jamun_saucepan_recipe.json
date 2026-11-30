@@ -1,0 +1,36 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:bottled_olive_oil"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:flour"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:apricot_kernel"
+    },
+    {
+      "item": "manors_bounty:saffron"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:rosa_water"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:gulab_jamun"
+  }
+}

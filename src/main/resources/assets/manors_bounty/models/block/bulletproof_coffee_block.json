@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/bulletproof_coffee",
+  "textures": {
+    "all": "manors_bounty:block/bulletproof_coffee_block",
+    "particle": "manors_bounty:block/bulletproof_coffee_block",
+    "2": "manors_bounty:block/bulletproof_coffee_block"
+  },
+  "render_type": "solid"
+}

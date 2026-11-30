@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:dim_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 1200,
+  "input": [
+    {
+      "tag": "forge:fruits/grape"
+    },
+    {
+      "tag": "forge:fruits/grape"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:red_wine"
+  }
+}

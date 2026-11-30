@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:bright_fermentation",
+  "cookingTime": 600,
+  "input": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "manors_bounty:yogurt"
+    },
+    {
+      "item": "manors_bounty:fig_slice"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:mozzarella_cheese_wheel"
+  }
+}

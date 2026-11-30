@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:wild_coconut_tree_1",
+            "random_rotation": true,
+            "random_mirror": true,
+            "ignored_blocks": "minecraft:air",
+            "offset": [
+              -3,
+              0,
+              -7
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:wild_coconut_tree_2",
+            "random_rotation": true,
+            "random_mirror": true,
+            "ignored_blocks": "minecraft:air",
+            "offset": [
+              -3,
+              0,
+              -6
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:wild_coconut_tree_2",
+            "random_rotation": true,
+            "random_mirror": true,
+            "ignored_blocks": "minecraft:air",
+            "offset": [
+              -3,
+              0,
+              -6
+            ]
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
+}

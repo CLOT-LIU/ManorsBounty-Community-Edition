@@ -1,0 +1,33 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:cooked_cashew"
+    },
+    {
+      "item": "manors_bounty:cooked_cashew"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:rosa_water"
+    },
+    {
+      "item": "manors_bounty:saffron"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "minecraft:iron_nugget"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:kaju_katli"
+  }
+}

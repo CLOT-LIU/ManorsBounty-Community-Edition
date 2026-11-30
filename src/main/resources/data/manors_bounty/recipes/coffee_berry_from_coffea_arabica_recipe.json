@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:coffea_arabica"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:coffee_berry",
+    "count": 2
+  }
+}

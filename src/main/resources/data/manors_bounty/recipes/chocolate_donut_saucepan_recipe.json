@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:donut"
+    },
+    {
+      "item": "manors_bounty:rainbow_sprinkles"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:chocolate_donut"
+  }
+}

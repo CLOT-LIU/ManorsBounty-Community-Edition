@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:ice_cream",
+      "required": false
+    },
+    "manors_bounty:ice_cream_cone"
+  ]
+}

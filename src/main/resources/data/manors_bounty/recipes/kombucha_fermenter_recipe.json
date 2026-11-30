@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "cookingTime": 600,
+  "input": [
+    {
+      "tag": "manors_bounty:tea_base"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:nata_de_coco"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:kombucha"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:coffee_powder"
+    },
+    {
+      "item": "manors_bounty:hk_milk_tea"
+    },
+    {
+      "item": "manors_bounty:condensed_milk"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:yuenyeung"
+  }
+}

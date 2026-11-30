@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:has_structure/village_savanna",
+  "features": "manors_bounty:wild_cherry_tomatoes_bush",
+  "step": "vegetal_decoration"
+}

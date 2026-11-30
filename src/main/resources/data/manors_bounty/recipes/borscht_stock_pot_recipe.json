@@ -1,0 +1,41 @@
+{
+  "type": "manors_bounty_machine:stock_pot",
+  "container": {
+    "item": "manors_bounty:marble_bowl"
+  },
+  "cookingTime": 200,
+  "mainInput": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:beetroot_slice"
+    },
+    {
+      "item": "manors_bounty:beetroot_slice"
+    },
+    {
+      "item": "manors_bounty:tomato_slice"
+    },
+    {
+      "item": "manors_bounty:carrot_slice"
+    },
+    {
+      "item": "manors_bounty:potato_slice"
+    },
+    {
+      "tag": "forge:raw_beef"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:salt_shaker"
+    },
+    {
+      "item": "manors_bounty:yogurt"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:borscht"
+  }
+}

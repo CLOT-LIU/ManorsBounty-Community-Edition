@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:bright_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 600,
+  "input": [
+    {
+      "item": "manors_bounty:prune"
+    },
+    {
+      "item": "manors_bounty:jalapeno"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:lime_slice"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:chamoy"
+  }
+}

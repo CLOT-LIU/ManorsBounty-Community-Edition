@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "tag": "forge:flour"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:butter"
+    }
+  ],
+  "isShaped": false,
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:sweet_dough"
+  }
+}

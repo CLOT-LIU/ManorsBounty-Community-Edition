@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/drawer_open",
+  "textures": {
+    "all": "manors_bounty:block/cherry_drawer",
+    "particle": "manors_bounty:block/cherry_drawer",
+    "11": "manors_bounty:block/cherry_drawer"
+  },
+  "render_type": "solid"
+}

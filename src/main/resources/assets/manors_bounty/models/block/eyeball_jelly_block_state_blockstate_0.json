@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/eyeball_jelly_2",
+  "textures": {
+    "all": "manors_bounty:block/eyeball_jelly",
+    "particle": "manors_bounty:block/eyeball_jelly",
+    "0": "manors_bounty:block/eyeball_jelly"
+  },
+  "render_type": "cutout"
+}

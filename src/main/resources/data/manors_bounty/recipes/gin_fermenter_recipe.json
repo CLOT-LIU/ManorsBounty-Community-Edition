@@ -1,0 +1,30 @@
+{
+  "type": "manors_bounty_machine:bright_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 1200,
+  "input": [
+  	[
+      {
+        "item": "minecraft:wheat"
+      },
+      {
+        "tag": "forge:crops/corn"
+      }
+    ],
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "tag": "forge:fruits/juniper_berry"
+    },
+    {
+      "item": "manors_bounty:lavender"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:gin"
+  }
+}

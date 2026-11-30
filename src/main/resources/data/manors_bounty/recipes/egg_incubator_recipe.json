@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "b b",
+    "bdb"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:hay_nest"
+    },
+    "b": {
+      "item": "manors_bounty:vine_arbor"
+    },
+    "d": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:egg_incubator",
+    "count": 1
+  }
+}

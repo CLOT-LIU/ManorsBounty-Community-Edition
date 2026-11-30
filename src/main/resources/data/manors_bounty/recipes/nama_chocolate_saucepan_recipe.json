@@ -1,0 +1,27 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:butter"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:cocoa_powder"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:nama_chocolate"
+  }
+}

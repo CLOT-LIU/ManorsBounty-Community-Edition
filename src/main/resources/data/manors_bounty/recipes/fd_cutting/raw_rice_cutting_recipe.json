@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:rice_panicle"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:raw_rice"
+    },
+    {
+      "item": "manors_bounty:raw_rice",
+      "chance": 0.5
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/rolling_pins"
+  }
+}

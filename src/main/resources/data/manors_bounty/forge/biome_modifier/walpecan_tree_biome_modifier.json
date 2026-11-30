@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "meadow",
+  "features": "manors_bounty:walpecan_tree",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:banana_tree_4block",
+            "ignored_blocks": "minecraft:air"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:banana_tree_4block",
+            "ignored_blocks": "minecraft:air"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:banana_tree_5block",
+            "ignored_blocks": "minecraft:air"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:banana_tree_5block",
+            "ignored_blocks": "minecraft:air"
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "manors_bounty:structure_feature",
+          "config": {
+            "structure": "manors_bounty:banana_tree_6block",
+            "ignored_blocks": "minecraft:air"
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/fig"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:fig_slice",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:fig_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

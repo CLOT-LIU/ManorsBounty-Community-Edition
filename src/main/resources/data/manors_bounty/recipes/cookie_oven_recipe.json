@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "minecraft:cookie"
+  },
+  "temperature": 200
+}

@@ -1,0 +1,35 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "manors_bounty:cooked_pistachio"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "manors_bounty:marshmallow"
+    },
+    {
+      "item": "manors_bounty:pineapple_slice"
+    },
+    {
+      "item": "manors_bounty:cooked_walpecan"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:watergate_salad"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/yuenyeung",
+  "textures": {
+    "all": "manors_bounty:block/yuenyeung_block",
+    "particle": "manors_bounty:block/yuenyeung_block",
+    "1": "manors_bounty:block/yuenyeung_block"
+  },
+  "render_type": "solid"
+}

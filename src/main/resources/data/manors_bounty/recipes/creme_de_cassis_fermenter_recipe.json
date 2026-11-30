@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:dim_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 1200,
+  "input": [
+    {
+      "item": "manors_bounty:blackcurrant"
+    },
+    {
+      "item": "manors_bounty:blackcurrant"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:vodka"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:creme_de_cassis"
+  }
+}

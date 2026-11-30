@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "fgf"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "b": {
+      "item": "manors_bounty:cocoa_powder"
+    },
+    "c": {
+      "item": "manors_bounty:espresso"
+    },
+    "d": {
+      "item": "manors_bounty:cream_cheese"
+    },
+    "e": {
+      "item": "manors_bounty:glass_of_rum"
+    },
+    "f": {
+      "item": "manors_bounty:savoiardi"
+    },
+    "g": {
+      "tag": "forge:edible_eggs"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:tiramisu",
+    "count": 1
+  }
+}

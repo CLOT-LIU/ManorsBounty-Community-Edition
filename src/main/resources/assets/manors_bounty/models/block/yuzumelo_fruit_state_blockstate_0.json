@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/yuzumelo_crop_2",
+  "textures": {
+    "all": "manors_bounty:block/yuzumelo_block_2",
+    "particle": "manors_bounty:block/yuzumelo_block_1",
+    "missing": "manors_bounty:block/yuzumelo_block_2"
+  },
+  "render_type": "solid"
+}

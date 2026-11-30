@@ -1,0 +1,21 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:fragrant",
+  "providers": [
+    { "item": "manors_bounty:matcha_pon_de_ring" },
+    { "item": "manors_bounty:matcha_cookie" },
+    { "item": "manors_bounty:matcha_latte" },
+    { "item": "manors_bounty:kombucha" },
+    { "item": "manors_bounty:green_tea" },
+    { "item": "manors_bounty:black_tea" },
+    { "item": "manors_bounty:earl_grey_tea" },
+    { "item": "manors_bounty:fruit_flavored_kombucha" },
+    { "item": "manors_bounty:boxed_lemon_tea" },
+    { "item": "manors_bounty:saffron_tea" },
+    { "item": "manors_bounty:russian_tea" },
+    { "item": "manors_bounty:po_cha" },
+    { "item": "manors_bounty:jasmine_tea" },
+    { "item": "manors_bounty:floral_kombucha" },
+    { "item": "manors_bounty:matcha" }
+  ]
+}

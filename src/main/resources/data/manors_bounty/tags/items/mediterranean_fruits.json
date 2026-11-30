@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:muscat_grape",
+    "manors_bounty:grape",
+    "manors_bounty:olive_fruit",
+    "manors_bounty:black_olive_fruit",
+    "manors_bounty:fig"
+  ]
+}

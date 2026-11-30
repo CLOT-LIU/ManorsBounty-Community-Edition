@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:cooked_mallard_duck"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:cooked_duck_breast",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:cooked_duck_neck"
+    },
+    {
+      "item": "manors_bounty:cooked_duck_wing",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:cooked_duck_drumstick",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:cooked_duck_foot",
+      "count": 2
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

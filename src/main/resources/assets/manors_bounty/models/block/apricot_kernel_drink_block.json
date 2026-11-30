@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/apricot_kernel_drink",
+  "textures": {
+    "all": "manors_bounty:block/apricot_kernel_drink_block",
+    "particle": "manors_bounty:block/apricot_kernel_drink_block",
+    "0": "manors_bounty:block/apricot_kernel_drink_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a a",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:paper"
+    },
+    "b": {
+      "item": "minecraft:bricks"
+    },
+    "c": {
+      "tag": "minecraft:slabs"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:panelled_wallpaper_block",
+    "count": 1
+  }
+}

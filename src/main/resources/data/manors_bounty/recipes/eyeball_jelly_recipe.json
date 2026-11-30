@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "tag": "forge:dyes"
+    },
+    {
+      "item": "manors_bounty:grenadine"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:eyeball_jelly",
+    "count": 2
+  }
+}

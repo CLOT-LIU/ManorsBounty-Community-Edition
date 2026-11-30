@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:wild_jalapeno"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:wild_jalapeno_slice",
+      "count": 3
+    },
+    {
+      "item": "manors_bounty:jalapeno_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

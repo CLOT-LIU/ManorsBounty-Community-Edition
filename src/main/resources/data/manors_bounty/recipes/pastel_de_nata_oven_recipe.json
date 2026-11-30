@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    }
+  ],
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:pastel_de_nata"
+  },
+  "temperature": 250
+}

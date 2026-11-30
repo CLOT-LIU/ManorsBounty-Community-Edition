@@ -1,0 +1,30 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "manors_bounty:dried_jalapeno"
+    },
+    {
+      "item": "manors_bounty:dried_jalapeno"
+    },
+    {
+      "item": "manors_bounty:dried_jalapeno"
+    },
+    {
+      "item": "manors_bounty:dried_jalapeno"
+    },
+    {
+      "item": "manors_bounty:dried_jalapeno"
+    },
+    {
+      "item": "manors_bounty:dried_jalapeno"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:jalapeno_powder"
+  }
+}

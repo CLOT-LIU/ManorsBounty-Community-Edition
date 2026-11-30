@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:cinnamon_powder"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:baked_apple"
+  },
+  "temperature": 200
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:wheat"
+    },
+    "b": {
+      "item": "manors_bounty:rainbow_chocolate_candies"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:rainbow_cookie",
+    "count": 2
+  }
+}

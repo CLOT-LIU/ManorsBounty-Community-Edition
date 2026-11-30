@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:yuenyeung",
+    "manors_bounty:coffee_jelly",
+    "manors_bounty:latte",
+    "manors_bounty:cappuccino",
+    "manors_bounty:cafe_au_lait",
+    "manors_bounty:mocha_coffee",
+    "manors_bounty:americano",
+    "manors_bounty:lavender_latte",
+    "manors_bounty:irish_coffee"
+  ]
+}

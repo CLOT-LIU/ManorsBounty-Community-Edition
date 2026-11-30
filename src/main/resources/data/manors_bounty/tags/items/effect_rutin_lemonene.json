@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:yuzumelo_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:lemon_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:orange_foods",
+      "required": false
+    }
+  ]
+}

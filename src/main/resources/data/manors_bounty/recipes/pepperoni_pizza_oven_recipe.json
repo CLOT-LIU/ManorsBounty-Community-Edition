@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 100,
+  "input": [
+    {
+      "item": "manors_bounty:vanilla_pizza"
+    },
+    {
+      "item": "manors_bounty:sausage"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:pepperoni_pizza"
+  },
+  "temperature": 150
+}

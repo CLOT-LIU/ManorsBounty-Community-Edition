@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:rainbow_chocolate_candies"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "manors_bounty:rainbow_cookie"
+  },
+  "temperature": 200
+}

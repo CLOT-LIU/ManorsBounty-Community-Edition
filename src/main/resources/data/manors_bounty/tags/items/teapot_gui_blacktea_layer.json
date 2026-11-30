@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:black_tea",
+    "manors_bounty:earl_grey_tea",
+    "manors_bounty:suutei_tsai",
+    "manors_bounty:saffron_tea",
+    "manors_bounty:russian_tea",
+    "manors_bounty:po_cha"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:brown_sugar"
+    },
+    {
+      "item": "manors_bounty:brown_sugar"
+    },
+    {
+      "item": "manors_bounty:sago"
+    },
+    {
+      "item": "manors_bounty:sago"
+    },
+    {
+      "item": "manors_bounty:sago"
+    }
+  ],
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:boba"
+  }
+}

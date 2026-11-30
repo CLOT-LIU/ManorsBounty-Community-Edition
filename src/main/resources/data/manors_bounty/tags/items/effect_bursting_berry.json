@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:holly_berry_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:strawberry_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:raspberry_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:glow_berries_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:blueberry_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:cranberry_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:blackcurrant_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:sweet_berries_foods",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:topaz_block"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:topaz",
+    "count": 9
+  }
+}

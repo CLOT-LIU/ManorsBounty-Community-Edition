@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:matcha_powder"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:lucky_clover"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:matcha_latte"
+  }
+}

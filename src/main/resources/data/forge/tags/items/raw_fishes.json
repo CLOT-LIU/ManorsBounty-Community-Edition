@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:raw_cod_slice",
+    "manors_bounty:fugu_slice",
+    "manors_bounty:tropical_fish_slice",
+    "minecraft:cod",
+    "minecraft:salmon",
+    "manors_bounty:raw_salmon_slice"
+  ]
+}

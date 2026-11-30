@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:dark_wrath",
+  "providers": [
+    { "tag": "manors_bounty:effect_dark_wrath" }
+  ]
+}

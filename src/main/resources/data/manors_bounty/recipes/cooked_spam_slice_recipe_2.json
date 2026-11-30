@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "misc",
+  "experience": 0.35,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "manors_bounty:spam_slice"
+  },
+  "result": "manors_bounty:cooked_spam_slice"
+}

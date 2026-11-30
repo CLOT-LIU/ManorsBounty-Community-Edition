@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "crimson_forest",
+  "features": "manors_bounty:myriclave_tree",
+  "step": "vegetal_decoration"
+}

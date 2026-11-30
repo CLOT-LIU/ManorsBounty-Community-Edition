@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bab",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:cherry_planks"
+    },
+    "b": {
+      "item": "minecraft:cherry_trapdoor"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:cherry_cabinet",
+    "count": 1
+  }
+}

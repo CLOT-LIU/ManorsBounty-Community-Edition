@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "aba",
+    "ca "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:kiwifruit_slice"
+    },
+    "b": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "c": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:kiwifruit_paleteria",
+    "count": 1
+  }
+}

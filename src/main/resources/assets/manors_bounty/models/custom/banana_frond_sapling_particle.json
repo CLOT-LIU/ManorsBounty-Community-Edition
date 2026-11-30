@@ -1,0 +1,6 @@
+{
+  "parent": "manors_bounty:displaysettings/banana_frond_block",
+  "textures": {
+    "particle": "manors_bounty:block/banana_frond_block_none"
+  }
+}

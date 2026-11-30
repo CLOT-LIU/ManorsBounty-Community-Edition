@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:cyan_wallpaper_block",
+    "manors_bounty:light_blue_wallpaper_block",
+    "manors_bounty:brown_wallpaper_block",
+    "manors_bounty:yellow_wallpaper_block",
+    "manors_bounty:orange_wallpaper_block",
+    "manors_bounty:magenta_wallpaper_block",
+    "manors_bounty:wallpaper_block",
+    "manors_bounty:green_wallpaper_block",
+    "manors_bounty:snow_wallpaper_block",
+    "manors_bounty:black_wallpaper_block",
+    "manors_bounty:white_wallpaper_block",
+    "manors_bounty:lime_wallpaper_block",
+    "manors_bounty:gray_wallpaper_block",
+    "manors_bounty:purple_wallpaper_block",
+    "manors_bounty:turquoise_wallpaper_block",
+    "manors_bounty:lavender_wallpaper_block",
+    "manors_bounty:light_gray_wallpaper_block",
+    "manors_bounty:blue_wallpaper_block",
+    "manors_bounty:pink_wallpaper_block",
+    "manors_bounty:red_wallpaper_block"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:truffle_pie_slice"
+    },
+    {
+      "item": "manors_bounty:truffle_pie_slice"
+    },
+    {
+      "item": "manors_bounty:truffle_pie_slice"
+    },
+    {
+      "item": "manors_bounty:truffle_pie_slice"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:truffle_pie",
+    "count": 1
+  }
+}

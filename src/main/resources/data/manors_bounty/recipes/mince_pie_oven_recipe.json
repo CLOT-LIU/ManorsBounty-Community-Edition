@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:raisins"
+    },
+    {
+      "item": "manors_bounty:green_apple_slice"
+    },
+    {
+      "item": "manors_bounty:glass_of_rum"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:mince_pie"
+  },
+  "temperature": 200
+}

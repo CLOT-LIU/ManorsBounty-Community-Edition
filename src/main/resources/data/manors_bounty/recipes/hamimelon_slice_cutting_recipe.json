@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "tag": "forge:fruits/hamimelon"
+  },
+  "output": {
+    "count": 9,
+    "item": "manors_bounty:hamimelon_slice"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

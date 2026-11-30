@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:fast_fry",
+  "input": {
+    "item": "minecraft:cooked_porkchop"
+  },
+  "output": {
+    "item": "manors_bounty:fried_porkchop"
+  }
+}

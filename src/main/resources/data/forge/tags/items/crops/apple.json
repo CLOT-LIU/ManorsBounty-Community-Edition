@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:fruits/green_apple",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:rosa_fruits",
+      "required": false
+    },
+    "manors_bounty:kiwifruit",
+    "manors_bounty:starfruit",
+    "manors_bounty:young_coconut",
+    "manors_bounty:olive_fruit",
+    "manors_bounty:coconut",
+    "manors_bounty:mango",
+    "manors_bounty:pomegranate",
+    "manors_bounty:cherries",
+    {
+      "id": "#manors_bounty:ruta_fruits",
+      "required": false
+    },
+    "manors_bounty:musang_king_durian",
+    "manors_bounty:hawthorn",
+    "manors_bounty:gold_kiwifruit",
+    "manors_bounty:avocado",
+    "manors_bounty:black_olive_fruit",
+    "manors_bounty:fig"
+  ]
+}

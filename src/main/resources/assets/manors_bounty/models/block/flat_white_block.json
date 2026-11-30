@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/flat_white",
+  "textures": {
+    "all": "manors_bounty:block/flat_white_block",
+    "particle": "manors_bounty:block/flat_white_block",
+    "1": "manors_bounty:block/flat_white_block"
+  },
+  "render_type": "cutout_mipped"
+}

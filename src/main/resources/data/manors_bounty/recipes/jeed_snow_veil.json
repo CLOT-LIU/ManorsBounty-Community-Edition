@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:snow_veil",
+  "providers": [
+    { "tag": "manors_bounty:ice_cream_effect" }
+  ]
+}

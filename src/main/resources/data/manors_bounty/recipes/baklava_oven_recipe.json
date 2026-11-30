@@ -1,0 +1,57 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:cooked_pistachio"
+    },
+    [
+    	{
+    	  "item": "manors_bounty:cooked_peanut"
+    	},
+    	{
+    	  "item": "manors_bounty:pine_nut"
+    	},
+    	{
+    	  "item": "manors_bounty:apricot_kernel"
+    	},
+    	{
+    	  "item": "manors_bounty:cooked_hazelnut"
+    	},
+    	{
+    	  "item": "manors_bounty:cooked_almond"
+    	},
+    	{
+    	  "item": "manors_bounty:cooked_walpecan"
+    	},
+	    {
+	      "item": "manors_bounty:cooked_chestnut"
+	    },
+	    {
+	      "item": "manors_bounty:cooked_cashew"
+	    }
+	],
+    [
+    	{
+    	  "item": "manors_bounty:rosa_water"
+    	},
+    	{
+    	  "item": "manors_bounty:orange_blossom_water"
+    	}
+    ]
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:baklava"
+  },
+  "temperature": 200
+}

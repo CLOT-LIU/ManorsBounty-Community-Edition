@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:fast_fry",
+  "input": {
+    "item": "minecraft:dried_kelp"
+  },
+  "output": {
+    "item": "manors_bounty:nori"
+  }
+}

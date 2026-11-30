@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:catalyst_type_c",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:catalyst_type_a",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:catalyst_type_b",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:catalyst_type_x",
+      "required": false
+    }
+  ]
+}

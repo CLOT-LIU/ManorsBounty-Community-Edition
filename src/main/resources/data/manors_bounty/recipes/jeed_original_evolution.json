@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:original_evolution",
+  "providers": [
+    { "tag": "manors_bounty:effect_original_evolution" }
+  ]
+}

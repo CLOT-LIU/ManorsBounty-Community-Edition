@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:brandy",
+    "manors_bounty:rum",
+    "manors_bounty:gin",
+    "manors_bounty:red_wine",
+    "manors_bounty:starfruit_wine",
+    "manors_bounty:absinthe",
+    "manors_bounty:white_wine",
+    "manors_bounty:beer",
+    "manors_bounty:sake",
+    "manors_bounty:creme_de_cassis",
+    "manors_bounty:vodka",
+    "manors_bounty:kvass",
+    "manors_bounty:champagne",
+    "manors_bounty:whiskey",
+    "manors_bounty:umeshu"
+  ]
+}

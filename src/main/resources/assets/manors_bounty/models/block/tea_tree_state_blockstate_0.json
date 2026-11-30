@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/tea_tree",
+  "textures": {
+    "all": "manors_bounty:block/tea_tree",
+    "particle": "manors_bounty:block/tea_tree",
+    "0": "manors_bounty:block/tea_tree"
+  },
+  "render_type": "cutout"
+}

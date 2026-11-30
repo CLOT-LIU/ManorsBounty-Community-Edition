@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:pineapple_juice"
+    },
+    {
+      "item": "manors_bounty:coconut_milk"
+    },
+    {
+      "item": "manors_bounty:glass_of_rum"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    },
+    {
+      "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:pina_colada"
+  }
+}

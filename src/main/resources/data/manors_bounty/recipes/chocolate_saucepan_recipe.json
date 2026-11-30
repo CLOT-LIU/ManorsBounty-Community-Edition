@@ -1,0 +1,28 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:cocoa_powder"
+    },
+    {
+      "item": "manors_bounty:cocoa_powder"
+    },
+    {
+      "item": "manors_bounty:cocoa_butter"
+    },
+    {
+      "item": "manors_bounty:cocoa_butter"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:chocolate"
+  }
+}

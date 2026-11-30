@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cbd",
+    "efg"
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/cherry"
+    },
+    "b": {
+      "item": "manors_bounty:scoop_of_ice_cream"
+    },
+    "c": {
+      "item": "manors_bounty:ganache"
+    },
+    "d": {
+      "item": "manors_bounty:grenadine"
+    },
+    "e": {
+      "item": "manors_bounty:rainbow_chocolate_candies"
+    },
+    "f": {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    "g": {
+      "item": "manors_bounty:banana_bunch"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:goofy_goober_sundae",
+    "count": 1
+  }
+}

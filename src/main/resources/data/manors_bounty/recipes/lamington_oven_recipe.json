@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:grated_coconut"
+    }
+  ],
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:lamington"
+  },
+  "temperature": 200
+}

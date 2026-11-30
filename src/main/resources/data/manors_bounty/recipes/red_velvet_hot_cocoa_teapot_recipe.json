@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:cocoa_powder"
+    },
+    {
+      "item": "manors_bounty:beetroot_slice"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:marshmallow"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:red_velvet_hot_cocoa"
+  }
+}

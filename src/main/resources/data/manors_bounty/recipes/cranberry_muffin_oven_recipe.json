@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 100,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "tag": "forge:fruits/cranberry"
+    },
+    {
+      "tag": "forge:fruits/cranberry"
+    }
+  ],
+  "output": {
+    "count": 4,
+    "item": "manors_bounty:cranberry_muffin"
+  },
+  "temperature": 250
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "item": "manors_bounty:snow_dye"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:snow_wool",
+    "count": 1
+  }
+}

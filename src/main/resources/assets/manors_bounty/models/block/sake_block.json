@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/sake",
+  "textures": {
+    "all": "manors_bounty:block/sake_block",
+    "particle": "manors_bounty:block/sake_block",
+    "0": "manors_bounty:block/sake_block"
+  },
+  "render_type": "cutout"
+}

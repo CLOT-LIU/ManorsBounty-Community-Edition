@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "cookingTime": 600,
+  "input": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:yogurt"
+  }
+}

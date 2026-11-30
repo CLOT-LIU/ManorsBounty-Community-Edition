@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:creme_de_cassis"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:glass_of_creme_de_cassis",
+    "count": 3
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "item": "manors_bounty:mozzarella_cheese_slice"
+    },
+    {
+      "item": "manors_bounty:mozzarella_cheese_slice"
+    },
+    {
+      "item": "manors_bounty:musang_king_durian_flesh"
+    },
+    {
+      "item": "manors_bounty:musang_king_durian_flesh"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:durian_pizza"
+  },
+  "temperature": 250
+}

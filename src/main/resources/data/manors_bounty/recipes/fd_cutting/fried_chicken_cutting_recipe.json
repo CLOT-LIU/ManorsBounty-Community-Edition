@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:fried_chicken"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:karaage",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:fried_drumstick",
+      "count": 2
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

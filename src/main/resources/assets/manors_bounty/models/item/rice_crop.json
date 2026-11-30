@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "manors_bounty:item/rice_panicle"
+  },
+  "render_type": "translucent"
+}

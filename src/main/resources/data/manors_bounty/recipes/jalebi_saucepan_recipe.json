@@ -1,0 +1,38 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:flour"
+    },
+    {
+      "item": "manors_bounty:yogurt"
+    },
+    {
+      "item": "minecraft:orange_dye"
+    },
+    {
+      "item": "manors_bounty:bottled_olive_oil"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    [
+    	{
+      "item": "manors_bounty:rosa_water"
+    	},
+    	{
+      "item": "manors_bounty:orange_blossom_water"
+    	}
+    ],
+    {
+      "item": "manors_bounty:saffron"
+    }
+  ],
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:jalebi"
+  }
+}

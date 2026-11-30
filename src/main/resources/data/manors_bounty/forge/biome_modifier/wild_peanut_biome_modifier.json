@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_savanna",
+  "features": "manors_bounty:wild_peanut",
+  "step": "vegetal_decoration"
+}

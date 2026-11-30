@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/plate",
+  "textures": {
+    "all": "manors_bounty:block/plate",
+    "particle": "manors_bounty:block/plate",
+    "1": "manors_bounty:block/plate"
+  },
+  "render_type": "solid"
+}

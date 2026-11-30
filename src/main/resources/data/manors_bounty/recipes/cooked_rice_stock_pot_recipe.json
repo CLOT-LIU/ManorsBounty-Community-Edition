@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:stock_pot",
+  "container": {
+    "item": "manors_bounty:fruitwood_bowl"
+  },
+  "cookingTime": 200,
+  "mainInput": [
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:cooked_rice"
+  }
+}

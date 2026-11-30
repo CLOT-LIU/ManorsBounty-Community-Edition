@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:dim_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 2400,
+  "input": [
+    {
+      "item": "manors_bounty:white_wine"
+    },
+    {
+      "tag": "forge:fruits/cherry"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:brandy"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:glass_of_gin"
+    },
+    {
+      "item": "manors_bounty:grenadine"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "tag": "forge:fruits/raspberry"
+    },
+    {
+      "tag": "forge:fruits/raspberry"
+    },
+    {
+      "tag": "forge:fruits/raspberry"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:clover_club"
+  }
+}

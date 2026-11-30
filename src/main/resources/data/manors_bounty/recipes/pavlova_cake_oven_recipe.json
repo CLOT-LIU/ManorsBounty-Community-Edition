@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:meringue"
+    },
+    {
+      "item": "manors_bounty:meringue"
+    },
+    {
+      "item": "manors_bounty:kiwifruit_slice"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "item": "manors_bounty:passion_fruit_slice"
+    },
+    {
+      "tag": "forge:fruits/raspberry"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:pavlova_cake"
+  },
+  "temperature": 150
+}

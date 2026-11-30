@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:wallnut_first_aid",
+  "providers": [
+    { "tag": "manors_bounty:nut_effect" }
+  ]
+}

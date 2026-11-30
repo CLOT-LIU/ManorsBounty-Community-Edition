@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:pizza",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:can_place_cakes",
+      "required": false
+    }
+  ]
+}

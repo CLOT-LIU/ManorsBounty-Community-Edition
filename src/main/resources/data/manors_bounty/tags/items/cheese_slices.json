@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:mozzarella_cheese_slice",
+    "manors_bounty:cheddar_cheese_slice",
+    "manors_bounty:emmental_cheese_slice"
+  ]
+}

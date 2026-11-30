@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_fence_gate",
+  "textures": {
+    "texture": "manors_bounty:block/rutaceae_tree_planks",
+    "particle": "manors_bounty:block/rutaceae_tree_planks"
+  },
+  "render_type": "solid"
+}

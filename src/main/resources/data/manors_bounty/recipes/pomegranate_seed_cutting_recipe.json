@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:pomegranate_wedge"
+  },
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:pomegranate_seed"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

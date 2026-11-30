@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:black_tea_leaves"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    },
+    {
+      "item": "manors_bounty:butter"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:suutei_tsai"
+  }
+}

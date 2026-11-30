@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/drawer",
+  "textures": {
+    "all": "manors_bounty:block/rosaceae_tree_drawer",
+    "particle": "manors_bounty:block/rosaceae_tree_drawer",
+    "11": "manors_bounty:block/rosaceae_tree_drawer"
+  },
+  "render_type": "solid"
+}

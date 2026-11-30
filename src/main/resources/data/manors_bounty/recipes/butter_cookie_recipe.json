@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:wheat"
+    },
+    "b": {
+      "item": "manors_bounty:butter"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:butter_cookie",
+    "count": 2
+  }
+}

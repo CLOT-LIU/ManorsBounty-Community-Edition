@@ -1,0 +1,24 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "cookingTime": 1200,
+  "input": [
+    {
+      "item": "manors_bounty:kombucha"
+    },
+    {
+      "item": "manors_bounty:rose"
+    },
+    {
+      "item": "minecraft:oxeye_daisy"
+    },
+    {
+      "item": "manors_bounty:lavender"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:floral_kombucha"
+  }
+}

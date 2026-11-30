@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "manors_bounty:turquoise_glass"
+    },
+    {
+      "item": "manors_bounty:turquoise_glass"
+    },
+    {
+      "item": "manors_bounty:turquoise_glass"
+    },
+    {
+      "item": "manors_bounty:turquoise_glass"
+    },
+    {
+      "item": "manors_bounty:turquoise_glass"
+    },
+    {
+      "item": "manors_bounty:turquoise_glass"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:turquoise_glasspane",
+    "count": 16
+  }
+}

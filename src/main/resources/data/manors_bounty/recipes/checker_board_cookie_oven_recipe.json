@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:butter"
+    }
+  ],
+  "output": {
+    "count": 6,
+    "item": "manors_bounty:checkerboard_cookie"
+  },
+  "temperature": 200
+}

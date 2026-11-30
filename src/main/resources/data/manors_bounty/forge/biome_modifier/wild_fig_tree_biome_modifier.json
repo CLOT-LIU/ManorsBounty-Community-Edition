@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "manors_bounty:mediterranean_plain",
+  "features": "manors_bounty:wild_fig_tree",
+  "step": "vegetal_decoration"
+}

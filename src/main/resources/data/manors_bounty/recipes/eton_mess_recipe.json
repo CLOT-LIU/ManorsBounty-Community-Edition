@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/strawberry"
+    },
+    "b": {
+      "item": "minecraft:sweet_berries"
+    },
+    "c": {
+      "tag": "forge:fruits/raspberry"
+    },
+    "d": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "e": {
+      "item": "manors_bounty:meringue"
+    },
+    "f": {
+      "item": "manors_bounty:deformed_glass_bottle"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:eton_mess",
+    "count": 1
+  }
+}

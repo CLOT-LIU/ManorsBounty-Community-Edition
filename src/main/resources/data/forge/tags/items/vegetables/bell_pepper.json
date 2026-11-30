@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:vegetables/green_bell_pepper",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/yellow_bell_pepper",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/red_bell_pepper",
+      "required": false
+    }
+  ]
+}

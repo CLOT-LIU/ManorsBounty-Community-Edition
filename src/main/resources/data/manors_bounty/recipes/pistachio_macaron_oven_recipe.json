@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:almond_powder"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:meringue"
+    },
+    {
+      "item": "manors_bounty:cooked_pistachio"
+    },
+    {
+      "item": "manors_bounty:caramel_syrup"
+    },
+    {
+      "item": "manors_bounty:saffron"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:pistachio_macaron"
+  },
+  "temperature": 150
+}

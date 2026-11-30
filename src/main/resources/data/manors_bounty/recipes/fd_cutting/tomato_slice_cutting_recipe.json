@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:crops/tomato"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:tomato_slice",
+      "count": 3
+    },
+    {
+      "item": "manors_bounty:tomato_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

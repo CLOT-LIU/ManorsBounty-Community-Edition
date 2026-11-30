@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/hay_nest",
+  "textures": {
+    "all": "manors_bounty:block/hay_nest",
+    "particle": "manors_bounty:block/hay_nest",
+    "0": "manors_bounty:block/hay_nest"
+  },
+  "render_type": "cutout"
+}

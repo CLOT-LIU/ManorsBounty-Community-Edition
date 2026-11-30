@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:pufferfish"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:fugu_slice",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "count": 2,
+      "chance": 0.8
+    },
+    {
+      "item": "manors_bounty:shirako",
+      "chance": 0.1
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

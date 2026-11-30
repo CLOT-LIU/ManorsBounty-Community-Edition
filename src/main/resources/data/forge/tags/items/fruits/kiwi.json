@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:fruits/gold_kiwi",
+      "required": false
+    },
+    {
+      "id": "#forge:fruits/green_kiwi",
+      "required": false
+    }
+  ]
+}

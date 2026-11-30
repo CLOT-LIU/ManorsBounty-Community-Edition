@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:dim_fermentation",
+  "container": {
+    "item": "minecraft:gold_ingot"
+  },
+  "cookingTime": 600,
+  "input": [
+    {
+      "item": "manors_bounty:tropical_fish_roe"
+    },
+    {
+      "item": "manors_bounty:tropical_fish_roe"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:caviar"
+  }
+}

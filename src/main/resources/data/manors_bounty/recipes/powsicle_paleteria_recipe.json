@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cda",
+    "ec "
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:fruits/strawberry"
+    },
+    "b": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "c": {
+      "tag": "forge:fruits/blueberry"
+    },
+    "d": {
+      "item": "manors_bounty:snow_dye"
+    },
+    "e": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:powsicle_paleteria",
+    "count": 1
+  }
+}

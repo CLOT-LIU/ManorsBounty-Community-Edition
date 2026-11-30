@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/vine_stake_passion_fruit_leaves",
+  "textures": {
+    "all": "manors_bounty:block/vine_stake_passion_fruit_leaves",
+    "particle": "manors_bounty:block/vine_stake_none",
+    "0": "manors_bounty:block/vine_stake_passion_fruit_leaves"
+  },
+  "render_type": "cutout"
+}

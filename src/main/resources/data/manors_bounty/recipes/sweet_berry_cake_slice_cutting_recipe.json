@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:sweet_berry_cake"
+  },
+  "output": {
+    "count": 4,
+    "item": "manors_bounty:sweet_berry_cake_slice"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

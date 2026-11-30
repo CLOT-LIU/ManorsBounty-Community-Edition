@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "manors_bounty:sausage"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:sausage_bun"
+  },
+  "temperature": 200
+}

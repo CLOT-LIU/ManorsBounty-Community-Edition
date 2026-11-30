@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:stripped_hawthorn_tree_wood",
+    "manors_bounty:hawthorn_tree_log",
+    "manors_bounty:stripped_hawthorn_tree_log",
+    "manors_bounty:hawthorn_tree_wood"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:cinnamon_powder"
+    },
+    "b": {
+      "item": "manors_bounty:custard"
+    },
+    "c": {
+      "item": "manors_bounty:savoiardi"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:latiya",
+    "count": 1
+  }
+}

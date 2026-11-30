@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:glass_of_rum"
+    },
+    {
+      "item": "manors_bounty:orange_juice"
+    },
+    {
+      "item": "manors_bounty:passion_fruit_slice"
+    },
+    {
+      "item": "manors_bounty:grenadine"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "tag": "forge:fruits/cherry"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:hurricane_cocktail"
+  }
+}

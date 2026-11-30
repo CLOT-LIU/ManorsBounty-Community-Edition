@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 2400,
+  "input": [
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:frigid_grass"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:absinthe"
+  }
+}

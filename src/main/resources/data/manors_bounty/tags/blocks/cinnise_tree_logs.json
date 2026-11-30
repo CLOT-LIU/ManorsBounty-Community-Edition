@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:cinnise_tree_log",
+    "manors_bounty:stripped_cinnise_tree_log",
+    "manors_bounty:cinnise_tree_wood",
+    "manors_bounty:stripped_cinnise_tree_wood"
+  ]
+}

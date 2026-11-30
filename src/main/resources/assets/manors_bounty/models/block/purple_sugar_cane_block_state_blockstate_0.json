@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/purple_sugar_cane",
+  "textures": {
+    "all": "manors_bounty:block/purple_sugar_cane_block",
+    "particle": "manors_bounty:block/purple_sugar_cane_block",
+    "0": "manors_bounty:block/purple_sugar_cane_block"
+  },
+  "render_type": "cutout"
+}

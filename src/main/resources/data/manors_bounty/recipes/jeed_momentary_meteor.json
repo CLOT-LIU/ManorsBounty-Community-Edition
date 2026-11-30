@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:momentary_meteor",
+  "providers": [
+    { "tag": "manors_bounty:effect_momentary_meteor" }
+  ]
+}

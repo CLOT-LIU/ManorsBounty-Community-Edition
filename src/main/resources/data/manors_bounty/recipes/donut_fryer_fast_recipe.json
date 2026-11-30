@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:fast_fry",
+  "input": {
+    "item": "manors_bounty:bun"
+  },
+  "output": {
+    "item": "manors_bounty:donut"
+  }
+}

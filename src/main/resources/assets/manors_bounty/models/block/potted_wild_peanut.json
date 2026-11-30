@@ -1,0 +1,8 @@
+{
+  "parent": "block/flower_pot_cross",
+  "textures": {
+    "plant": "manors_bounty:block/wild_peanut",
+    "particle": "manors_bounty:block/wild_peanut"
+  },
+  "render_type": "cutout"
+}

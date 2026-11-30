@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/masala_chai",
+  "textures": {
+    "all": "manors_bounty:block/masala_chai_block",
+    "particle": "manors_bounty:block/masala_chai_block",
+    "1": "manors_bounty:block/masala_chai_block"
+  },
+  "render_type": "translucent"
+}

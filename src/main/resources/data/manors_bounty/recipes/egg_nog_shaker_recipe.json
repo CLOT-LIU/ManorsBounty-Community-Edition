@@ -1,0 +1,34 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    [
+   	  {
+    	  "item": "manors_bounty:glass_of_brandy"
+  	  },
+  	  {
+          "item": "manors_bounty:glass_of_rum"
+  	  }
+    ],
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:nutmeg_powder"
+    },
+    {
+      "item": "manors_bounty:cinnamon"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:eggnog"
+  }
+}

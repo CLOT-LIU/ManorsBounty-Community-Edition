@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:fruit_leaves",
+      "required": false
+    },
+    "manors_bounty:scots_pine_leaves",
+    "manors_bounty:alpine_tree_leaves"
+  ]
+}

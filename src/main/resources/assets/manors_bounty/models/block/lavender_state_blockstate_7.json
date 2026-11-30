@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/lavender_3",
+  "textures": {
+    "all": "manors_bounty:block/lavender_warm",
+    "particle": "manors_bounty:block/lavender",
+    "0": "manors_bounty:block/lavender_warm"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:cooked_chestnut"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:kuri_manju"
+  },
+  "temperature": 200
+}

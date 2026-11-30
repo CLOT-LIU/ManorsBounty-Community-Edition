@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/pineapple"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:pineapple_slice",
+      "count": 4
+    },
+    {
+      "item": "manors_bounty:pineapple_crop"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

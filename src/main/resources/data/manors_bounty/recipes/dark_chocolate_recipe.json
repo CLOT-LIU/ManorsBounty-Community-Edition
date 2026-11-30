@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:cocoa_powder"
+    },
+    {
+      "item": "manors_bounty:cocoa_powder"
+    },
+    {
+      "item": "manors_bounty:cocoa_butter"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:dark_chocolate",
+    "count": 1
+  }
+}

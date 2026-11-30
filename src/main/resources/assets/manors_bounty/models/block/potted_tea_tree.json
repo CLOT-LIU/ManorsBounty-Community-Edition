@@ -1,0 +1,11 @@
+{
+  "parent": "manors_bounty:custom/potted_tea_tree",
+  "textures": {
+    "all": "manors_bounty:block/potted_tea_tree",
+    "particle": "manors_bounty:block/potted_tea_tree",
+    "0": "manors_bounty:block/potted_tea_tree",
+    "flower_pot": "minecraft:block/flower_pot",
+    "dirt": "minecraft:block/dirt"
+  },
+  "render_type": "cutout"
+}

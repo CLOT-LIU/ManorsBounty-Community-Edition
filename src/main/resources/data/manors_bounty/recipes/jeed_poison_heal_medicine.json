@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:poison_heal_medicine",
+  "providers": [
+    { "tag": "manors_bounty:effect_poison_heal_medicine" }
+  ]
+}

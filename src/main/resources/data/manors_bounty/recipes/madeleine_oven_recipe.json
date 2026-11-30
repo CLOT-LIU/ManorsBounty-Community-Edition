@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "manors_bounty:almond_powder"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:orange_blossom_water"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:madeleine"
+  },
+  "temperature": 200
+}

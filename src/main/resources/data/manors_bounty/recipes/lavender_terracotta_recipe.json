@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:terracotta"
+    },
+    "b": {
+      "item": "manors_bounty:lavender_dye"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:lavender_terracotta",
+    "count": 8
+  }
+}

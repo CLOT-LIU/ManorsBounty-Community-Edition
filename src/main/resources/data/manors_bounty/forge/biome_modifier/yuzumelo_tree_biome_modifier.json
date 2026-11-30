@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "old_growth_birch_forest",
+  "features": "manors_bounty:yuzumelo_tree",
+  "step": "vegetal_decoration"
+}

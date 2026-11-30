@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 100,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "manors_bounty:chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:chocolate_chips"
+    }
+  ],
+  "output": {
+    "count": 4,
+    "item": "manors_bounty:chocolate_muffin"
+  },
+  "temperature": 250
+}

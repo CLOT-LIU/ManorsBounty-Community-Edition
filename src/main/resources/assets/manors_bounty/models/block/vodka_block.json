@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/vodka",
+  "textures": {
+    "all": "manors_bounty:block/vodka_block",
+    "particle": "manors_bounty:block/vodka_block",
+    "0": "manors_bounty:block/vodka_block"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:starfruit_tree_door",
+    "manors_bounty:hawthorn_tree_door",
+    "manors_bounty:mango_tree_door",
+    "manors_bounty:kiwifruit_tree_door",
+    "manors_bounty:olive_tree_door",
+    "manors_bounty:cinnise_tree_door",
+    "manors_bounty:holly_tree_door",
+    "manors_bounty:durian_tree_door",
+    "manors_bounty:cherries_tree_door",
+    "manors_bounty:pomegranate_tree_door",
+    "manors_bounty:alpine_tree_door",
+    "manors_bounty:myriclave_tree_door",
+    "manors_bounty:rutaceae_tree_door",
+    "manors_bounty:scots_pine_door",
+    "manors_bounty:banana_tree_door",
+    "manors_bounty:avocado_tree_door",
+    "manors_bounty:rosaceae_tree_door",
+    "manors_bounty:nut_tree_door",
+    "manors_bounty:fig_tree_door",
+    "manors_bounty:coconut_tree_door"
+  ]
+}

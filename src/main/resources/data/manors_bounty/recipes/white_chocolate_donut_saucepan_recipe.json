@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:donut"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:white_chocolate_donut"
+  }
+}

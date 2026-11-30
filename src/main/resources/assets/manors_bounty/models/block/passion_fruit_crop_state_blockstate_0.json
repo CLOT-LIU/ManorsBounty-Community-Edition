@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/passion_fruit_crop_2",
+  "textures": {
+    "all": "manors_bounty:block/passion_fruit_crop_2",
+    "particle": "manors_bounty:block/passion_fruit_crop_1",
+    "1": "manors_bounty:block/passion_fruit_crop_2"
+  },
+  "render_type": "cutout_mipped"
+}

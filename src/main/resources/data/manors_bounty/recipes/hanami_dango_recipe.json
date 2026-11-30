@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bca",
+    "db "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:sakura"
+    },
+    "b": {
+      "item": "manors_bounty:frigid_grass"
+    },
+    "c": {
+      "item": "manors_bounty:mochi"
+    },
+    "d": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:hanami_dango",
+    "count": 1
+  }
+}

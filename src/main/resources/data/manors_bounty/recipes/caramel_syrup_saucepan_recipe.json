@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:coconut_sugar_caramel"
+    },
+    {
+      "item": "manors_bounty:coconut_sugar_caramel"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:caramel_syrup"
+  }
+}

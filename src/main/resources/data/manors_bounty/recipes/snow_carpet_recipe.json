@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:snow_wool"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:snow_carpet",
+    "count": 3
+  }
+}

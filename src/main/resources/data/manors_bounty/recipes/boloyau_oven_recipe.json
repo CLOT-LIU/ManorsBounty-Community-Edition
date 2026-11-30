@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:dragon_breath"
+    },
+    {
+      "item": "manors_bounty:butter"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:boloyau"
+  },
+  "temperature": 200
+}

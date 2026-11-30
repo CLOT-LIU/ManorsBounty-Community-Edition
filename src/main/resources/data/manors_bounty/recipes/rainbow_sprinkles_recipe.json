@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:dyes"
+    },
+    {
+      "tag": "forge:dyes"
+    },
+    {
+      "tag": "forge:dyes"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:rainbow_sprinkles",
+    "count": 3
+  }
+}

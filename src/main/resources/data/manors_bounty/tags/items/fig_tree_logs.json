@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:fig_tree_wood",
+    "manors_bounty:stripped_fig_tree_wood",
+    "manors_bounty:fig_tree_log",
+    "manors_bounty:stripped_fig_tree_log"
+  ]
+}

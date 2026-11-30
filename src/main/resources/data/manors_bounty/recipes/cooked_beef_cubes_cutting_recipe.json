@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "minecraft:cooked_beef"
+  },
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:cooked_beef_cubes"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

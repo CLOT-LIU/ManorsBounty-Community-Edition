@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "manors_bounty:flour"
+    },
+    {
+      "item": "manors_bounty:corn_flour"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:pineapple_slice"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:pineapple_pastries"
+  },
+  "temperature": 200
+}

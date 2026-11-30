@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:cinnise_tree_log"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:cinnamon"
+    },
+    {
+      "item": "manors_bounty:stripped_cinnise_tree_log"
+    },
+    {
+      "item": "manors_bounty:cinnamon",
+      "chance": 0.25
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/axes"
+  }
+}

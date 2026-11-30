@@ -1,0 +1,12 @@
+{
+  "parent": "manors_bounty:custom/potted_lavender",
+  "textures": {
+    "all": "manors_bounty:block/lavender",
+    "particle": "manors_bounty:block/lavender",
+    "0": "manors_bounty:block/lavender_big",
+    "1": "manors_bounty:block/lavender_small",
+    "flowerpot": "minecraft:block/flower_pot",
+    "dirt": "minecraft:block/dirt"
+  },
+  "render_type": "cutout"
+}

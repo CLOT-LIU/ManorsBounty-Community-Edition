@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "manors_bounty:block/hawthorn_tree_leaves_b",
+    "particle": "manors_bounty:block/hawthorn_tree_leaves"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:coconut"
+  },
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:half_of_coconut"
+  },
+  "tool": {
+    "tag": "forge:tools/axes"
+  }
+}

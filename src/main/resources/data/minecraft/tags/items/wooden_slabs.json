@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:wooden_slabs",
+      "required": false
+    }
+  ]
+}

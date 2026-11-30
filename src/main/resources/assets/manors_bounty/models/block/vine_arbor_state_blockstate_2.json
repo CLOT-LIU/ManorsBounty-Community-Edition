@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/vine_arbor_cucumber_leaves",
+  "textures": {
+    "all": "manors_bounty:block/vine_arbor_cucumber_leaves",
+    "particle": "manors_bounty:block/vine_arbor",
+    "2": "manors_bounty:block/vine_arbor_cucumber_leaves"
+  },
+  "render_type": "cutout"
+}

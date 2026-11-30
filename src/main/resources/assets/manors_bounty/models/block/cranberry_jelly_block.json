@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/cranberry_jelly",
+  "textures": {
+    "all": "manors_bounty:block/cranberry_jelly",
+    "particle": "manors_bounty:block/cranberry_jelly",
+    "3": "manors_bounty:block/cranberry_jelly"
+  },
+  "render_type": "translucent"
+}

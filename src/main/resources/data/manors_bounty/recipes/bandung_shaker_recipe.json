@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:shaker",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:rosa_water"
+    },
+    {
+      "item": "minecraft:magenta_dye"
+    },
+    {
+      "item": "manors_bounty:boba"
+    },
+    {
+      "item": "manors_bounty:ice_cube"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:bandung"
+  }
+}

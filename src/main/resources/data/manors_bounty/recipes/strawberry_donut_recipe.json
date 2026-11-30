@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:donut"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "item": "manors_bounty:white_chocolate_chips"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "item": "manors_bounty:ganache"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:strawberry_donut",
+    "count": 1
+  }
+}

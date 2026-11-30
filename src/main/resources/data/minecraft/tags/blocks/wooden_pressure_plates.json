@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:fig_tree_pressure_plate",
+    "manors_bounty:cinnise_tree_pressure_plate",
+    "manors_bounty:nut_tree_pressure_plate",
+    "manors_bounty:scots_pine_pressure_plate",
+    "manors_bounty:rosaceae_tree_pressure_plate",
+    "manors_bounty:kiwifruit_tree_pressure_plate",
+    "manors_bounty:hawthorn_tree_pressure_plate",
+    "manors_bounty:rutaceae_tree_pressure_plate",
+    "manors_bounty:pomegranate_tree_pressure_plate",
+    "manors_bounty:mango_tree_pressure_plate",
+    "manors_bounty:durian_tree_pressure_plate",
+    "manors_bounty:starfruit_tree_pressure_plate",
+    "manors_bounty:olive_tree_pressure_plate",
+    "manors_bounty:holly_tree_pressure_plate",
+    "manors_bounty:coconut_tree_pressure_plate",
+    "manors_bounty:banana_tree_pressure_plate",
+    "manors_bounty:myriclave_tree_pressure_plate",
+    "manors_bounty:avocado_tree_pressure_plate",
+    "manors_bounty:cherries_tree_pressure_plate",
+    "manors_bounty:alpine_tree_plate"
+  ]
+}

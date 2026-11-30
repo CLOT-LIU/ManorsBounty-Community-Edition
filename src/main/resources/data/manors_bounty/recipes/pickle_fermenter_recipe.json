@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:dim_fermentation",
+  "cookingTime": 600,
+  "input": [
+    {
+      "tag": "forge:crops/cucumber"
+    },
+    {
+      "tag": "forge:crops/cucumber"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:pickle"
+  }
+}

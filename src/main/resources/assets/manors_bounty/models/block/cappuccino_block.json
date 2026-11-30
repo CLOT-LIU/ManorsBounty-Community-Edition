@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/cappuccino",
+  "textures": {
+    "all": "manors_bounty:block/cappuccino_block",
+    "particle": "manors_bounty:block/cappuccino_block",
+    "2": "manors_bounty:block/cappuccino_block"
+  },
+  "render_type": "cutout_mipped"
+}

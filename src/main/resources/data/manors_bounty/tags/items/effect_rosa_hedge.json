@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:pear_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:apple_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:apricot_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:peach_foods",
+      "required": false
+    }
+  ]
+}

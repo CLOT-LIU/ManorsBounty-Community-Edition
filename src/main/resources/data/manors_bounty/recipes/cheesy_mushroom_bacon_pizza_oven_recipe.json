@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 100,
+  "input": [
+    {
+      "item": "manors_bounty:vanilla_pizza"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "tag": "forge:cooked_bacon"
+    },
+    {
+      "tag": "forge:cooked_bacon"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:cheesy_mushroom_bacon_pizza"
+  },
+  "temperature": 150
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghg"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:cranberry_jelly"
+    },
+    "b": {
+      "item": "manors_bounty:orange_juice"
+    },
+    "c": {
+      "item": "manors_bounty:pineapple_juice"
+    },
+    "d": {
+      "item": "manors_bounty:lemon_slice"
+    },
+    "e": {
+      "item": "manors_bounty:grenadine"
+    },
+    "f": {
+      "item": "minecraft:dragon_breath"
+    },
+    "g": {
+      "item": "manors_bounty:ice_cube"
+    },
+    "h": {
+      "item": "manors_bounty:deformed_glass_bottle"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:punch_bowl",
+    "count": 1
+  }
+}

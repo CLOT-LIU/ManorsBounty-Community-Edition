@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:kiwifruit_foods",
+      "required": false
+    }
+  ]
+}

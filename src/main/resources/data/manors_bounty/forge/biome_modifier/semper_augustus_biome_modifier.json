@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "manors_bounty:mediterranean_plain",
+  "features": "manors_bounty:semper_augustus",
+  "step": "vegetal_decoration"
+}

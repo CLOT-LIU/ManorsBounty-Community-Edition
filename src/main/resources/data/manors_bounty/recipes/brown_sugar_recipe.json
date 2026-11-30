@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:purple_sugar_cane"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:brown_sugar",
+    "count": 1
+  }
+}

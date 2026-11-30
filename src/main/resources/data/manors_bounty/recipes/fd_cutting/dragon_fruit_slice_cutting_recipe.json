@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/dragonfruit"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:dragon_fruit_slice",
+      "count": 3
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

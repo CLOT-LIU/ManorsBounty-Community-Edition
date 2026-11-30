@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/opera_cake",
+  "textures": {
+    "all": "manors_bounty:block/opera_cake_block",
+    "particle": "manors_bounty:block/opera_cake_block",
+    "0": "manors_bounty:block/opera_cake_block"
+  },
+  "render_type": "cutout"
+}

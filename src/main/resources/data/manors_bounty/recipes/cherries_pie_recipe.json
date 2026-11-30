@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:sweet_dough"
+    },
+    "b": {
+      "tag": "forge:fruits/cherry"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:cherries_pie",
+    "count": 1
+  }
+}

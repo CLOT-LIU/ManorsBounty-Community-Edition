@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:raw_bresse_chicken"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:raw_chicken_breast",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:raw_chicken_neck"
+    },
+    {
+      "item": "manors_bounty:raw_chicken_wing",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:raw_chicken_drumstick",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:raw_chicken_foot",
+      "count": 2
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

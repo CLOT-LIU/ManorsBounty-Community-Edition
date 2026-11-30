@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:vanilla_cake_slice"
+    },
+    {
+      "item": "manors_bounty:vanilla_cake_slice"
+    },
+    {
+      "item": "manors_bounty:vanilla_cake_slice"
+    },
+    {
+      "item": "manors_bounty:vanilla_cake_slice"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cake",
+    "count": 1
+  }
+}

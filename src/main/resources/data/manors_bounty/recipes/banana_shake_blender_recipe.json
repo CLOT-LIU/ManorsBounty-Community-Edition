@@ -1,0 +1,41 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "manors_bounty:banana_slice"
+    },
+    {
+      "item": "manors_bounty:banana_slice"
+    },
+    {
+      "item": "manors_bounty:banana_slice"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:scoop_of_ice_cream"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:ganache"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:rainbow_sprinkles"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:banana_shake"
+  }
+}

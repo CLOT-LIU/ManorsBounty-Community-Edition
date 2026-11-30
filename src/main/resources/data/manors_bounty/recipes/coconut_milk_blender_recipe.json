@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "mainInput": [
+    {
+      "item": "manors_bounty:coconut_meat"
+    },
+    {
+      "item": "manors_bounty:coconut_meat"
+    },
+    {
+      "item": "manors_bounty:coconut_meat"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:coconut_milk"
+  }
+}

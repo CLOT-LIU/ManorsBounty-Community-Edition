@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:coffee_powder"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:lavender_dye"
+    },
+    {
+      "item": "manors_bounty:lavender_essential_oil"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:lavender_latte"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ddd"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "b": {
+      "item": "minecraft:sweet_berries"
+    },
+    "c": {
+      "tag": "forge:edible_eggs"
+    },
+    "d": {
+      "item": "manors_bounty:scoop_of_cherries_ice_cream"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:sweet_berry_cake",
+    "count": 1
+  }
+}

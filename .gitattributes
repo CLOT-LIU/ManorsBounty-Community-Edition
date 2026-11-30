@@ -1,0 +1,39 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Java/Gradle source files - always LF
+*.java text eol=lf
+*.gradle text eol=lf
+*.gradle.kts text eol=lf
+*.properties text eol=lf
+*.toml text eol=lf
+
+# JSON resource files - always LF (Minecraft expects LF)
+*.json text eol=lf
+*.mcmeta text eol=lf
+*.mixins.json text eol=lf
+*.lang text eol=lf
+
+# Scripts - LF so they work on all platforms
+*.sh text eol=lf
+*.py text eol=lf
+
+# Windows batch files - CRLF
+*.bat text eol=crlf
+
+# Binary assets - never touch line endings
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.nbt binary
+*.obj binary
+*.mtl binary
+*.ogg binary
+*.wav binary
+*.class binary
+*.jar binary
+
+# Generated resources keep LF (ForgeGradle outputs)
+src/generated/**/.cache/cache text eol=lf
+src/generated/**/*.json text eol=lf

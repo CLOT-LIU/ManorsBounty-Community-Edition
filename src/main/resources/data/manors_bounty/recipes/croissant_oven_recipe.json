@@ -1,0 +1,23 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:croissant"
+  },
+  "temperature": 200
+}

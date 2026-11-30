@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.besson.manors_bounty.mixins",
+  "plugin": "com.besson.manors_bounty.mixins.ManorsBountyMixinConfigPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "manors_bounty.refmap.json",
+  "mixins": [
+    "PoisonEffectMixin",
+    "farmersdelight.CuttingBoardSerializerMixin",
+    "farmersdelight.CuttingBoardRecipeCompatMixin"
+  ],
+  "client": [],
+  "minVersion": "0.8.4"
+}

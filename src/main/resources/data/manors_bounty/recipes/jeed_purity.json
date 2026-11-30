@@ -1,0 +1,12 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:purity",
+  "providers": [
+    { "item": "manors_bounty:yuenyeung" },
+    { "item": "manors_bounty:bubble_tea" },
+    { "item": "manors_bounty:suutei_tsai" },
+    { "item": "manors_bounty:nata_de_coco_milk_tea" },
+    { "item": "manors_bounty:thai_tea" },
+    { "item": "manors_bounty:hk_milk_tea" }
+  ]
+}

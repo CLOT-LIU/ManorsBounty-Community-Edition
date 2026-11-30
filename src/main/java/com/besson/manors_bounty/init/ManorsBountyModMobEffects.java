@@ -1,0 +1,60 @@
+package com.besson.manors_bounty.init;
+
+import com.besson.manors_bounty.potion.BurstingBerryMobEffect;
+import com.besson.manors_bounty.potion.CherryBlossomsWeepingMobEffect;
+import com.besson.manors_bounty.potion.DarkWrathMobEffect;
+import com.besson.manors_bounty.potion.FragrantMobEffect;
+import com.besson.manors_bounty.potion.GemExcavationMobEffect;
+import com.besson.manors_bounty.potion.HackedThornsMobEffect;
+import com.besson.manors_bounty.potion.HappyAuraMobEffect;
+import com.besson.manors_bounty.potion.IceBarrierMobEffect;
+import com.besson.manors_bounty.potion.InnerFocusMobEffect;
+import com.besson.manors_bounty.potion.KiwingWhereaboutsMobEffect;
+import com.besson.manors_bounty.potion.LurkingDangerMobEffect;
+import com.besson.manors_bounty.potion.MelonGravityMobEffect;
+import com.besson.manors_bounty.potion.MomentaryMeteorMobEffect;
+import com.besson.manors_bounty.potion.OriginalEvolutionMetamorphosisMobEffect;
+import com.besson.manors_bounty.potion.OriginalEvolutionMobEffect;
+import com.besson.manors_bounty.potion.PoisonHealMedicineMobEffect;
+import com.besson.manors_bounty.potion.PurityMobEffect;
+import com.besson.manors_bounty.potion.RosaHedgeMobEffect;
+import com.besson.manors_bounty.potion.RutinLemoneneMobEffect;
+import com.besson.manors_bounty.potion.SeaTouchMobEffect;
+import com.besson.manors_bounty.potion.SnowVeilMobEffect;
+import com.besson.manors_bounty.potion.SummerHeatwaveMobEffect;
+import com.besson.manors_bounty.potion.TipsyMobEffect;
+import com.besson.manors_bounty.potion.WallnutFirstAidMobEffect;
+import net.minecraft.world.effect.MobEffect;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.IForgeRegistry;
+import net.minecraftforge.registries.RegistryObject;
+
+public class ManorsBountyModMobEffects {
+    public static final DeferredRegister<MobEffect> REGISTRY = DeferredRegister.create((IForgeRegistry)ForgeRegistries.MOB_EFFECTS, (String)"manors_bounty");
+    public static final RegistryObject<MobEffect> ROSA_HEDGE = REGISTRY.register("rosa_hedge", () -> new RosaHedgeMobEffect());
+    public static final RegistryObject<MobEffect> RUTIN_LEMONENE = REGISTRY.register("rutin_lemonene", () -> new RutinLemoneneMobEffect());
+    public static final RegistryObject<MobEffect> BURSTING_BERRY = REGISTRY.register("bursting_berry", () -> new BurstingBerryMobEffect());
+    public static final RegistryObject<MobEffect> CHERRY_BLOSSOMS_WEEPING = REGISTRY.register("cherry_blossoms_weeping", () -> new CherryBlossomsWeepingMobEffect());
+    public static final RegistryObject<MobEffect> MOMENTARY_METEOR = REGISTRY.register("momentary_meteor", () -> new MomentaryMeteorMobEffect());
+    public static final RegistryObject<MobEffect> SUMMER_HEATWAVE = REGISTRY.register("summer_heatwave", () -> new SummerHeatwaveMobEffect());
+    public static final RegistryObject<MobEffect> ORIGINAL_EVOLUTION = REGISTRY.register("original_evolution", () -> new OriginalEvolutionMobEffect());
+    public static final RegistryObject<MobEffect> ORIGINAL_EVOLUTION_METAMORPHOSIS = REGISTRY.register("original_evolution_metamorphosis", () -> new OriginalEvolutionMetamorphosisMobEffect());
+    public static final RegistryObject<MobEffect> MELON_GRAVITY = REGISTRY.register("melon_gravity", () -> new MelonGravityMobEffect());
+    public static final RegistryObject<MobEffect> SEA_TOUCH = REGISTRY.register("sea_touch", () -> new SeaTouchMobEffect());
+    public static final RegistryObject<MobEffect> HACKED_THORNS = REGISTRY.register("hacked_thorns", () -> new HackedThornsMobEffect());
+    public static final RegistryObject<MobEffect> KIWING_WHEREABOUTS = REGISTRY.register("kiwing_whereabouts", () -> new KiwingWhereaboutsMobEffect());
+    public static final RegistryObject<MobEffect> LURKING_DANGER = REGISTRY.register("lurking_danger", () -> new LurkingDangerMobEffect());
+    public static final RegistryObject<MobEffect> GEM_EXCAVATION = REGISTRY.register("gem_excavation", () -> new GemExcavationMobEffect());
+    public static final RegistryObject<MobEffect> POISON_HEAL_MEDICINE = REGISTRY.register("poison_heal_medicine", () -> new PoisonHealMedicineMobEffect());
+    public static final RegistryObject<MobEffect> HAPPY_AURA = REGISTRY.register("happy_aura", () -> new HappyAuraMobEffect());
+    public static final RegistryObject<MobEffect> DARK_WRATH = REGISTRY.register("dark_wrath", () -> new DarkWrathMobEffect());
+    public static final RegistryObject<MobEffect> TIPSY = REGISTRY.register("tipsy", () -> new TipsyMobEffect());
+    public static final RegistryObject<MobEffect> INNER_FOCUS = REGISTRY.register("inner_focus", () -> new InnerFocusMobEffect());
+    public static final RegistryObject<MobEffect> ICE_BARRIER = REGISTRY.register("ice_barrier", () -> new IceBarrierMobEffect());
+    public static final RegistryObject<MobEffect> SNOW_VEIL = REGISTRY.register("snow_veil", () -> new SnowVeilMobEffect());
+    public static final RegistryObject<MobEffect> PURITY = REGISTRY.register("purity", () -> new PurityMobEffect());
+    public static final RegistryObject<MobEffect> FRAGRANT = REGISTRY.register("fragrant", () -> new FragrantMobEffect());
+    public static final RegistryObject<MobEffect> WALLNUT_FIRST_AID = REGISTRY.register("wallnut_first_aid", () -> new WallnutFirstAidMobEffect());
+}
+

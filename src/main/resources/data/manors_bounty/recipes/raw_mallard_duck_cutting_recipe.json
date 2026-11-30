@@ -1,0 +1,35 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:raw_mallard_duck"
+  },
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:raw_duck_breast"
+  },
+  "outgrowths": [
+  {
+    "chance": 1.0,
+    "count": 1,
+    "item": "manors_bounty:raw_duck_neck"
+  },
+  {
+    "chance": 1.0,
+    "count": 2,
+    "item": "manors_bounty:raw_duck_wing"
+  },
+  {
+    "chance": 1.0,
+    "count": 2,
+    "item": "manors_bounty:raw_duck_drumstick"
+  },
+  {
+    "chance": 1.0,
+    "count": 2,
+    "item": "manors_bounty:raw_duck_foot"
+  }
+],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

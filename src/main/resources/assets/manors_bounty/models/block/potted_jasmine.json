@@ -1,0 +1,8 @@
+{
+  "parent": "block/flower_pot_cross",
+  "textures": {
+    "plant": "manors_bounty:block/jasmine",
+    "particle": "manors_bounty:block/jasmine"
+  },
+  "render_type": "cutout"
+}

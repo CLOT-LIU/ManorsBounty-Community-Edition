@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0,top=true":  { "model": "manors_bounty:block/corn_crop" },
+    "age=0,top=false": { "model": "manors_bounty:block/corn_crop_state_blockstate_0" },
+    "age=1,top=true":  { "model": "manors_bounty:block/corn_crop_state_blockstate_2" },
+    "age=1,top=false": { "model": "manors_bounty:block/corn_crop_state_blockstate_1" },
+    "age=2,top=true":  { "model": "manors_bounty:block/corn_crop_state_blockstate_2" },
+    "age=2,top=false": { "model": "manors_bounty:block/corn_crop_state_blockstate_1" }
+  }
+}

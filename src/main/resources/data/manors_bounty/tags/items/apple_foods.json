@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:rosa_salad",
+    "manors_bounty:mince_pie",
+    "manors_bounty:baked_apple",
+    "manors_bounty:green_apple_slice",
+    "manors_bounty:frutas_con_chamoy",
+    "manors_bounty:ringo_ame",
+    "manors_bounty:enchanted_golden_apple_slice",
+    "minecraft:golden_apple",
+    "manors_bounty:starfruit_wine",
+    "manors_bounty:pudding_a_la_mode",
+    "manors_bounty:taffy_apple",
+    "minecraft:apple",
+    "manors_bounty:apple_slice",
+    "manors_bounty:apple_juice",
+    "minecraft:enchanted_golden_apple",
+    "manors_bounty:golden_apple_slice",
+    "manors_bounty:green_apple",
+    "manors_bounty:gummy_worm"
+  ]
+}

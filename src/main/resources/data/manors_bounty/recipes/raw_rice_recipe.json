@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:rice_panicle"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:raw_rice",
+    "count": 1
+  }
+}

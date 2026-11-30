@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/licorice",
+  "textures": {
+    "all": "manors_bounty:block/licorice",
+    "particle": "manors_bounty:block/licorice",
+    "0": "manors_bounty:block/licorice"
+  },
+  "render_type": "cutout"
+}

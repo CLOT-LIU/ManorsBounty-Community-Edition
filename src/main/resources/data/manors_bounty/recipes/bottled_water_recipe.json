@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "item": "manors_bounty:deformed_wine_bottle"
+    },
+    {
+      "item": "manors_bounty:deformed_wine_bottle"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:bottled_water",
+    "count": 2
+  }
+}

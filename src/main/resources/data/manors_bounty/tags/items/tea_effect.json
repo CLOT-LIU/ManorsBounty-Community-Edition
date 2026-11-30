@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:matcha_pon_de_ring",
+    {
+      "id": "#manors_bounty:tea",
+      "required": false
+    },
+    "manors_bounty:matcha_cookie",
+    "manors_bounty:matcha_latte"
+  ]
+}

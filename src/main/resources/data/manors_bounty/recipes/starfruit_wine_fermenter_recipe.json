@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "container": {
+    "item": "manors_bounty:deformed_wine_bottle"
+  },
+  "cookingTime": 2400,
+  "input": [
+    {
+      "item": "manors_bounty:champagne"
+    },
+    {
+      "item": "manors_bounty:starfruit_slice"
+    },
+    {
+      "item": "minecraft:pitcher_pod"
+    },
+    {
+      "item": "manors_bounty:enchanted_golden_apple_slice"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:starfruit_wine"
+  }
+}

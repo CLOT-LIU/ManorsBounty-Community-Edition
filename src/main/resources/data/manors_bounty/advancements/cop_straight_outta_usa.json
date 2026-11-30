@@ -1,0 +1,80 @@
+{
+  "display": {
+    "icon": {
+      "item": "manors_bounty:cop_straight_outta_usa_icon"
+    },
+    "title": {
+      "translate": "advancements.cop_straight_outta_usa.title"
+    },
+    "description": {
+      "translate": "advancements.cop_straight_outta_usa.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cop_straight_outta_usa_0": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "manors_bounty:donut"
+          ]
+        }
+      }
+    },
+    "cop_straight_outta_usa_1": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "manors_bounty:chocolate_donut"
+          ]
+        }
+      }
+    },
+    "cop_straight_outta_usa_2": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "manors_bounty:strawberry_donut"
+          ]
+        }
+      }
+    },
+    "cop_straight_outta_usa_3": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "manors_bounty:white_chocolate_donut"
+          ]
+        }
+      }
+    },
+    "cop_straight_outta_usa_4": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "manors_bounty:lemon_donut"
+          ]
+        }
+      }
+    },
+    "cop_straight_outta_usa_5": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "manors_bounty:snow_donut"
+          ]
+        }
+      }
+    }
+  },
+  "parent": "manors_bounty:novelty_fruits"
+}

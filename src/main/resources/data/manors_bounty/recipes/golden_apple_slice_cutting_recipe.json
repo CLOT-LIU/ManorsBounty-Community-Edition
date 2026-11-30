@@ -1,0 +1,20 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "minecraft:golden_apple"
+  },
+  "output": {
+    "count": 3,
+    "item": "manors_bounty:golden_apple_slice"
+  },
+  "outgrowths": [
+  {
+    "chance": 1.0,
+    "count": 1,
+    "item": "manors_bounty:apple_seed"
+  }
+],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

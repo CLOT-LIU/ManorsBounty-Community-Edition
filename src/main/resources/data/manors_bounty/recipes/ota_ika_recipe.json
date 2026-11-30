@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    " g "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:jalapeno_slice"
+    },
+    "b": {
+      "item": "manors_bounty:coconut_milk"
+    },
+    "c": {
+      "item": "manors_bounty:lime_slice"
+    },
+    "d": {
+      "tag": "forge:fruits/cherry_tomato"
+    },
+    "e": {
+      "item": "manors_bounty:tropical_fish_slice"
+    },
+    "f": {
+      "item": "manors_bounty:cucumber_slice"
+    },
+    "g": {
+      "item": "manors_bounty:half_of_coconut"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:ota_ika",
+    "count": 1
+  }
+}

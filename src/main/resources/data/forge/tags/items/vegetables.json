@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:vegetables/pepper",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/corn",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/bell_pepper",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/baby_corn",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/cucumber",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/tomato",
+      "required": false
+    }
+  ]
+}

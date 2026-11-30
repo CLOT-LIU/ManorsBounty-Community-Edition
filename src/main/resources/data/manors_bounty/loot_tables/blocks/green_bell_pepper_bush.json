@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "name": "seed",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:bell_pepper_seed",
+          "functions": [ { "function": "set_count", "count": 1 } ]
+        }
+      ]
+    },
+    {
+      "name": "harvest",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "manors_bounty:green_bell_pepper",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "manors_bounty:green_bell_pepper_bush",
+              "properties": { "age": "4" }
+            }
+          ],
+          "functions": [ { "function": "set_count", "count": { "min": 2, "max": 3 } } ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "manors_bounty:blocks/green_bell_pepper_bush"
+}

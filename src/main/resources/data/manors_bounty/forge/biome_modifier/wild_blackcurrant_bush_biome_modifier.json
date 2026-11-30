@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:has_structure/end_city",
+  "features": "manors_bounty:wild_blackcurrant_bush",
+  "step": "vegetal_decoration"
+}

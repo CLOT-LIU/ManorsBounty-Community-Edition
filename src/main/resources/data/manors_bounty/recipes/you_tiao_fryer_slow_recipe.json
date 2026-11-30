@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:slow_fry",
+  "input": {
+    "tag": "forge:dough/wheat"
+  },
+  "output": {
+    "item": "manors_bounty:you_tiao"
+  }
+}

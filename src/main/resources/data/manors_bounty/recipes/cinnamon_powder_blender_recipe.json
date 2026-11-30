@@ -1,0 +1,12 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "mainInput": [
+    {
+      "item": "manors_bounty:cinnamon"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:cinnamon_powder"
+  }
+}

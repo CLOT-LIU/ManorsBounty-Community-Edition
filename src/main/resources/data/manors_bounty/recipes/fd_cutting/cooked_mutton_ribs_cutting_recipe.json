@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_mutton"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:cooked_mutton_ribs",
+      "count": 3
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

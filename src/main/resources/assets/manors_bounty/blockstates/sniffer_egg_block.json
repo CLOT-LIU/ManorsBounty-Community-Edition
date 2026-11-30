@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "manors_bounty:block/sniffer_egg_block"
+    }
+  }
+}

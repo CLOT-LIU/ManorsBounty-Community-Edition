@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/starfruit"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:starfruit_slice",
+      "count": 3
+    },
+    {
+      "item": "manors_bounty:starfruit_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/flower_pot_cross",
+  "textures": {
+    "plant": "manors_bounty:block/pineapple_seedling",
+    "particle": "manors_bounty:block/pineapple_seedling"
+  },
+  "render_type": "cutout"
+}

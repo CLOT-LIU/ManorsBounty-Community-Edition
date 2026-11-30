@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:cooked_almond",
+    "manors_bounty:cooked_peanut",
+    "manors_bounty:cooked_pistachio",
+    "manors_bounty:pine_nut",
+    "manors_bounty:cooked_hazelnut",
+    "manors_bounty:cooked_chestnut",
+    "manors_bounty:cooked_cashew",
+    "manors_bounty:cooked_walpecan",
+    "manors_bounty:apricot_kernel"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cde",
+    "fg "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:topaz"
+    },
+    "b": {
+      "item": "manors_bounty:pink_crystal"
+    },
+    "c": {
+      "item": "manors_bounty:garnet"
+    },
+    "d": {
+      "item": "manors_bounty:brilliant_diamond"
+    },
+    "e": {
+      "item": "minecraft:diamond"
+    },
+    "f": {
+      "item": "minecraft:stick"
+    },
+    "g": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:magic_rock_candy",
+    "count": 1
+  }
+}

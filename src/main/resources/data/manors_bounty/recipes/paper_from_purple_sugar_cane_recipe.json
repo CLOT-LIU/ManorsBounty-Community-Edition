@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:purple_sugar_cane"
+    }
+  },
+  "result": {
+    "item": "minecraft:paper",
+    "count": 4
+  }
+}

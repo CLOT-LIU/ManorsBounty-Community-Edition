@@ -1,0 +1,26 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "item": "manors_bounty:chocolate"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:strawberry_shortcake"
+  },
+  "temperature": 150
+}

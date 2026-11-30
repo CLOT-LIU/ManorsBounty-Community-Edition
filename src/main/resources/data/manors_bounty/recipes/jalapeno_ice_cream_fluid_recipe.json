@@ -1,0 +1,27 @@
+{
+    "type":"create:mixing",
+    "ingredients": [
+    {
+      "item": "manors_bounty:jalapeno_slice"
+    },
+    {
+      "item": "manors_bounty:jalapeno_slice"
+    },
+    {
+      "item": "manors_bounty:jalapeno_slice"
+    },
+    {
+      "item": "manors_bounty:jalapeno_slice"
+    },
+    {
+      "fluid": "manors_bounty:vanilla_ice_cream_fluid",
+      "amount": 1000
+    }
+  ],
+  "results": [
+    {
+      "fluid": "manors_bounty:jalapeno_ice_cream_fluid",
+      "amount": 1000
+    }
+  ]
+}

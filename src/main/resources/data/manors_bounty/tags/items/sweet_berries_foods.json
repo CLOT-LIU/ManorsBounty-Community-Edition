@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:sweet_berry_cake_slice",
+    "manors_bounty:sweet_berry_cake",
+    "minecraft:sweet_berries",
+    "manors_bounty:eton_mess"
+  ]
+}

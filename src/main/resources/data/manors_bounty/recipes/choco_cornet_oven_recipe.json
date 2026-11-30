@@ -1,0 +1,17 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "item": "manors_bounty:sweet_dough"
+    },
+    {
+      "item": "manors_bounty:ganache"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:choco_cornet"
+  },
+  "temperature": 200
+}

@@ -1,0 +1,12 @@
+{
+  "type": "manors_bounty_machine:blender",
+  "mainInput": [
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:flour"
+  }
+}

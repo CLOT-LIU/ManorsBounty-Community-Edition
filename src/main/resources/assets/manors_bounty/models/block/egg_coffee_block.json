@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/egg_coffee",
+  "textures": {
+    "all": "manors_bounty:block/egg_coffee_block",
+    "particle": "manors_bounty:block/egg_coffee_block",
+    "0": "manors_bounty:block/egg_coffee_block"
+  },
+  "render_type": "cutout_mipped"
+}

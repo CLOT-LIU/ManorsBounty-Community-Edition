@@ -1,0 +1,6 @@
+{
+  "parent": "manors_bounty:displaysettings/marble_bowl_display",
+  "textures": {
+    "particle": "manors_bounty:block/red_velvet_hot_cocoa_block"
+  }
+}

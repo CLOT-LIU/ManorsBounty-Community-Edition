@@ -1,0 +1,7 @@
+{
+  "type": "jeed:effect_provider",
+  "effect": "manors_bounty:kiwing_whereabouts",
+  "providers": [
+    { "tag": "manors_bounty:effect_kiwing_whereabouts" }
+  ]
+}

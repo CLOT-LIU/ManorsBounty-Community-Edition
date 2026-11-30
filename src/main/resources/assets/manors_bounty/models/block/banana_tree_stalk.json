@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "manors_bounty:block/banana_tree_stalk_top",
+    "up": "manors_bounty:block/banana_tree_stalk_top",
+    "north": "manors_bounty:block/banana_tree_stalk",
+    "east": "manors_bounty:block/banana_tree_stalk",
+    "south": "manors_bounty:block/banana_tree_stalk",
+    "west": "manors_bounty:block/banana_tree_stalk",
+    "particle": "manors_bounty:block/banana_tree_stalk_top"
+  },
+  "render_type": "solid"
+}

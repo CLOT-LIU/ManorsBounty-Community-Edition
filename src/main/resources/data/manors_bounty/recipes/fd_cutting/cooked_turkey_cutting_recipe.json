@@ -1,0 +1,31 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "manors_bounty:cooked_turkey"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:cooked_turkey_breast",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:cooked_turkey_wing",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:cooked_turkey_drumstick",
+      "count": 2
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

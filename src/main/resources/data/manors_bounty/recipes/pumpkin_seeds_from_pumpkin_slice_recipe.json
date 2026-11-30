@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:pumpkin_slice"
+    }
+  ],
+  "result": {
+    "item": "minecraft:pumpkin_seeds",
+    "count": 1
+  }
+}

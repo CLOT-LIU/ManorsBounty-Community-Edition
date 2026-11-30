@@ -1,0 +1,33 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "minecraft:dandelion"
+    },
+    {
+      "item": "minecraft:sugar_cane"
+    },
+    {
+      "item": "manors_bounty:frigid_grass"
+    },
+    {
+      "item": "minecraft:scute"
+    },
+    {
+      "item": "manors_bounty:bottled_water"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:hawthorn_flakes"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:guilinggao_with_hawthorn"
+  }
+}

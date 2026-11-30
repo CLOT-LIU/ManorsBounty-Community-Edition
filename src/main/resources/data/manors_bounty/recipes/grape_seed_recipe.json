@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+  	[
+    	{
+      	"item": "manors_bounty:grape"
+    	},
+    	{
+      	"item": "manors_bounty:muscat_grape"
+    	}
+    ]
+  ],
+  "result": {
+    "item": "manors_bounty:grape_seed",
+    "count": 4
+  }
+}

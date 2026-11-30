@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " e "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    "b": {
+      "item": "manors_bounty:condensed_milk"
+    },
+    "c": {
+      "item": "minecraft:milk_bucket"
+    },
+    "d": {
+      "item": "minecraft:snowball"
+    },
+    "e": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:vanilla_ice_cream_fluid_bucket",
+    "count": 1
+  }
+}

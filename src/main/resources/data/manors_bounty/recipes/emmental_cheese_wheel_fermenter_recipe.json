@@ -1,0 +1,21 @@
+{
+  "type": "manors_bounty_machine:normal_fermentation",
+  "cookingTime": 1200,
+  "input": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "manors_bounty:yogurt"
+    },
+    {
+      "item": "manors_bounty:salt_shaker"
+    },
+    {
+      "item": "minecraft:dragon_breath"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:emmental_cheese_wheel"
+  }
+}

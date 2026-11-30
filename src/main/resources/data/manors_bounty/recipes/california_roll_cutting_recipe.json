@@ -1,0 +1,31 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:sumeshi"
+    },
+    {
+      "item": "manors_bounty:nori"
+    },
+    {
+      "item": "manors_bounty:cucumber_slice"
+    },
+    {
+      "item": "manors_bounty:avocado_slice"
+    },
+    {
+      "item": "manors_bounty:surimi_crab_stick"
+    },
+    {
+      "item": "manors_bounty:ikura"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:california_roll"
+  },
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

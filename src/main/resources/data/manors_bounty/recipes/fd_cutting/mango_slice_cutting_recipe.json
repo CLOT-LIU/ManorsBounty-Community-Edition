@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/mango"
+    }
+  ],
+  "result": [
+    {
+      "item": "manors_bounty:mango_slice",
+      "count": 2
+    },
+    {
+      "item": "manors_bounty:mango_seed"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

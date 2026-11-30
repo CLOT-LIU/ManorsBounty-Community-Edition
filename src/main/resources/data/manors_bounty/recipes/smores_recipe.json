@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:graham_cacker"
+    },
+    "b": {
+      "item": "manors_bounty:campfire_marshmallow"
+    },
+    "c": {
+      "item": "manors_bounty:chocolate"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:s_mores",
+    "count": 1
+  }
+}

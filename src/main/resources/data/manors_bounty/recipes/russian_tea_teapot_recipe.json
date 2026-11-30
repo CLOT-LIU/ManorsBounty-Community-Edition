@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:black_tea_leaves"
+    },
+    {
+      "item": "manors_bounty:marmalade"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "manors_bounty:glass_of_vodka"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:russian_tea"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#manors_bounty:hamimelon_foods",
+      "required": false
+    },
+    {
+      "id": "#manors_bounty:watermelon_foods",
+      "required": false
+    }
+  ]
+}

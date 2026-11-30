@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 300,
+  "input": [
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:caramel_syrup"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:pudding"
+  },
+  "temperature": 150
+}

@@ -1,0 +1,9 @@
+{
+  "type": "manors_bounty_machine:fast_fry",
+  "input": {
+    "tag": "forge:cooked_fishes"
+  },
+  "output": {
+    "item": "manors_bounty:fried_fish"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "misc",
+  "experience": 0.35,
+  "cookingtime": 600,
+  "ingredient": {
+    "item": "manors_bounty:raw_bresse_chicken"
+  },
+  "result": "manors_bounty:cooked_bresse_chicken"
+}

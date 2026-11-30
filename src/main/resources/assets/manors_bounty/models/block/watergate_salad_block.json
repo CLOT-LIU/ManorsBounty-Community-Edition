@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/watergate_salad",
+  "textures": {
+    "all": "manors_bounty:block/watergate_salad_block",
+    "particle": "manors_bounty:block/watergate_salad_block",
+    "1": "manors_bounty:block/watergate_salad_block"
+  },
+  "render_type": "translucent"
+}

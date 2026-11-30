@@ -1,0 +1,25 @@
+{
+  "type": "manors_bounty_machine:cutting_board_single",
+  "input": {
+    "item": "manors_bounty:cinnise_tree_wood"
+  },
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:cinnamon"
+  },
+  "outgrowths": [
+  {
+    "chance": 1.0,
+    "count": 1,
+    "item": "manors_bounty:stripped_cinnise_tree_wood"
+  },
+  {
+    "chance": 0.25,
+    "count": 1,
+    "item": "manors_bounty:cinnamon"
+  }
+],
+  "tool": {
+    "tag": "forge:tools/axes"
+  }
+}

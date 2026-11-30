@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:oven",
+  "cookingTime": 200,
+  "input": [
+    {
+      "item": "manors_bounty:cake_liquid_bucket"
+    },
+    {
+      "item": "manors_bounty:butter"
+    },
+    {
+      "item": "manors_bounty:raisins"
+    },
+    {
+      "item": "manors_bounty:nutmeg_powder"
+    },
+    {
+      "item": "manors_bounty:cinnamon_powder"
+    },
+    {
+      "item": "manors_bounty:clove"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:soul_cake"
+  },
+  "temperature": 200
+}

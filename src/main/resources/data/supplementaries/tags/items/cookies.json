@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "manors_bounty:wrapped_candy",
+    "manors_bounty:licorice_candy",
+    "manors_bounty:candy_corn",
+    "manors_bounty:ringo_ame",
+    "manors_bounty:fortune_cookie",
+    "manors_bounty:dark_chocolate",
+    "manors_bounty:raspberry_macaron",
+    "manors_bounty:chocolate_macaron",
+    "manors_bounty:eyeball_jelly",
+    "manors_bounty:taffy_apple",
+    "manors_bounty:chocolate",
+    "manors_bounty:nama_chocolate",
+    "manors_bounty:lavender_macaron",
+    "manors_bounty:white_chocolate",
+    "manors_bounty:lemon_macaron",
+    {
+      "id": "#forge:cookies",
+      "required": false
+    },
+    "manors_bounty:blackcurrant_macaron",
+    "manors_bounty:rainbow_chocolate_candies",
+    "manors_bounty:gummy_worm"
+  ]
+}

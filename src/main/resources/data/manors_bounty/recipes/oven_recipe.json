@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "ada"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:white_dye"
+    },
+    "c": {
+      "item": "manors_bounty:creativity_mechanism"
+    },
+    "d": {
+      "item": "minecraft:magma_block"
+    }
+  },
+  "result": {
+    "item": "manors_bounty_machine:oven",
+    "count": 1
+  }
+}

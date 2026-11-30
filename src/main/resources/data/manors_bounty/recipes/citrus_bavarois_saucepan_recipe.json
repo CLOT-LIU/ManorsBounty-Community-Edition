@@ -1,0 +1,42 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "container": {
+    "item": "manors_bounty:deformed_glass_bottle"
+  },
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "manors_bounty:boxed_whipping_cream"
+    },
+    {
+      "item": "manors_bounty:lemon_slice"
+    },
+    {
+      "tag": "forge:edible_eggs"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "tag": "forge:fruits/cherry"
+    },
+    {
+      "item": "manors_bounty:orange_segment"
+    },
+    {
+      "item": "manors_bounty:lime_slice"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:citrus_bavarois"
+  }
+}

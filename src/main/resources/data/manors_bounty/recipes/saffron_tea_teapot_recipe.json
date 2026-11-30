@@ -1,0 +1,29 @@
+{
+  "type": "manors_bounty_machine:teapot",
+  "container": {
+    "item": "manors_bounty:reactive_glaze_mug"
+  },
+  "input": [
+    {
+      "item": "manors_bounty:bottled_water"
+    },
+    {
+      "item": "manors_bounty:black_tea_leaves"
+    },
+    {
+      "item": "manors_bounty:saffron"
+    },
+    {
+      "item": "manors_bounty:rosa_water"
+    },
+    {
+      "item": "manors_bounty:orange_blossom_water"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "output": {
+    "item": "manors_bounty:saffron_tea"
+  }
+}

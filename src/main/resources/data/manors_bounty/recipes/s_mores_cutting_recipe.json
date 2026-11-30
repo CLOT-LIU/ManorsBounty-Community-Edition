@@ -1,0 +1,22 @@
+{
+  "type": "manors_bounty_machine:cutting_board_multiple",
+  "input": [
+    {
+      "item": "manors_bounty:graham_cacker"
+    },
+    {
+      "item": "manors_bounty:campfire_marshmallow"
+    },
+    {
+      "item": "manors_bounty:chocolate"
+    },
+    {
+      "item": "manors_bounty:graham_cacker"
+    }
+  ],
+  "isShaped": true,
+  "output": {
+    "count": 1,
+    "item": "manors_bounty:s_mores"
+  }
+}

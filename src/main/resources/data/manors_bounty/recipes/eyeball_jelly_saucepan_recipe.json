@@ -1,0 +1,27 @@
+{
+  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "heatState": "need",
+  "mainInput": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "manors_bounty:boxed_milk"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "tag": "forge:dyes"
+    }
+  ],
+  "secondaryInput": [
+    {
+      "item": "manors_bounty:grenadine"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:eyeball_jelly"
+  }
+}

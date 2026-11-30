@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "b b",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "manors_bounty:dark_chocolate_chips"
+    },
+    "b": {
+      "item": "minecraft:wheat"
+    },
+    "c": {
+      "item": "manors_bounty:butter"
+    }
+  },
+  "result": {
+    "item": "manors_bounty:checkerboard_cookie",
+    "count": 2
+  }
+}

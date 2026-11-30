@@ -1,0 +1,16 @@
+{
+  "type": "manors_bounty_machine:bright_fermentation",
+  "cookingTime": 2400,
+  "input": [
+    {
+      "item": "manors_bounty:half_of_coconut"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "output": {
+    "count": 2,
+    "item": "manors_bounty:nata_de_coco"
+  }
+}

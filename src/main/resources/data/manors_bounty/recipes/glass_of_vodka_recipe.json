@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "manors_bounty:vodka"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    },
+    {
+      "item": "manors_bounty:deformed_glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "manors_bounty:glass_of_vodka",
+    "count": 3
+  }
+}
