@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/cooktop",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "0": "manors_bounty:block/cooktop",
+    "all": "manors_bounty:block/cooktop",
+    "particle": "manors_bounty:block/cooktop"
+  }
+}

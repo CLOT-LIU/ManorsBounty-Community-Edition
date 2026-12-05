@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/oven",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "0": "manors_bounty:block/oven",
+    "all": "manors_bounty:block/oven",
+    "particle": "manors_bounty:block/oven"
+  }
+}

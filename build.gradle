@@ -113,7 +113,89 @@ minecraft {
     }
 }
 
-// All mod resources live under src/main/resources (no datagen output)
+// 资源全部位于 src/main/resources。
+// src/generated/resources 只是 datagen 脚手架，不参与构建：部分 provider 产出的是附属模组子集
+// （语言、音效、mineable 标签），纳入构建会覆盖手写全量文件。详见 DataGenHandler 注释。
+
+// 资源完整性校验：注册名 ↔ blockstate / item 模型 / 中英翻译
+// 新增方块或物品时漏写资源文件，构建会在这里直接失败，而不是等到游戏里才发现紫黑方块。
+tasks.register('checkResources') {
+    group = 'verification'
+    description = '校验每个注册方块/物品都有对应的 blockstate、item 模型与中英文翻译'
+
+    def initDir = file('src/main/java/com/besson/manors_bounty/init')
+    def machineDir = file('src/main/java/net/zhaiji/manorsbountymachine/register')
+    def assetsDir = file('src/main/resources/assets/manors_bounty')
+
+    inputs.files(fileTree(initDir) { include 'BlocksPart*.java', 'Items*.java' })
+    inputs.files(fileTree(machineDir) { include 'InitBlock.java', 'InitItem.java' })
+    inputs.dir(assetsDir)
+
+    doLast {
+        Set blockIds = new TreeSet()
+        Set itemIds = new TreeSet()
+
+        def scanRegister = { File f, Set target ->
+            def text = f.getText('UTF-8')
+            (text =~ /\.register\(\s*"([a-z0-9_]+)"/).each { target << it[1] }
+        }
+        def scanBlockItems = { File f, Set target ->
+            def text = f.getText('UTF-8')
+            (text =~ /RegistryObject<Item>\s+([A-Z0-9_]+)\s*=\s*ManorsBountyModItems\.(?:block|doubleBlock)\(/).each {
+                target << it[1].toLowerCase(Locale.ROOT)
+            }
+        }
+
+        fileTree(initDir) { include 'BlocksPart*.java' }.each { scanRegister(it, blockIds) }
+        fileTree(machineDir) { include 'InitBlock.java' }.each { scanRegister(it, blockIds) }
+
+        fileTree(initDir) { include 'Items*.java' }.each {
+            scanRegister(it, itemIds)
+            scanBlockItems(it, itemIds)
+        }
+        fileTree(machineDir) { include 'InitItem.java' }.each { scanRegister(it, itemIds) }
+
+        def jsonNames = { String sub ->
+            def d = new File(assetsDir, sub)
+            d.isDirectory()
+                    ? d.listFiles().findAll { it.name.endsWith('.json') }.collect { it.name.substring(0, it.name.length() - 5) } as Set
+                    : new HashSet()
+        }
+        def langKeys = { String code ->
+            def f = new File(assetsDir, "lang/${code}.json")
+            f.isFile() ? new groovy.json.JsonSlurper().parse(f, 'UTF-8').keySet() : new HashSet()
+        }
+
+        def blockstates = jsonNames('blockstates')
+        def itemModels = jsonNames('models/item')
+        def zh = langKeys('zh_cn')
+        def en = langKeys('en_us')
+        logger.lifecycle("checkResources: ${blockIds.size()} 个方块、${itemIds.size()} 个物品待校验")
+
+        // 注意：必须用字符串拼接而不是 GString 插值，否则 Set.contains 会因 hashCode 不同而恒为 false
+        def blockKey = { String id -> 'block.manors_bounty.' + id }
+        def itemKey = { String id -> 'item.manors_bounty.' + id }
+
+        def missing = []
+        blockIds.each { id ->
+            if (!blockstates.contains(id)) missing << "blockstates/${id}.json"
+            if (!(zh.contains(blockKey(id)) || zh.contains(itemKey(id)))) missing << "zh_cn 翻译: ${id}"
+            if (!(en.contains(blockKey(id)) || en.contains(itemKey(id)))) missing << "en_us 翻译: ${id}"
+        }
+        itemIds.each { id ->
+            if (!itemModels.contains(id)) missing << "models/item/${id}.json"
+            if (!(zh.contains(itemKey(id)) || zh.contains(blockKey(id)))) missing << "zh_cn 翻译: ${id}"
+            if (!(en.contains(itemKey(id)) || en.contains(blockKey(id)))) missing << "en_us 翻译: ${id}"
+        }
+
+        if (!missing.isEmpty()) {
+            throw new GradleException("资源不完整（共 ${missing.size()} 项）：\n  " + missing.take(40).join('\n  '))
+        }
+        logger.lifecycle("checkResources: ${blockIds.size()} 个方块、${itemIds.size()} 个物品，资源齐全")
+    }
+}
+
+tasks.named('check') { dependsOn 'checkResources' }
 
 repositories {
     // Put repositories for dependencies here

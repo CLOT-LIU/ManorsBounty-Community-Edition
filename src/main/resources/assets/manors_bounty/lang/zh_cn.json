@@ -1729,5 +1729,6 @@
   "sound.manors_bounty.teapot_done": "茶壶：倒出",
   "sound.manors_bounty.teapot_open": "茶壶：揭盖",
   "sound.manors_bounty.teapot_running": "茶壶：咕嘟咕嘟",
-  "sound.manors_bounty.ice_cream_machine_done": "冰淇淋机：完成"
+  "sound.manors_bounty.ice_cream_machine_done": "冰淇淋机：完成",
+  "item.manors_bounty.manors_bounty_icon": "庄园馀话图标"
 }

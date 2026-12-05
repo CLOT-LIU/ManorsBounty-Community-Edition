@@ -95,7 +95,17 @@ MIT 协议授予的使用、修改与再分发权利是永久且不可撤销的�
 ./gradlew build
 ```
 
-产物位于 `build/libs/`。首次构建会从 JitPack 拉取附属模组并自动修补其版本声明，需要联网。
+产物位于 `build/libs/`。构建完全离线，不依赖外部仓库。
+
+`build` 会自动执行 `checkResources`：校验每个注册方块/物品都有对应的 blockstate、物品模型与中英翻译，缺文件时直接失败。
+
+新增内容时如需生成资源模板，可运行：
+
+```bash
+./gradlew runData
+```
+
+输出到 `src/generated/resources`，该目录不参与构建，只作为脚手架——确认无误后手动复制到 `src/main/resources`。存量资源（1326 个物品模型、798 个 blockstate）保持手写维护，不使用 datagen 覆盖。
 
 ## 说明
 

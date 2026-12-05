@@ -1729,5 +1729,6 @@
   "sound.manors_bounty.teapot_done": "Teapot Done",
   "sound.manors_bounty.teapot_open": "Teapot Open",
   "sound.manors_bounty.teapot_running": "Teapot Running",
-  "sound.manors_bounty.ice_cream_machine_done": "Ice Cream Machine Done"
+  "sound.manors_bounty.ice_cream_machine_done": "Ice Cream Machine Done",
+  "item.manors_bounty.manors_bounty_icon": "Manor's Bounty Icon"
 }

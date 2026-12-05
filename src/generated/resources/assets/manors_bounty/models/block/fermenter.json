@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/fermenter",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "0": "manors_bounty:block/fermenter",
+    "all": "manors_bounty:block/fermenter",
+    "particle": "manors_bounty:block/fermenter"
+  }
+}

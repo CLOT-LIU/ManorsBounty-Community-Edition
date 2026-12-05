@@ -18,6 +18,9 @@ out
 build
 .gradle
 
+# datagen 输出（脚手架，不参与构建；仅忽略 hash 缓存）
+src/generated/resources/.cache
+
 # other
 eclipse
 run

@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/fryer_oil",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "0": "manors_bounty:block/fryer",
+    "all": "manors_bounty:block/fryer",
+    "particle": "manors_bounty:block/fryer"
+  }
+}
