@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:normal_fermentation",
+  "type": "manors_bounty:normal_fermentation",
   "cookingTime": 600,
   "input": [
     {

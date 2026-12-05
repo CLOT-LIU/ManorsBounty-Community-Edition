@@ -74,7 +74,7 @@ public class DrawerGuiButtonMessage {
 
     @SubscribeEvent
     public static void registerMessage(FMLCommonSetupEvent event) {
-        ManorsBountyMod.addNetworkMessage(DrawerGuiButtonMessage.class, DrawerGuiButtonMessage::buffer, DrawerGuiButtonMessage::new, DrawerGuiButtonMessage::handler);
+        ManorsBountyMod.addNetworkMessage(1, DrawerGuiButtonMessage.class, DrawerGuiButtonMessage::buffer, DrawerGuiButtonMessage::new, DrawerGuiButtonMessage::handler);
     }
 }
 

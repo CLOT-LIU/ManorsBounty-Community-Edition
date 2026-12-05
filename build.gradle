@@ -115,65 +115,9 @@ minecraft {
 
 // All mod resources live under src/main/resources (no datagen output)
 
-// ---------------------------------------------------------------------------
-// Patch the JitPack-built Manor's Bounty Machine addon BEFORE dependency
-// resolution. Its original mods.toml requires forge [47.4,) and geckolib
-// [4.7.4,), which rejects packs running Forge 47.3.x / GeckoLib 4.7.
-// The bytecode itself is compatible; only the declared ranges are too tight.
-// Patched jar is written to ./patched-libs (outside build/) as a local Maven-layout repo.
-// ---------------------------------------------------------------------------
-def machineGroup = 'com.github.CLOT-LIU'
-def machineGroupPath = machineGroup.replace('.', '/')
-def machineArtifact = 'ManorsBountyMachine'
-def machineVersion = '2fd0f4a441'
-// NOTE: output lives OUTSIDE build/ on purpose - the `clean` task wipes build/ during the
-// execution phase (after this configuration-phase patch runs), which would make jarJar fall
-// back to the unpatched JitPack jar. This dir is git-ignored and is laid out as a local
-// Maven repo (flatDir is not honoured by ForgeGradle's jarJar resolver).
-def patchedRepoDir = new File(projectDir, 'patched-libs')
-def machinePatchedJar = new File(patchedRepoDir,
-        "${machineGroupPath}/${machineArtifact}/${machineVersion}/${machineArtifact}-${machineVersion}.jar")
-if (!machinePatchedJar.exists()) {
-    machinePatchedJar.parentFile.mkdirs()
-    logger.lifecycle("Patching Manor's Bounty Machine addon: relaxing forge/geckolib version ranges")
-    def rawJar = File.createTempFile('raw_machine', '.jar')
-    new URL("https://jitpack.io/${machineGroupPath}/${machineArtifact}/${machineVersion}/${machineArtifact}-${machineVersion}.jar").withInputStream { ins ->
-        rawJar.withOutputStream { os -> os << ins }
-    }
-    def tmpDir = new File(rawJar.parentFile, "raw_machine_${machineVersion}")
-    if (tmpDir.exists()) tmpDir.deleteDir()
-    ant.unzip(src: rawJar, dest: tmpDir)
-    def tomlFile = new File(tmpDir, 'META-INF/mods.toml')
-    def toml = tomlFile.getText('UTF-8')
-            .replace('versionRange = "[47.4,)"', 'versionRange = "[47,)"')
-            .replace('versionRange = "[4.7.4,)"', 'versionRange = "[4.7,)"')
-    tomlFile.setText(toml, 'UTF-8')
-    ant.jar(basedir: tmpDir, destfile: machinePatchedJar, compress: true)
-    tmpDir.deleteDir()
-    rawJar.delete()
-    // Minimal POM: without it Gradle treats the module as absent in this repo and falls
-    // back to the unpatched JitPack jar.
-    def pomFile = new File(machinePatchedJar.parentFile, "${machineArtifact}-${machineVersion}.pom")
-    pomFile.setText("""<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0">
-  <modelVersion>4.0.0</modelVersion>
-  <groupId>${machineGroup}</groupId>
-  <artifactId>${machineArtifact}</artifactId>
-  <version>${machineVersion}</version>
-  <packaging>jar</packaging>
-</project>
-""", 'UTF-8')
-}
-
 repositories {
     // Put repositories for dependencies here
     // ForgeGradle automatically adds the Forge maven and Maven Central for you
-
-    // 本地 patch 后的附属 jar（标准 maven 布局，优先于 JitPack 命中）
-    maven {
-        name = 'patchedLibs'
-        url = uri(patchedRepoDir)
-    }
 
     // 国内镜像源（阿里云）- 加速下载
     maven { url 'https://maven.aliyun.com/repository/public' }
@@ -243,48 +187,35 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
     // GeckoLib (animation library). Pinned to 4.7 - the lowest version we support (target modpack
     // ships 4.7). Compiling against the lowest version guarantees runtime compatibility with 4.7+.
-    implementation fg.deobf('software.bernie.geckolib:geckolib-forge-1.20.1:4.7')
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
 
     // JEI - compile+dev runtime against the lowest supported version (modpack ships 15.20.0.129)
-    compileOnly fg.deobf('mezz.jei:jei-1.20.1-forge:15.20.0.129')
-    runtimeOnly fg.deobf('mezz.jei:jei-1.20.1-forge:15.20.0.129')
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}")
+    runtimeOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}")
 
     // Jade (tooltip mod) - optional compat, compile time only, via Modrinth Maven.
     // Pinned to 11.12.3 to match the target modpack.
-    compileOnly fg.deobf('maven.modrinth:jade:11.12.3+forge')
+    compileOnly fg.deobf("maven.modrinth:jade:${jade_version}")
 
     // Farmer's Delight (cutting board compat) - optional compat, compile time only, via Modrinth Maven.
     // FD classes are not obfuscated, no fg.deobf needed; mixin target only exists when FD is installed.
-    compileOnly 'maven.modrinth:farmers-delight:1.20.1-1.3.4'
+    compileOnly "maven.modrinth:farmers-delight:${farmersdelight_version}"
 
     // MixinExtras: common jar (API + injectors) and forge platform glue both from Maven Central.
     // Both must be on the dev runtime classpath so the injection handlers register with the Mixin bus.
-    implementation 'io.github.llamalad7:mixinextras-common:0.5.5'
-    implementation fg.deobf('io.github.llamalad7:mixinextras-forge:0.5.5')
+    implementation "io.github.llamalad7:mixinextras-common:${mixinextras_version}"
+    implementation fg.deobf("io.github.llamalad7:mixinextras-forge:${mixinextras_version}")
     // Bundled at runtime in the production jar via JarJar.
     // Range must stay open-ended ([0.5.0,)): modpacks (esp. Sinytra Connector packs) contain many
     // mods bundling different MixinExtras versions (0.2.x ~ 0.5.4+). Forge's JarSelector picks one
     // version satisfying ALL ranges; a capped range like [0.5.0,0.5.1) makes resolution fail and
     // crashes the entire JarJar dependency scan. MixinExtras is backward compatible at runtime.
-    jarJar('io.github.llamalad7:mixinextras-forge:0.5.5') {
+    jarJar("io.github.llamalad7:mixinextras-forge:${mixinextras_version}") {
         version { strictly '[0.5.0,)' }
     }
 
-    // Manor's Bounty Machine - bundled addon mod via jarjar.
-    // runtimeOnly makes Forge discover its @Mod in the dev runtime (adds the creative tab and
-    // registers its items/recipe types); jarJar keeps bundling it inside the production jar.
-    // The artifact resolves from the local patched Maven repo (./patched-libs, built at the top
-    // of this script with relaxed forge/geckolib ranges), not directly from JitPack.
-    // @jar skips Gradle module metadata (.module), whose variants otherwise recurse forever
-    // inside ForgeGradle's deobfuscating repository wrapper.
-    def machineDep = 'com.github.CLOT-LIU:ManorsBountyMachine:2fd0f4a441@jar'
-    compileOnly fg.deobf(machineDep)
-    runtimeOnly fg.deobf(machineDep)
-    // NOTE: jarJar must use the raw production jar (NOT fg.deobf), so the bundled addon keeps
-    // production SRG mappings.
-    jarJar(machineDep) {
-        version { strictly '[2fd0f4a441]' }
-    }
+    // mclib: GeckoLib 依赖的底层库，原附属模组显式声明，合并后保留
+    implementation("com.eliotlash.mclib:mclib:${mclib_version}")
 
 // Mixin annotation processor: generates the refmap so @Inject/@WrapMethod target names
 // (MCP) are translated to SRG at compile time. Required for production (obfuscated) runtime.

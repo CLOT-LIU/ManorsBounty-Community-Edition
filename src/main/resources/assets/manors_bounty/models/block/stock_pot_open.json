@@ -1,0 +1,9 @@
+{
+  "parent": "manors_bounty:custom/stock_pot_open",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "0": "manors_bounty:block/stock_pot",
+    "all": "manors_bounty:block/stock_pot",
+    "particle": "manors_bounty:block/stock_pot"
+  }
+}

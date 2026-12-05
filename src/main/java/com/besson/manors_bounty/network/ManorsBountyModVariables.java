@@ -39,8 +39,8 @@ public class ManorsBountyModVariables {
 
     @SubscribeEvent
     public static void init(FMLCommonSetupEvent event) {
-        ManorsBountyMod.addNetworkMessage(SavedDataSyncMessage.class, SavedDataSyncMessage::buffer, SavedDataSyncMessage::new, SavedDataSyncMessage::handleData);
-        ManorsBountyMod.addNetworkMessage(PlayerVariablesSyncMessage.class, PlayerVariablesSyncMessage::buffer, PlayerVariablesSyncMessage::new, PlayerVariablesSyncMessage::handleData);
+        ManorsBountyMod.addNetworkMessage(3, SavedDataSyncMessage.class, SavedDataSyncMessage::buffer, SavedDataSyncMessage::new, SavedDataSyncMessage::handleData);
+        ManorsBountyMod.addNetworkMessage(4, PlayerVariablesSyncMessage.class, PlayerVariablesSyncMessage::buffer, PlayerVariablesSyncMessage::new, PlayerVariablesSyncMessage::handleData);
     }
 
     @SubscribeEvent

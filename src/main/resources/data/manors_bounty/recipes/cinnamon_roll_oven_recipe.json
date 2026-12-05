@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:oven",
+  "type": "manors_bounty:oven",
   "cookingTime": 200,
   "input": [
     {

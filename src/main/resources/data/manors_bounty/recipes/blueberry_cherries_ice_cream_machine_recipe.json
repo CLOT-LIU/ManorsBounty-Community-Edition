@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:ice_cream",
+  "type": "manors_bounty:ice_cream",
   "container": {
     "item": "manors_bounty:ice_cream_cone"
   },

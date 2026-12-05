@@ -21,8 +21,6 @@ import com.besson.manors_bounty.init.ManorsBountyModTabs;
 import com.besson.manors_bounty.world.features.StructureFeature;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -30,11 +28,10 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.util.thread.SidedThreadGroups;
-import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.network.NetworkEvent;
 import net.minecraftforge.network.NetworkRegistry;
 import net.minecraftforge.network.simple.SimpleChannel;
-import net.minecraftforge.registries.ForgeRegistries;
+import net.zhaiji.manorsbountymachine.ManorsBountyMachine;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -43,8 +40,7 @@ public class ManorsBountyMod {
     public static final Logger LOGGER = LogManager.getLogger(ManorsBountyMod.class);
     public static final String MODID = "manors_bounty";
     private static final String PROTOCOL_VERSION = "1";
-    public static final SimpleChannel PACKET_HANDLER = NetworkRegistry.newSimpleChannel((ResourceLocation)ResourceLocation.fromNamespaceAndPath("manors_bounty", "manors_bounty"), () -> "1", "1"::equals, "1"::equals);
-    private static int messageID = 0;
+    public static final SimpleChannel PACKET_HANDLER = NetworkRegistry.newSimpleChannel((ResourceLocation)ResourceLocation.fromNamespaceAndPath(MODID, MODID), () -> PROTOCOL_VERSION, PROTOCOL_VERSION::equals, PROTOCOL_VERSION::equals);
     private static final Collection<AbstractMap.SimpleEntry<Runnable, Integer>> workQueue = new ConcurrentLinkedQueue<AbstractMap.SimpleEntry<Runnable, Integer>>();
 
     public ManorsBountyMod(FMLJavaModLoadingContext context) {
@@ -61,11 +57,12 @@ public class ManorsBountyMod {
         ManorsBountyModMenus.REGISTRY.register(bus);
         ManorsBountyModFluids.REGISTRY.register(bus);
         ManorsBountyModFluidTypes.REGISTRY.register(bus);
+        // 原独立模组 Manor's Bounty Machine 的注册与初始化（已合并进本模组）
+        new ManorsBountyMachine(context);
     }
 
-    public static <T> void addNetworkMessage(Class<T> messageType, BiConsumer<T, FriendlyByteBuf> encoder, Function<FriendlyByteBuf, T> decoder, BiConsumer<T, Supplier<NetworkEvent.Context>> messageConsumer) {
-        PACKET_HANDLER.registerMessage(messageID, messageType, encoder, decoder, messageConsumer);
-        ++messageID;
+    public static <T> void addNetworkMessage(int id, Class<T> messageType, BiConsumer<T, FriendlyByteBuf> encoder, Function<FriendlyByteBuf, T> decoder, BiConsumer<T, Supplier<NetworkEvent.Context>> messageConsumer) {
+        PACKET_HANDLER.registerMessage(id, messageType, encoder, decoder, messageConsumer);
     }
 
     public static void queueServerWork(int tick, Runnable action) {
@@ -76,7 +73,7 @@ public class ManorsBountyMod {
 
     @SubscribeEvent
     public void tick(TickEvent.ServerTickEvent event) {
-        if (event.phase == TickEvent.Phase.END) {
+        if (event.phase == TickEvent.Phase.END && !workQueue.isEmpty()) {
             ArrayList<Map.Entry<Runnable, Integer>> actions = new ArrayList<>();
             workQueue.forEach(work -> {
                 work.setValue((Integer)work.getValue() - 1);
@@ -86,16 +83,6 @@ public class ManorsBountyMod {
             });
             actions.forEach(e -> ((Runnable)e.getKey()).run());
             workQueue.removeAll(actions);
-        }
-    }
-
-    public static class CuriosApiHelper {
-        public static IItemHandler getCuriosInventory(Player player) {
-            return null;
-        }
-
-        public static boolean isCurioItem(ItemStack itemstack) {
-            return ForgeRegistries.ITEMS.tags().getTagNames().filter(tagKey -> tagKey.location().getNamespace().equals("curios")).anyMatch(tagKey -> ForgeRegistries.ITEMS.tags().getTag(tagKey).contains(itemstack.getItem()));
         }
     }
 }

@@ -2,7 +2,7 @@
   "replace": false,
   "values": [
     {
-      "id": "manors_bounty_machine:cooktop",
+      "id": "manors_bounty:cooktop",
       "required": false
     }
   ]

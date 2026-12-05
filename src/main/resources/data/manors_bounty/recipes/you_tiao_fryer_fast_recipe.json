@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:fast_fry",
+  "type": "manors_bounty:fast_fry",
   "input": {
     "item": "manors_bounty:naan"
   },

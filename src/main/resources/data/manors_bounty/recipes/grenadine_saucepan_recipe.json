@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:saucepan_and_whisk",
+  "type": "manors_bounty:saucepan_and_whisk",
   "container": {
     "item": "manors_bounty:deformed_wine_bottle"
   },

@@ -145,5 +145,167 @@
         "stream": false
       }
     ]
+  },
+  "blender_cup_place": {
+    "sounds": [
+      "manors_bounty_machine:blender_cup_place"
+    ],
+    "subtitle": "sound.manors_bounty_machine.blender_cup_place"
+  },
+  "blender_open": {
+    "sounds": [
+      "manors_bounty_machine:blender_open"
+    ],
+    "subtitle": "sound.manors_bounty_machine.blender_open"
+  },
+  "blender_powder_done": {
+    "sounds": [
+      "manors_bounty_machine:blender_powder_done"
+    ],
+    "subtitle": "sound.manors_bounty_machine.blender_powder_done"
+  },
+  "blender_running": {
+    "sounds": [
+      "manors_bounty_machine:blender_running"
+    ],
+    "subtitle": "sound.manors_bounty_machine.blender_running"
+  },
+  "blender_water_done": {
+    "sounds": [
+      "manors_bounty_machine:blender_water_done"
+    ],
+    "subtitle": "sound.manors_bounty_machine.blender_water_done"
+  },
+  "cutting_board_crafting": {
+    "sounds": [
+      "manors_bounty_machine:cutting_board_crafting"
+    ],
+    "subtitle": "sound.manors_bounty_machine.cutting_board_crafting"
+  },
+  "cutting_board_cutting": {
+    "sounds": [
+      "manors_bounty_machine:cutting_board_cutting"
+    ],
+    "subtitle": "sound.manors_bounty_machine.cutting_board_cutting"
+  },
+  "cutting_board_roll_out": {
+    "sounds": [
+      "manors_bounty_machine:cutting_board_roll_out"
+    ],
+    "subtitle": "sound.manors_bounty_machine.cutting_board_roll_out"
+  },
+  "fryer_frying": {
+    "sounds": [
+      "manors_bounty_machine:fryer_frying"
+    ],
+    "subtitle": "sound.manors_bounty_machine.fryer_frying"
+  },
+  "ice_cream_machine_clank": {
+    "sounds": [
+      "manors_bounty_machine:ice_cream_machine_clank"
+    ],
+    "subtitle": "sound.manors_bounty_machine.ice_cream_machine_clank"
+  },
+  "ice_cream_machine_done": {
+    "sounds": [
+      "manors_bounty_machine:ice_cream_machine_done"
+    ],
+    "subtitle": "sound.manors_bounty_machine.ice_cream_machine_done"
+  },
+  "oven_ding": {
+    "sounds": [
+      "manors_bounty_machine:oven_ding"
+    ],
+    "subtitle": "sound.manors_bounty_machine.oven_ding"
+  },
+  "oven_knob_turn": {
+    "sounds": [
+      "manors_bounty_machine:oven_knob_turn"
+    ],
+    "subtitle": "sound.manors_bounty_machine.oven_knob_turn"
+  },
+  "oven_open": {
+    "sounds": [
+      "manors_bounty_machine:oven_open"
+    ],
+    "subtitle": "sound.manors_bounty_machine.oven_open"
+  },
+  "oven_running": {
+    "sounds": [
+      "manors_bounty_machine:oven_running"
+    ],
+    "subtitle": "sound.manors_bounty_machine.oven_running"
+  },
+  "saucepan_and_whisk_done": {
+    "sounds": [
+      "manors_bounty_machine:saucepan_and_whisk_done"
+    ],
+    "subtitle": "sound.manors_bounty_machine.saucepan_and_whisk_done"
+  },
+  "saucepan_and_whisk_stirs_1": {
+    "sounds": [
+      "manors_bounty_machine:saucepan_and_whisk_stirs_1"
+    ],
+    "subtitle": "sound.manors_bounty_machine.saucepan_and_whisk_stirs_1"
+  },
+  "saucepan_and_whisk_stirs_2": {
+    "sounds": [
+      "manors_bounty_machine:saucepan_and_whisk_stirs_2"
+    ],
+    "subtitle": "sound.manors_bounty_machine.saucepan_and_whisk_stirs_2"
+  },
+  "shaker_open": {
+    "sounds": [
+      "manors_bounty_machine:shaker_open"
+    ],
+    "subtitle": "sound.manors_bounty_machine.shaker_open"
+  },
+  "shaker_shake": {
+    "sounds": [
+      "manors_bounty_machine:shaker_shake"
+    ],
+    "subtitle": "sound.manors_bounty_machine.shaker_shake"
+  },
+  "stock_pot_cover_moving": {
+    "sounds": [
+      "manors_bounty_machine:stock_pot_cover_moving"
+    ],
+    "subtitle": "sound.manors_bounty_machine.stock_pot_cover_moving"
+  },
+  "stock_pot_running": {
+    "sounds": [
+      "manors_bounty_machine:stock_pot_running"
+    ],
+    "subtitle": "sound.manors_bounty_machine.stock_pot_running"
+  },
+  "teapot_close": {
+    "sounds": [
+      "manors_bounty_machine:teapot_close"
+    ],
+    "subtitle": "sound.manors_bounty_machine.teapot_close"
+  },
+  "teapot_cup_place": {
+    "sounds": [
+      "manors_bounty_machine:teapot_cup_place"
+    ],
+    "subtitle": "sound.manors_bounty_machine.teapot_cup_place"
+  },
+  "teapot_done": {
+    "sounds": [
+      "manors_bounty_machine:teapot_done"
+    ],
+    "subtitle": "sound.manors_bounty_machine.teapot_done"
+  },
+  "teapot_open": {
+    "sounds": [
+      "manors_bounty_machine:teapot_open"
+    ],
+    "subtitle": "sound.manors_bounty_machine.teapot_open"
+  },
+  "teapot_running": {
+    "sounds": [
+      "manors_bounty_machine:teapot_running"
+    ],
+    "subtitle": "sound.manors_bounty_machine.teapot_running"
   }
 }

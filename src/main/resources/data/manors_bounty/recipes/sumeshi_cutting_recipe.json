@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:cutting_board_multiple",
+  "type": "manors_bounty:cutting_board_multiple",
   "input": [
     {
       "item": "manors_bounty:rice_vinegar"

@@ -43,7 +43,7 @@ public class StringPacket {
 
     @SubscribeEvent
     public static void registerMessage(FMLCommonSetupEvent event) {
-        ManorsBountyMod.addNetworkMessage(StringPacket.class, StringPacket::buffer, StringPacket::new, StringPacket::handler);
+        ManorsBountyMod.addNetworkMessage(0, StringPacket.class, StringPacket::buffer, StringPacket::new, StringPacket::handler);
     }
 }
 

@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:shaker",
+  "type": "manors_bounty:shaker",
   "container": {
     "item": "manors_bounty:deformed_glass_bottle"
   },

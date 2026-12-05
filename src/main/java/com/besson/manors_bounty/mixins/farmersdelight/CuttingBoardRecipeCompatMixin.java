@@ -12,7 +12,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
- * 修复附属模组 manors_bounty_machine 农夫乐事砧板兼容层的去重失效问题。
+ * 修复附属模组 manors_bounty 农夫乐事砧板兼容层的去重失效问题。
  *
  * CuttingBoardRecipeCompat 在把 farmersdelight:cutting 配方反向转换为附属砧板配方时，
  * 本应跳过输入与已有 cutting_board_single 相同的配方，但它用 Ingredient.equals() 比较；

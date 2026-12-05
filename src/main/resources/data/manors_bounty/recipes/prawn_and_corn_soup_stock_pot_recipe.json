@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:stock_pot",
+  "type": "manors_bounty:stock_pot",
   "container": {
     "item": "manors_bounty:marble_bowl"
   },

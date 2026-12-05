@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:blender",
+  "type": "manors_bounty:blender",
   "mainInput": [
     {
       "item": "manors_bounty:corn_seed"

@@ -206,6 +206,15 @@
     "manors_bounty:pudding_block",
     "manors_bounty:red_velvet_hot_cocoa_block",
     "manors_bounty:watergate_salad_block",
-    "manors_bounty:pink_wallpaper_block"
+    "manors_bounty:pink_wallpaper_block",
+    "manors_bounty:ice_cream_machine",
+    "manors_bounty:fryer",
+    "manors_bounty:oven",
+    "manors_bounty:teapot",
+    "manors_bounty:fermenter",
+    "manors_bounty:blender",
+    "manors_bounty:stock_pot",
+    "manors_bounty:saucepan_and_whisk",
+    "manors_bounty:cooktop"
   ]
 }

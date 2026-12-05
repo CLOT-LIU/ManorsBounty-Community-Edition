@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:blender",
+  "type": "manors_bounty:blender",
   "container": {
     "item": "manors_bounty:deformed_wine_bottle"
   },

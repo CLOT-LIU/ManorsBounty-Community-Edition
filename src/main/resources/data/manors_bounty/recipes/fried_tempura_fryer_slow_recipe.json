@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:slow_fry",
+  "type": "manors_bounty:slow_fry",
   "input": {
     "item": "manors_bounty:raw_prawn"
   },

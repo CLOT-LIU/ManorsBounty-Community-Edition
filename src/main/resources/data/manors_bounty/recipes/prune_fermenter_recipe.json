@@ -1,5 +1,5 @@
 {
-  "type": "manors_bounty_machine:bright_fermentation",
+  "type": "manors_bounty:bright_fermentation",
   "cookingTime": 1200,
   "input": [
     {

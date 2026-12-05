@@ -70,7 +70,7 @@ public class CabinetGuiButtonMessage {
 
     @SubscribeEvent
     public static void registerMessage(FMLCommonSetupEvent event) {
-        ManorsBountyMod.addNetworkMessage(CabinetGuiButtonMessage.class, CabinetGuiButtonMessage::buffer, CabinetGuiButtonMessage::new, CabinetGuiButtonMessage::handler);
+        ManorsBountyMod.addNetworkMessage(2, CabinetGuiButtonMessage.class, CabinetGuiButtonMessage::buffer, CabinetGuiButtonMessage::new, CabinetGuiButtonMessage::handler);
     }
 }
 
