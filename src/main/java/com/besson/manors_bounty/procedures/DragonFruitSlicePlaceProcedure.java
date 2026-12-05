@@ -13,6 +13,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class DragonFruitSlicePlaceProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, Direction direction, Entity entity, ItemStack itemstack) {
@@ -38,7 +39,7 @@ public class DragonFruitSlicePlaceProcedure {
                 blockState = _bs;
                 return blockState;
             }
-        }.with(((Block)ManorsBountyModBlocks.DRAGON_FRUIT_SLICE_BLOCK.get()).defaultBlockState(), "blockstate", Mth.nextInt((RandomSource)RandomSource.create(), (int)0, (int)5)), direction, entity, itemstack);
+        }.with(((Block)BlocksPart2.DRAGON_FRUIT_SLICE_BLOCK.get()).defaultBlockState(), "blockstate", Mth.nextInt((RandomSource)RandomSource.create(), (int)0, (int)5)), direction, entity, itemstack);
     }
 }
 

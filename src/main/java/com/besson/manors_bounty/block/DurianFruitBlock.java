@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class DurianFruitBlock
 extends HangingFruitBlock {
@@ -16,7 +17,7 @@ extends HangingFruitBlock {
 
     @Override
     protected Block getParentLeavesBlock() {
-        return (Block)ManorsBountyModBlocks.DURIAN_TREE_LEAVES.get();
+        return (Block)BlocksPart2.DURIAN_TREE_LEAVES.get();
     }
 
     @Override

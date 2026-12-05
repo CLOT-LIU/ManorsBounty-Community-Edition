@@ -6,6 +6,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class CoffeeBerryCropBlock
 extends DoubleCropBlock {
@@ -24,7 +25,7 @@ extends DoubleCropBlock {
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.COFFEE_BERRY.get());
+        return new ItemStack((ItemLike)ItemsFood.COFFEE_BERRY.get());
     }
 
     @Override

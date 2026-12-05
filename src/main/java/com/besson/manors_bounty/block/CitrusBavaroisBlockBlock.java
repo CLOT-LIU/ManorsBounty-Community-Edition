@@ -41,6 +41,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class CitrusBavaroisBlockBlock
 extends BaseEntityBlock
@@ -110,7 +111,7 @@ EntityBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.CITRUS_BAVAROIS.get());
+        return new ItemStack((ItemLike)ItemsFood.CITRUS_BAVAROIS.get());
     }
 
     public List<ItemStack> getDrops(BlockState state, LootParams.Builder builder) {
@@ -118,7 +119,7 @@ EntityBlock {
         if (!dropsOriginal.isEmpty()) {
             return dropsOriginal;
         }
-        return Collections.singletonList(new ItemStack((ItemLike)ManorsBountyModItems.CITRUS_BAVAROIS.get()));
+        return Collections.singletonList(new ItemStack((ItemLike)ItemsFood.CITRUS_BAVAROIS.get()));
     }
 }
 

@@ -21,6 +21,7 @@ import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class EggHatchingProcedure {
     private static final Map<Item, EntityType<?>> EGG_TO_ENTITY = new HashMap();
@@ -60,18 +61,18 @@ public class EggHatchingProcedure {
     }
 
     static {
-        EGG_TO_ENTITY.put((Item)ManorsBountyModItems.BRESSE_CHICKEN_EGG.get(), (EntityType)ManorsBountyModEntities.BRESSE_CHICKEN.get());
-        EGG_TO_ENTITY.put((Item)ManorsBountyModItems.MALLARD_DUCK_EGG.get(), (EntityType)ManorsBountyModEntities.MALLARD_DUCK.get());
-        EGG_TO_ENTITY.put((Item)ManorsBountyModItems.TURKEY_EGG.get(), (EntityType)ManorsBountyModEntities.TURKEY.get());
+        EGG_TO_ENTITY.put((Item)ItemsPlain.BRESSE_CHICKEN_EGG.get(), (EntityType)ManorsBountyModEntities.BRESSE_CHICKEN.get());
+        EGG_TO_ENTITY.put((Item)ItemsPlain.MALLARD_DUCK_EGG.get(), (EntityType)ManorsBountyModEntities.MALLARD_DUCK.get());
+        EGG_TO_ENTITY.put((Item)ItemsPlain.TURKEY_EGG.get(), (EntityType)ManorsBountyModEntities.TURKEY.get());
         EGG_TO_ENTITY.put(Blocks.TURTLE_EGG.asItem(), EntityType.TURTLE);
         EGG_TO_ENTITY.put(Blocks.SNIFFER_EGG.asItem(), EntityType.SNIFFER);
         EGG_TO_ENTITY.put(Items.EGG, EntityType.CHICKEN);
         EGG_TO_AGE.put(Blocks.SNIFFER_EGG.asItem(), -54000);
         EGG_TO_AGE.put(Blocks.TURTLE_EGG.asItem(), -24000);
         EGG_TO_AGE.put(Items.EGG, -24000);
-        EGG_TO_AGE.put((Item)ManorsBountyModItems.BRESSE_CHICKEN_EGG.get(), -24000);
-        EGG_TO_AGE.put((Item)ManorsBountyModItems.MALLARD_DUCK_EGG.get(), -24000);
-        EGG_TO_AGE.put((Item)ManorsBountyModItems.TURKEY_EGG.get(), -24000);
+        EGG_TO_AGE.put((Item)ItemsPlain.BRESSE_CHICKEN_EGG.get(), -24000);
+        EGG_TO_AGE.put((Item)ItemsPlain.MALLARD_DUCK_EGG.get(), -24000);
+        EGG_TO_AGE.put((Item)ItemsPlain.TURKEY_EGG.get(), -24000);
     }
 }
 

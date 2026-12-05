@@ -21,6 +21,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class BlueberryRightClickAirProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -40,7 +41,7 @@ public class BlueberryRightClickAirProcedure {
                     } else {
                         itemStack4 = ItemStack.EMPTY;
                     }
-                    if (itemStack4.getItem() != ManorsBountyModItems.BLUEBERRY.get()) break block16;
+                    if (itemStack4.getItem() != ItemsPlain.BLUEBERRY.get()) break block16;
                     if (entity instanceof LivingEntity) {
                         LivingEntity _livEnt = (LivingEntity)entity;
                         itemStack3 = _livEnt.getMainHandItem();

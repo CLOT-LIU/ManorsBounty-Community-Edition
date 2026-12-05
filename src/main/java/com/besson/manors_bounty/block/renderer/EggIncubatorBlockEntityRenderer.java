@@ -17,6 +17,7 @@ import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.joml.Quaternionf;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class EggIncubatorBlockEntityRenderer
 implements BlockEntityRenderer<EggIncubatorBlockEntity> {
@@ -66,7 +67,7 @@ implements BlockEntityRenderer<EggIncubatorBlockEntity> {
         } else if (eggStack.is(ItemTags.create((ResourceLocation)ResourceLocation.parse("manors_bounty:minecraft_block_eggs"))) && (blockItem = (Item)ForgeRegistries.ITEMS.getValue(ResourceLocation.parse(id = (ForgeRegistries.ITEMS.getKey(eggStack.getItem()).toString() + "_block").replace("minecraft:", "manors_bounty:")))) != null) {
             return new ItemStack((ItemLike)blockItem);
         }
-        return new ItemStack((ItemLike)((Block)ManorsBountyModBlocks.EGG_BLOCK.get()).asItem());
+        return new ItemStack((ItemLike)((Block)BlocksPart5.EGG_BLOCK.get()).asItem());
     }
 }
 

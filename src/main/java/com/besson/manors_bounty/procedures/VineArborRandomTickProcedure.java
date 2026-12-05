@@ -8,6 +8,9 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
+import com.besson.manors_bounty.init.BlocksPart4;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class VineArborRandomTickProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -54,7 +57,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n8 = -1;
                     }
-                    if (n8 == 0 && world.getBlockState(BlockPos.containing((double)(x + 1.0), (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n8 == 0 && world.getBlockState(BlockPos.containing((double)(x + 1.0), (double)y, (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n9;
                         int _value4 = 1;
                         _pos = BlockPos.containing((double)(x + 1.0), (double)y, (double)z);
@@ -84,7 +87,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n7 = -1;
                     }
-                    if (n7 == 0 && world.getBlockState(BlockPos.containing((double)(x - 1.0), (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n7 == 0 && world.getBlockState(BlockPos.containing((double)(x - 1.0), (double)y, (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n10;
                         int _value5 = 1;
                         _pos = BlockPos.containing((double)(x - 1.0), (double)y, (double)z);
@@ -114,7 +117,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n6 = -1;
                     }
-                    if (n6 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z + 1.0))).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n6 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z + 1.0))).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n11;
                         int _value6 = 1;
                         _pos = BlockPos.containing((double)x, (double)y, (double)(z + 1.0));
@@ -144,7 +147,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n5 = -1;
                     }
-                    if (n5 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z - 1.0))).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n5 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z - 1.0))).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n12;
                         int _value7 = 1;
                         _pos = BlockPos.containing((double)x, (double)y, (double)(z - 1.0));
@@ -172,8 +175,8 @@ public class VineArborRandomTickProcedure {
             }
             if (Math.random() < 0.35) {
                 if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).canBeReplaced()) {
-                    world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)ManorsBountyModBlocks.GRAPE_CROP.get()).defaultBlockState(), 3);
-                } else if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.GRAPE_CROP.get()) {
+                    world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)BlocksPart3.GRAPE_CROP.get()).defaultBlockState(), 3);
+                } else if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == BlocksPart3.GRAPE_CROP.get()) {
                     int n13;
                     Property _value = world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
                     if (_value instanceof IntegerProperty) {
@@ -268,7 +271,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n19 = -1;
                     }
-                    if (n19 == 0 && world.getBlockState(BlockPos.containing((double)(x + 1.0), (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n19 == 0 && world.getBlockState(BlockPos.containing((double)(x + 1.0), (double)y, (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n20;
                         int _value13 = 2;
                         _pos = BlockPos.containing((double)(x + 1.0), (double)y, (double)z);
@@ -298,7 +301,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n18 = -1;
                     }
-                    if (n18 == 0 && world.getBlockState(BlockPos.containing((double)(x - 1.0), (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n18 == 0 && world.getBlockState(BlockPos.containing((double)(x - 1.0), (double)y, (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n21;
                         int _value14 = 2;
                         _pos = BlockPos.containing((double)(x - 1.0), (double)y, (double)z);
@@ -328,7 +331,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n17 = -1;
                     }
-                    if (n17 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z + 1.0))).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n17 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z + 1.0))).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n22;
                         int _value15 = 2;
                         _pos = BlockPos.containing((double)x, (double)y, (double)(z + 1.0));
@@ -358,7 +361,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n16 = -1;
                     }
-                    if (n16 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z - 1.0))).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n16 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z - 1.0))).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n23;
                         int _value16 = 2;
                         _pos = BlockPos.containing((double)x, (double)y, (double)(z - 1.0));
@@ -386,8 +389,8 @@ public class VineArborRandomTickProcedure {
             }
             if (Math.random() < 0.35) {
                 if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).canBeReplaced()) {
-                    world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)ManorsBountyModBlocks.PASSION_FRUIT_CROP.get()).defaultBlockState(), 3);
-                } else if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.PASSION_FRUIT_CROP.get()) {
+                    world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)BlocksPart4.PASSION_FRUIT_CROP.get()).defaultBlockState(), 3);
+                } else if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == BlocksPart4.PASSION_FRUIT_CROP.get()) {
                     int n24;
                     Property _value = world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
                     if (_value instanceof IntegerProperty) {
@@ -471,7 +474,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n30 = -1;
                     }
-                    if (n30 == 0 && world.getBlockState(BlockPos.containing((double)(x + 1.0), (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n30 == 0 && world.getBlockState(BlockPos.containing((double)(x + 1.0), (double)y, (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n31;
                         int _value22 = 3;
                         _pos = BlockPos.containing((double)(x + 1.0), (double)y, (double)z);
@@ -501,7 +504,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n29 = -1;
                     }
-                    if (n29 == 0 && world.getBlockState(BlockPos.containing((double)(x - 1.0), (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n29 == 0 && world.getBlockState(BlockPos.containing((double)(x - 1.0), (double)y, (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n32;
                         int _value23 = 3;
                         _pos = BlockPos.containing((double)(x - 1.0), (double)y, (double)z);
@@ -531,7 +534,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n28 = -1;
                     }
-                    if (n28 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z + 1.0))).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n28 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z + 1.0))).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n33;
                         int _value24 = 3;
                         _pos = BlockPos.containing((double)x, (double)y, (double)(z + 1.0));
@@ -561,7 +564,7 @@ public class VineArborRandomTickProcedure {
                     } else {
                         n27 = -1;
                     }
-                    if (n27 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z - 1.0))).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n27 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)y, (double)(z - 1.0))).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int n34;
                         int _value25 = 3;
                         _pos = BlockPos.containing((double)x, (double)y, (double)(z - 1.0));
@@ -589,8 +592,8 @@ public class VineArborRandomTickProcedure {
             }
             if (Math.random() < 0.35) {
                 if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).canBeReplaced()) {
-                    world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)ManorsBountyModBlocks.CUCUMBER_CROP.get()).defaultBlockState(), 3);
-                } else if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.CUCUMBER_CROP.get()) {
+                    world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)BlocksPart5.CUCUMBER_CROP.get()).defaultBlockState(), 3);
+                } else if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == BlocksPart5.CUCUMBER_CROP.get()) {
                     int n35;
                     Property _value = world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
                     if (_value instanceof IntegerProperty) {

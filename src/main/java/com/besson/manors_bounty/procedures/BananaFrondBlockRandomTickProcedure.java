@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class BananaFrondBlockRandomTickProcedure {
     /*
@@ -20,9 +21,9 @@ public class BananaFrondBlockRandomTickProcedure {
         int n3;
         int n4;
         int n5;
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.BANANA_TREE_STALK.get()) return;
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)z)).getBlock() != ManorsBountyModBlocks.BANANA_TREE_STALK.get()) return;
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 3.0), (double)z)).getBlock() != ManorsBountyModBlocks.BANANA_TREE_STALK.get()) return;
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() != BlocksPart3.BANANA_TREE_STALK.get()) return;
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)z)).getBlock() != BlocksPart3.BANANA_TREE_STALK.get()) return;
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 3.0), (double)z)).getBlock() != BlocksPart3.BANANA_TREE_STALK.get()) return;
         Property property = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
         if (property instanceof IntegerProperty) {
             IntegerProperty _getip7 = (IntegerProperty)property;
@@ -41,7 +42,7 @@ public class BananaFrondBlockRandomTickProcedure {
             if (property2 instanceof IntegerProperty && (_integerProp2 = (IntegerProperty)property2).getPossibleValues().contains(_value)) {
                 world.setBlock(_pos, (BlockState)_bs.setValue((Property)_integerProp2, Integer.valueOf(_value)), 3);
             }
-            world.setBlock(BlockPos.containing((double)x, (double)(y - 2.0), (double)(z + 1.0)), ((Block)ManorsBountyModBlocks.BANANA_TREE_FLOWER.get()).defaultBlockState(), 3);
+            world.setBlock(BlockPos.containing((double)x, (double)(y - 2.0), (double)(z + 1.0)), ((Block)BlocksPart3.BANANA_TREE_FLOWER.get()).defaultBlockState(), 3);
             return;
         }
         Property _value = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
@@ -52,7 +53,7 @@ public class BananaFrondBlockRandomTickProcedure {
             n4 = -1;
         }
         if (n4 <= 0) return;
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0))).canBeReplaced() && world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)(z + 1.0))).getBlock() == ManorsBountyModBlocks.BANANA_TREE_FLOWER.get()) {
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0))).canBeReplaced() && world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)(z + 1.0))).getBlock() == BlocksPart3.BANANA_TREE_FLOWER.get()) {
             int n6;
             Property _pos = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
             if (_pos instanceof IntegerProperty) {
@@ -63,7 +64,7 @@ public class BananaFrondBlockRandomTickProcedure {
             }
             if (n6 == 1) {
                 if (!(Math.random() < ManorsBountyModVariables.MapVariables.get((LevelAccessor)world).fruit_tree_fruit * 20.0)) return;
-                world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0)), ((Block)ManorsBountyModBlocks.BANANA_TREE_BUNCH.get()).defaultBlockState(), 3);
+                world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0)), ((Block)BlocksPart3.BANANA_TREE_BUNCH.get()).defaultBlockState(), 3);
                 int _value2 = 2;
                 BlockPos _pos2 = BlockPos.containing((double)x, (double)y, (double)z);
                 BlockState _bs = world.getBlockState(_pos2);
@@ -75,8 +76,8 @@ public class BananaFrondBlockRandomTickProcedure {
                 return;
             }
         }
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0))).getBlock() != ManorsBountyModBlocks.BANANA_TREE_BUNCH.get()) return;
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)(z + 1.0))).getBlock() != ManorsBountyModBlocks.BANANA_TREE_FLOWER.get()) return;
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0))).getBlock() != BlocksPart3.BANANA_TREE_BUNCH.get()) return;
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)(z + 1.0))).getBlock() != BlocksPart3.BANANA_TREE_FLOWER.get()) return;
         if (!(Math.random() < ManorsBountyModVariables.MapVariables.get((LevelAccessor)world).fruit_tree_fruit * 20.0)) return;
         Property _pos2 = world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)(z + 1.0))).getBlock().getStateDefinition().getProperty("blockstate");
         if (_pos2 instanceof IntegerProperty) {

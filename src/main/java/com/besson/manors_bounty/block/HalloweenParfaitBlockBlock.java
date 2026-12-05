@@ -26,6 +26,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class HalloweenParfaitBlockBlock
 extends Block {
@@ -90,7 +91,7 @@ extends Block {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.HALLOWEEN_PARFAIT.get());
+        return new ItemStack((ItemLike)ItemsFood.HALLOWEEN_PARFAIT.get());
     }
 }
 

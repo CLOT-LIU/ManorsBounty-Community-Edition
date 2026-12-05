@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class DragonFruitCactusBlock
 extends CactusBlock {
@@ -32,7 +33,7 @@ extends CactusBlock {
         if (height >= 3 && world.isEmptyBlock(above)) {
             int age = (Integer)state.getValue((Property)AGE);
             if (age >= 15) {
-                world.setBlock(above, ((Block)ManorsBountyModBlocks.DRAGON_FRUIT_CACTUS_FLOWER.get()).defaultBlockState(), 3);
+                world.setBlock(above, ((Block)BlocksPart2.DRAGON_FRUIT_CACTUS_FLOWER.get()).defaultBlockState(), 3);
                 world.setBlock(pos, (BlockState)state.setValue((Property)AGE, Integer.valueOf(0)), 4);
             } else if (height >= 3) {
                 world.setBlock(pos, (BlockState)state.setValue((Property)AGE, Integer.valueOf(age + 1)), 4);

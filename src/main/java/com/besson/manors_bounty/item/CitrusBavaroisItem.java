@@ -13,15 +13,17 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class CitrusBavaroisItem
 extends ItemNameBlockItem {
     public CitrusBavaroisItem() {
-        super((Block)ManorsBountyModBlocks.CITRUS_BAVAROIS_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(12).saturationMod(0.3f).build()));
+        super((Block)BlocksPart4.CITRUS_BAVAROIS_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(12).saturationMod(0.3f).build()));
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_GLASS_BOTTLE.get());
+        ItemStack retval = new ItemStack((ItemLike)ItemsPlain.DEFORMED_GLASS_BOTTLE.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

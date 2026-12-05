@@ -69,7 +69,7 @@ public class ManorsBountyModBiomes {
 
     private static SurfaceRules.RuleSource injectOverworldSurfaceRules(SurfaceRules.RuleSource currentRuleSource) {
         ArrayList customSurfaceRules = new ArrayList();
-        customSurfaceRules.add(ManorsBountyModBiomes.preliminarySurfaceRule((ResourceKey<Biome>)ResourceKey.create((ResourceKey)Registries.BIOME, (ResourceLocation)ResourceLocation.fromNamespaceAndPath("manors_bounty", "violet_blue_plains")), ((Block)ManorsBountyModBlocks.SNOWY_BLACK_DIRT.get()).defaultBlockState(), ((Block)ManorsBountyModBlocks.BLACK_DIRT.get()).defaultBlockState(), Blocks.MUD.defaultBlockState()));
+        customSurfaceRules.add(ManorsBountyModBiomes.preliminarySurfaceRule((ResourceKey<Biome>)ResourceKey.create((ResourceKey)Registries.BIOME, (ResourceLocation)ResourceLocation.fromNamespaceAndPath("manors_bounty", "violet_blue_plains")), ((Block)BlocksPart1.SNOWY_BLACK_DIRT.get()).defaultBlockState(), ((Block)BlocksPart1.BLACK_DIRT.get()).defaultBlockState(), Blocks.MUD.defaultBlockState()));
         customSurfaceRules.add(ManorsBountyModBiomes.preliminarySurfaceRule((ResourceKey<Biome>)ResourceKey.create((ResourceKey)Registries.BIOME, (ResourceLocation)ResourceLocation.fromNamespaceAndPath("manors_bounty", "mediterranean_plain")), Blocks.GRASS_BLOCK.defaultBlockState(), Blocks.DIRT.defaultBlockState(), Blocks.SAND.defaultBlockState()));
         if (currentRuleSource instanceof SurfaceRules.SequenceRuleSource) {
             SurfaceRules.SequenceRuleSource sequenceRuleSource = (SurfaceRules.SequenceRuleSource)currentRuleSource;

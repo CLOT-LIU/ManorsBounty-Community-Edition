@@ -5,12 +5,15 @@ import com.besson.manors_bounty.init.ManorsBountyModBlocks;
 import com.besson.manors_bounty.init.ManorsBountyModItems;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart5;
+import com.besson.manors_bounty.init.BlocksPart6;
 
 public class PottedAlpineTreeSaplingBlock
 extends ItemPottedBlock {
     public PottedAlpineTreeSaplingBlock() {
-        super(() -> (Block)ManorsBountyModBlocks.ALPINE_TREE_SAPLING.get(), () -> (Item)ManorsBountyModItems.JUNIPER_BERRY.get());
-        this.registerMapping(() -> (Block)ManorsBountyModBlocks.POTTED_ALPINE_TREE_SAPLING.get());
+        super(() -> (Block)BlocksPart5.ALPINE_TREE_SAPLING.get(), () -> (Item)ItemsPlain.JUNIPER_BERRY.get());
+        this.registerMapping(() -> (Block)BlocksPart6.POTTED_ALPINE_TREE_SAPLING.get());
     }
 }
 

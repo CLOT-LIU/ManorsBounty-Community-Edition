@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class YuzumeloLeavesBlock
 extends HangingFruitLeavesBlock {
@@ -17,12 +18,12 @@ extends HangingFruitLeavesBlock {
 
     @Override
     protected BlockState getFruitBlock() {
-        return ((Block)ManorsBountyModBlocks.YUZUMELO_FRUIT.get()).defaultBlockState();
+        return ((Block)BlocksPart3.YUZUMELO_FRUIT.get()).defaultBlockState();
     }
 
     @Override
     protected ItemStack getRareDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModBlocks.YUZUMELO.get());
+        return new ItemStack((ItemLike)BlocksPart3.YUZUMELO.get());
     }
 }
 

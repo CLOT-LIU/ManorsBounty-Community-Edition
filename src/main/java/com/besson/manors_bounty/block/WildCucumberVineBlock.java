@@ -32,6 +32,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class WildCucumberVineBlock
 extends Block
@@ -105,7 +106,7 @@ implements BonemealableBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.CUCUMBER.get());
+        return new ItemStack((ItemLike)ItemsPlain.CUCUMBER.get());
     }
 
     public void neighborChanged(BlockState blockstate, Level world, BlockPos pos, Block neighborBlock, BlockPos fromPos, boolean moving) {

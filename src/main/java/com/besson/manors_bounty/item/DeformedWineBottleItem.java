@@ -21,11 +21,13 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class DeformedWineBottleItem
 extends ItemNameBlockItem {
     public DeformedWineBottleItem() {
-        super((Block)ManorsBountyModBlocks.DEFORMED_WINE_BOTTLE_BLOCK.get(), new Item.Properties());
+        super((Block)BlocksPart4.DEFORMED_WINE_BOTTLE_BLOCK.get(), new Item.Properties());
     }
 
     public InteractionResult useOn(UseOnContext context) {
@@ -41,7 +43,7 @@ extends ItemNameBlockItem {
         if (hitResult.getType() == HitResult.Type.BLOCK && level.getFluidState(pos = hitResult.getBlockPos()).is(FluidTags.WATER)) {
             level.playSound(player, player.getX(), player.getY(), player.getZ(), SoundEvents.BOTTLE_FILL, SoundSource.NEUTRAL, 1.0f, 1.0f);
             ItemStack heldStack = player.getItemInHand(hand);
-            ItemStack filledStack = new ItemStack((ItemLike)ManorsBountyModItems.BOTTLED_WATER.get());
+            ItemStack filledStack = new ItemStack((ItemLike)ItemsPlain.BOTTLED_WATER.get());
             if (player.getAbilities().instabuild) {
                 player.getInventory().add(filledStack);
                 return InteractionResultHolder.sidedSuccess(heldStack, (boolean)level.isClientSide());

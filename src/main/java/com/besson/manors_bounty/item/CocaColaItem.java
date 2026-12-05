@@ -9,6 +9,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class CocaColaItem
 extends Item {
@@ -21,7 +22,7 @@ extends Item {
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModItems.COCA_COLA.get());
+        ItemStack retval = new ItemStack((ItemLike)ItemsPlain.COCA_COLA.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

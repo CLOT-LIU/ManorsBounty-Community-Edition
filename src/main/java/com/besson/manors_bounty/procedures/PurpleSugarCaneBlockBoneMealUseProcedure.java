@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class PurpleSugarCaneBlockBoneMealUseProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -20,7 +21,7 @@ public class PurpleSugarCaneBlockBoneMealUseProcedure {
             if (property instanceof IntegerProperty && (_integerProp = (IntegerProperty)property).getPossibleValues().contains(_value)) {
                 world.setBlock(_pos, (BlockState)_bs.setValue((Property)_integerProp, Integer.valueOf(_value)), 3);
             }
-            world.setBlock(BlockPos.containing((double)x, (double)(y + 1.0), (double)z), ((Block)ManorsBountyModBlocks.PURPLE_SUGAR_CANE_BLOCK.get()).defaultBlockState(), 3);
+            world.setBlock(BlockPos.containing((double)x, (double)(y + 1.0), (double)z), ((Block)BlocksPart4.PURPLE_SUGAR_CANE_BLOCK.get()).defaultBlockState(), 3);
             Property _ageProp1 = world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock().getStateDefinition().getProperty("age");
             if (_ageProp1 instanceof IntegerProperty) {
                 IntegerProperty _getip5 = (IntegerProperty)_ageProp1;

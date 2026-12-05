@@ -15,6 +15,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraftforge.items.ItemHandlerHelper;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class GrapeTwinPaleteriaBreakProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, ItemStack itemstack) {
@@ -34,13 +35,13 @@ public class GrapeTwinPaleteriaBreakProcedure {
         }
         if (entity instanceof Player) {
             _player = (Player)entity;
-            _setstack = new ItemStack((ItemLike)ManorsBountyModItems.GRAPE_PALETERIA.get()).copy();
+            _setstack = new ItemStack((ItemLike)ItemsPlain.GRAPE_PALETERIA.get()).copy();
             _setstack.setCount(1);
             ItemHandlerHelper.giveItemToPlayer((Player)_player, (ItemStack)_setstack);
         }
         if (entity instanceof Player) {
             _player = (Player)entity;
-            _setstack = new ItemStack((ItemLike)ManorsBountyModItems.MUSCAT_GRAPE_PALETERIA.get()).copy();
+            _setstack = new ItemStack((ItemLike)ItemsPlain.MUSCAT_GRAPE_PALETERIA.get()).copy();
             _setstack.setCount(1);
             ItemHandlerHelper.giveItemToPlayer((Player)_player, (ItemStack)_setstack);
         }

@@ -10,6 +10,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class EndPepperBushBlock
 extends BerryBushBlock {
@@ -22,12 +23,12 @@ extends BerryBushBlock {
 
     @Override
     public ItemStack getDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.END_PEPPER.get());
+        return new ItemStack((ItemLike)ItemsPlain.END_PEPPER.get());
     }
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.BELL_PEPPER_SEED.get());
+        return new ItemStack((ItemLike)ItemsPlain.BELL_PEPPER_SEED.get());
     }
 
     @Override

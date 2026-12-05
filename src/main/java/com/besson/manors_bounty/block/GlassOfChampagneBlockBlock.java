@@ -32,6 +32,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class GlassOfChampagneBlockBlock
 extends Block
@@ -106,7 +107,7 @@ implements SimpleWaterloggedBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.GLASS_OF_CHAMPAGNE.get());
+        return new ItemStack((ItemLike)ItemsPlain.GLASS_OF_CHAMPAGNE.get());
     }
 }
 

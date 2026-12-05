@@ -26,6 +26,7 @@ import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class RiceCropBlock
 extends DoubleCropBlock
@@ -46,7 +47,7 @@ implements SimpleWaterloggedBlock {
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.RICE_PANICLE.get());
+        return new ItemStack((ItemLike)ItemsFood.RICE_PANICLE.get());
     }
 
     @Override

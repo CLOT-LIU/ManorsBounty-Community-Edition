@@ -66,6 +66,8 @@ import software.bernie.geckolib.core.animation.AnimationState;
 import software.bernie.geckolib.core.animation.RawAnimation;
 import software.bernie.geckolib.core.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class TurkeyEntity
 extends Animal
@@ -315,7 +317,7 @@ implements GeoEntity {
                 return false;
             }
             BlockPos below = this.turkey.blockPosition().below();
-            if (this.turkey.level().getBlockState(below).is((Block)ManorsBountyModBlocks.HAY_NEST.get())) {
+            if (this.turkey.level().getBlockState(below).is((Block)BlocksPart5.HAY_NEST.get())) {
                 return false;
             }
             this.targetNest = this.findNearestNest();
@@ -331,7 +333,7 @@ implements GeoEntity {
             if (this.targetNest == null || (Integer)this.turkey.entityData.get(DATA_EggLayTime) <= 0) {
                 return false;
             }
-            if (!this.turkey.level().getBlockState(this.targetNest).is((Block)ManorsBountyModBlocks.HAY_NEST.get())) {
+            if (!this.turkey.level().getBlockState(this.targetNest).is((Block)BlocksPart5.HAY_NEST.get())) {
                 return false;
             }
             return !this.turkey.isBaby();
@@ -346,7 +348,7 @@ implements GeoEntity {
                 this.stop();
                 return;
             }
-            if (this.targetNest == null || !this.turkey.level().getBlockState(this.targetNest).is((Block)ManorsBountyModBlocks.HAY_NEST.get())) {
+            if (this.targetNest == null || !this.turkey.level().getBlockState(this.targetNest).is((Block)BlocksPart5.HAY_NEST.get())) {
                 this.stop();
                 return;
             }
@@ -379,7 +381,7 @@ implements GeoEntity {
                         for (int i = 3; i <= 5; ++i) {
                             if (i >= handler.getSlots() || !handler.getStackInSlot(i).isEmpty() || !(handler instanceof IItemHandlerModifiable)) continue;
                             IItemHandlerModifiable modHandler = (IItemHandlerModifiable)handler;
-                            modHandler.setStackInSlot(i, new ItemStack((ItemLike)ManorsBountyModItems.TURKEY_FEATHER.get()));
+                            modHandler.setStackInSlot(i, new ItemStack((ItemLike)ItemsPlain.TURKEY_FEATHER.get()));
                         }
                     });
                     TurkeyTickProcedure.execute((LevelAccessor)world, this.turkey.getX(), this.turkey.getY(), this.turkey.getZ(), (Entity)this.turkey);
@@ -408,7 +410,7 @@ implements GeoEntity {
                     for (int dy = -4; dy <= 4; ++dy) {
                         double dist;
                         mutable.set(entityPos.getX() + dx, entityPos.getY() + dy, entityPos.getZ() + dz);
-                        if (!this.turkey.level().getBlockState((BlockPos)mutable).is((Block)ManorsBountyModBlocks.HAY_NEST.get()) || this.isNestFull(this.turkey.level(), (BlockPos)mutable) || !((dist = this.turkey.distanceToSqr((double)mutable.getX() + 0.5, mutable.getY() + 1, (double)mutable.getZ() + 0.5)) < closestDist)) continue;
+                        if (!this.turkey.level().getBlockState((BlockPos)mutable).is((Block)BlocksPart5.HAY_NEST.get()) || this.isNestFull(this.turkey.level(), (BlockPos)mutable) || !((dist = this.turkey.distanceToSqr((double)mutable.getX() + 0.5, mutable.getY() + 1, (double)mutable.getZ() + 0.5)) < closestDist)) continue;
                         closestDist = dist;
                         closest = mutable.immutable();
                         if (!(closestDist <= 4.0)) continue;

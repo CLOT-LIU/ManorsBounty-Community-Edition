@@ -38,6 +38,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class YoungCoconutsBlock
 extends BaseEntityBlock
@@ -129,7 +130,7 @@ implements EntityBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.COCONUT_BLOSSOM.get());
+        return new ItemStack((ItemLike)ItemsPlain.COCONUT_BLOSSOM.get());
     }
 
     public void tick(BlockState blockstate, ServerLevel world, BlockPos pos, RandomSource random) {

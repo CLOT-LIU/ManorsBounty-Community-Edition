@@ -13,11 +13,13 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class CornflakesItem
 extends ItemNameBlockItem {
     public CornflakesItem() {
-        super((Block)ManorsBountyModBlocks.CORNFLAKES_BLOCK.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(10).saturationMod(0.65f).build()));
+        super((Block)BlocksPart5.CORNFLAKES_BLOCK.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(10).saturationMod(0.65f).build()));
     }
 
     public boolean hasCraftingRemainingItem() {
@@ -25,11 +27,11 @@ extends ItemNameBlockItem {
     }
 
     public ItemStack getCraftingRemainingItem(ItemStack itemstack) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.REACTIVE_GLAZE_MUG.get());
+        return new ItemStack((ItemLike)ItemsPlain.REACTIVE_GLAZE_MUG.get());
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModItems.REACTIVE_GLAZE_MUG.get());
+        ItemStack retval = new ItemStack((ItemLike)ItemsPlain.REACTIVE_GLAZE_MUG.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

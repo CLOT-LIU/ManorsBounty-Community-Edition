@@ -24,6 +24,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsFood;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class PizzaRightClickProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, BlockState blockstate, Entity entity) {
@@ -144,10 +146,10 @@ public class PizzaRightClickProcedure {
                     Player player = (Player)entity;
                     player.getFoodData().eat(6, 0.6f);
                 }
-                if (blockstate.getBlock() == ManorsBountyModBlocks.DURIAN_PIZZA.get()) {
-                    FruitEffectUsingProcedure.execute(world, entity, new ItemStack((ItemLike)ManorsBountyModItems.DURIAN_PIZZA_SLICE.get()));
-                } else if (blockstate.getBlock() == ManorsBountyModBlocks.HAWAIIAN_PIZZA.get()) {
-                    FruitEffectUsingProcedure.execute(world, entity, new ItemStack((ItemLike)ManorsBountyModItems.HAWAIIAN_PIZZA_SLICE.get()));
+                if (blockstate.getBlock() == BlocksPart3.DURIAN_PIZZA.get()) {
+                    FruitEffectUsingProcedure.execute(world, entity, new ItemStack((ItemLike)ItemsFood.DURIAN_PIZZA_SLICE.get()));
+                } else if (blockstate.getBlock() == BlocksPart3.HAWAIIAN_PIZZA.get()) {
+                    FruitEffectUsingProcedure.execute(world, entity, new ItemStack((ItemLike)ItemsFood.HAWAIIAN_PIZZA_SLICE.get()));
                 }
                 return InteractionResult.SUCCESS;
             }

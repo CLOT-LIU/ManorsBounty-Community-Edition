@@ -8,6 +8,8 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
+import com.besson.manors_bounty.init.BlocksPart2;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class DurianTreeLeavesBlock
 extends HangingFruitLeavesBlock {
@@ -17,12 +19,12 @@ extends HangingFruitLeavesBlock {
 
     @Override
     protected BlockState getFruitBlock() {
-        return ((Block)ManorsBountyModBlocks.DURIAN_FRUIT.get()).defaultBlockState();
+        return ((Block)BlocksPart3.DURIAN_FRUIT.get()).defaultBlockState();
     }
 
     @Override
     protected ItemStack getRareDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModBlocks.MUSANG_KING_DURIAN.get());
+        return new ItemStack((ItemLike)BlocksPart2.MUSANG_KING_DURIAN.get());
     }
 }
 

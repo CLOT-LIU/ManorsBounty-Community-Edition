@@ -14,6 +14,8 @@ import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.ItemsFood;
 
 @Mod.EventBusSubscriber(value={Dist.CLIENT})
 public class TomatoTooltipsProcedure {
@@ -31,7 +33,7 @@ public class TomatoTooltipsProcedure {
         if (entity == null || tooltip == null) {
             return;
         }
-        if (itemstack.getItem() == ManorsBountyModItems.TOMATO.get() || itemstack.getItem() == ManorsBountyModItems.TOMATO_SLICE.get()) {
+        if (itemstack.getItem() == ItemsPlain.TOMATO.get() || itemstack.getItem() == ItemsFood.TOMATO_SLICE.get()) {
             if (!((ManorsBountyModVariables.PlayerVariables)entity.getCapability(ManorsBountyModVariables.PLAYER_VARIABLES).orElseGet(ManorsBountyModVariables.PlayerVariables::new)).eat_tomato) {
                 tooltip.add((Component)Component.literal((String)("\u00a7c" + Component.translatable((String)"effect.minecraft.poison").getString() + " ? (??:??)")));
             } else {

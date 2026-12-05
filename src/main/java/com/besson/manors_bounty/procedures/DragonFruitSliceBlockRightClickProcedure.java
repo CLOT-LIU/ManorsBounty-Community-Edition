@@ -16,6 +16,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class DragonFruitSliceBlockRightClickProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -43,7 +44,7 @@ public class DragonFruitSliceBlockRightClickProcedure {
                     blockState = _bs;
                     return blockState;
                 }
-            }.with(((Block)ManorsBountyModBlocks.DRAGON_FRUIT_SLICE_BLOCK.get()).defaultBlockState(), "blockstate", (int)type), 3);
+            }.with(((Block)BlocksPart2.DRAGON_FRUIT_SLICE_BLOCK.get()).defaultBlockState(), "blockstate", (int)type), 3);
             if (!world.isClientSide() && world instanceof Level) {
                 Level _level = (Level)world;
                 if (!_level.isClientSide()) {

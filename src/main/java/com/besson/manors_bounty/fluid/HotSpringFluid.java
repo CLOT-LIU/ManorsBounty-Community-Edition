@@ -12,10 +12,12 @@ import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraftforge.fluids.FluidType;
 import net.minecraftforge.fluids.ForgeFlowingFluid;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public abstract class HotSpringFluid
 extends ForgeFlowingFluid {
-    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.HOT_SPRING_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.HOT_SPRING.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_HOT_SPRING.get()).explosionResistance(100.0f).slopeFindDistance(1).bucket(() -> (Item)ManorsBountyModItems.HOT_SPRING_BUCKET.get()).block(() -> (LiquidBlock)ManorsBountyModBlocks.HOT_SPRING.get());
+    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.HOT_SPRING_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.HOT_SPRING.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_HOT_SPRING.get()).explosionResistance(100.0f).slopeFindDistance(1).bucket(() -> (Item)ItemsPlain.HOT_SPRING_BUCKET.get()).block(() -> (LiquidBlock)BlocksPart2.HOT_SPRING.get());
 
     private HotSpringFluid() {
         super(PROPERTIES);

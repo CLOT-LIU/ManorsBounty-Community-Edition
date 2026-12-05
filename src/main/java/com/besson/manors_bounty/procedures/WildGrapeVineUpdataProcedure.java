@@ -6,10 +6,11 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class WildGrapeVineUpdataProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.WILD_GRAPE_VINE.get()) {
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == BlocksPart4.WILD_GRAPE_VINE.get()) {
             int n;
             Property property = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
             if (property instanceof IntegerProperty) {

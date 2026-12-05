@@ -6,10 +6,11 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class PurpleSugarCaneBlockUpdataProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z) {
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.PURPLE_SUGAR_CANE_BLOCK.get()) {
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart4.PURPLE_SUGAR_CANE_BLOCK.get()) {
             IntegerProperty _integerProp;
             int _value = 1;
             BlockPos _pos = BlockPos.containing((double)x, (double)y, (double)z);

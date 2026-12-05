@@ -21,11 +21,13 @@ import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class LemonadeItem
 extends ItemNameBlockItem {
     public LemonadeItem() {
-        super((Block)ManorsBountyModBlocks.LEMONADE_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(5).saturationMod(0.1f).alwaysEat().build()));
+        super((Block)BlocksPart2.LEMONADE_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(5).saturationMod(0.1f).alwaysEat().build()));
     }
 
     public UseAnim getUseAnimation(ItemStack itemstack) {
@@ -37,7 +39,7 @@ extends ItemNameBlockItem {
     }
 
     public ItemStack getCraftingRemainingItem(ItemStack itemstack) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_GLASS_BOTTLE.get());
+        return new ItemStack((ItemLike)ItemsPlain.DEFORMED_GLASS_BOTTLE.get());
     }
 
     public void appendHoverText(ItemStack itemstack, Level level, List<Component> list, TooltipFlag flag) {
@@ -52,7 +54,7 @@ extends ItemNameBlockItem {
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_GLASS_BOTTLE.get());
+        ItemStack retval = new ItemStack((ItemLike)ItemsPlain.DEFORMED_GLASS_BOTTLE.get());
         super.finishUsingItem(itemstack, world, entity);
         double x = entity.getX();
         double y = entity.getY();

@@ -12,6 +12,7 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockState;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class BellPepperSeedItem
 extends Item {
@@ -22,7 +23,7 @@ extends Item {
     public InteractionResult useOn(UseOnContext context) {
         Level world = context.getLevel();
         BlockPos placePos = context.getClickedPos().relative(context.getClickedFace());
-        Block bush = world.dimension() == Level.END ? (Block)ManorsBountyModBlocks.END_PEPPER_BUSH.get() : (world.dimension() == Level.NETHER ? (Block)ManorsBountyModBlocks.PIMENTO_BUSH.get() : (Block)ManorsBountyModBlocks.GREEN_BELL_PEPPER_BUSH.get());
+        Block bush = world.dimension() == Level.END ? (Block)BlocksPart5.END_PEPPER_BUSH.get() : (world.dimension() == Level.NETHER ? (Block)BlocksPart5.PIMENTO_BUSH.get() : (Block)BlocksPart5.GREEN_BELL_PEPPER_BUSH.get());
         BlockState placeState = bush.defaultBlockState();
         if (world.getBlockState(placePos).canBeReplaced() && placeState.canSurvive((LevelReader)world, placePos)) {
             if (!world.isClientSide) {

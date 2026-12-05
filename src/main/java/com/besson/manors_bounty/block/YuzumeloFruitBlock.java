@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class YuzumeloFruitBlock
 extends HangingFruitBlock {
@@ -16,7 +17,7 @@ extends HangingFruitBlock {
 
     @Override
     protected Block getParentLeavesBlock() {
-        return (Block)ManorsBountyModBlocks.YUZUMELO_LEAVES.get();
+        return (Block)BlocksPart3.YUZUMELO_LEAVES.get();
     }
 
     @Override

@@ -12,10 +12,12 @@ import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraftforge.fluids.FluidType;
 import net.minecraftforge.fluids.ForgeFlowingFluid;
+import com.besson.manors_bounty.init.ItemsFood;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public abstract class BlueberryIceCreamFluidFluid
 extends ForgeFlowingFluid {
-    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.BLUEBERRY_ICE_CREAM_FLUID_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.BLUEBERRY_ICE_CREAM_FLUID.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_BLUEBERRY_ICE_CREAM_FLUID.get()).explosionResistance(100.0f).tickRate(30).levelDecreasePerBlock(2).slopeFindDistance(1).bucket(() -> (Item)ManorsBountyModItems.BLUEBERRY_ICE_CREAM_FLUID_BUCKET.get()).block(() -> (LiquidBlock)ManorsBountyModBlocks.BLUEBERRY_ICE_CREAM_FLUID.get());
+    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.BLUEBERRY_ICE_CREAM_FLUID_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.BLUEBERRY_ICE_CREAM_FLUID.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_BLUEBERRY_ICE_CREAM_FLUID.get()).explosionResistance(100.0f).tickRate(30).levelDecreasePerBlock(2).slopeFindDistance(1).bucket(() -> (Item)ItemsFood.BLUEBERRY_ICE_CREAM_FLUID_BUCKET.get()).block(() -> (LiquidBlock)BlocksPart1.BLUEBERRY_ICE_CREAM_FLUID.get());
 
     private BlueberryIceCreamFluidFluid() {
         super(PROPERTIES);

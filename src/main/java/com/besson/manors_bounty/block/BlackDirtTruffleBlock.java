@@ -24,6 +24,8 @@ import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
 import net.minecraftforge.common.util.ForgeSoundType;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public class BlackDirtTruffleBlock
 extends Block {
@@ -42,11 +44,11 @@ extends Block {
                 ServerLevel serverLevel = (ServerLevel)level;
                 BlockPos pos = context.getClickedPos();
                 int count = Mth.nextInt((RandomSource)serverLevel.random, (int)1, (int)3);
-                ItemEntity drop = new ItemEntity((Level)serverLevel, (double)pos.getX() + 0.5, (double)pos.getY() + 1.0, (double)pos.getZ() + 0.5, new ItemStack((ItemLike)ManorsBountyModItems.TRUFFLE.get(), count));
+                ItemEntity drop = new ItemEntity((Level)serverLevel, (double)pos.getX() + 0.5, (double)pos.getY() + 1.0, (double)pos.getZ() + 0.5, new ItemStack((ItemLike)ItemsPlain.TRUFFLE.get(), count));
                 drop.setPickUpDelay(10);
                 serverLevel.addFreshEntity((Entity)drop);
             }
-            return ((Block)ManorsBountyModBlocks.BLACK_DIRT.get()).defaultBlockState();
+            return ((Block)BlocksPart1.BLACK_DIRT.get()).defaultBlockState();
         }
         return super.getToolModifiedState(state, context, action, simulate);
     }

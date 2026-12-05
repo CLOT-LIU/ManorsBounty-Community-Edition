@@ -8,6 +8,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class VineStakeUpdateProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z) {
@@ -25,7 +26,7 @@ public class VineStakeUpdateProcedure {
                 int n4;
                 int n5;
                 int n6;
-                if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_STAKE.get()) break block33;
+                if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() != BlocksPart3.VINE_STAKE.get()) break block33;
                 Property property2 = world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
                 if (property2 instanceof IntegerProperty) {
                     IntegerProperty _getip3 = (IntegerProperty)property2;
@@ -75,7 +76,7 @@ public class VineStakeUpdateProcedure {
         } else {
             n3 = -1;
         }
-        if ((n3 == 0 || world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_STAKE.get()) && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_ARBOR.get()) {
+        if ((n3 == 0 || world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.VINE_STAKE.get()) && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.VINE_ARBOR.get()) {
             int n7;
             _getip7 = world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
             if (_getip7 instanceof IntegerProperty) {
@@ -100,7 +101,7 @@ public class VineStakeUpdateProcedure {
         } else {
             n2 = -1;
         }
-        if ((n2 == 0 || world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_STAKE.get()) && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_ARBOR.get()) {
+        if ((n2 == 0 || world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.VINE_STAKE.get()) && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.VINE_ARBOR.get()) {
             int n8;
             _value22 = world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
             if (_value22 instanceof IntegerProperty) {
@@ -125,7 +126,7 @@ public class VineStakeUpdateProcedure {
         } else {
             n = -1;
         }
-        if ((n == 0 || world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_STAKE.get()) && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.VINE_ARBOR.get()) {
+        if ((n == 0 || world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.VINE_STAKE.get()) && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.VINE_ARBOR.get()) {
             int n9;
             _value4 = world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
             if (_value4 instanceof IntegerProperty) {

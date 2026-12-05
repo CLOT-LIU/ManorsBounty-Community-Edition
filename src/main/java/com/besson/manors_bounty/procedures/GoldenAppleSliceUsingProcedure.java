@@ -6,6 +6,7 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class GoldenAppleSliceUsingProcedure {
     public static void execute(Entity entity, ItemStack itemstack) {
@@ -13,7 +14,7 @@ public class GoldenAppleSliceUsingProcedure {
         if (entity == null) {
             return;
         }
-        if (itemstack.getItem() == ManorsBountyModItems.GOLDEN_APPLE_SLICE.get()) {
+        if (itemstack.getItem() == ItemsFood.GOLDEN_APPLE_SLICE.get()) {
             if (entity instanceof LivingEntity && !(_entity = (LivingEntity)entity).level().isClientSide()) {
                 _entity.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 800, 0, false, true));
             }
@@ -21,7 +22,7 @@ public class GoldenAppleSliceUsingProcedure {
                 _entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 40, 1, false, true));
             }
         }
-        if (itemstack.getItem() == ManorsBountyModItems.ENCHANTED_GOLDEN_APPLE_SLICE.get()) {
+        if (itemstack.getItem() == ItemsFood.ENCHANTED_GOLDEN_APPLE_SLICE.get()) {
             if (entity instanceof LivingEntity && !(_entity = (LivingEntity)entity).level().isClientSide()) {
                 _entity.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 800, 3, false, true));
             }

@@ -11,6 +11,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class StrawberryShortcakeEatingProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, BlockState blockstate, Entity entity) {
@@ -41,7 +42,7 @@ public class StrawberryShortcakeEatingProcedure {
                 } else {
                     itemStack = ItemStack.EMPTY;
                 }
-                if (itemStack.getItem() != ManorsBountyModItems.CAKE_TONGS.get()) {
+                if (itemStack.getItem() != ItemsFood.CAKE_TONGS.get()) {
                     ItemStack itemStack2;
                     if (entity instanceof LivingEntity) {
                         LivingEntity _livEnt = (LivingEntity)entity;
@@ -49,13 +50,13 @@ public class StrawberryShortcakeEatingProcedure {
                     } else {
                         itemStack2 = ItemStack.EMPTY;
                     }
-                    if (itemStack2.getItem() != ManorsBountyModItems.CAKE_TONGS.get()) {
+                    if (itemStack2.getItem() != ItemsFood.CAKE_TONGS.get()) {
                         LainCakesEatingProcedure.execute(world, x, y, z, blockstate);
                         if (entity instanceof Player) {
                             Player player = (Player)entity;
                             player.getFoodData().eat(2, 0.2f);
                         }
-                        FruitEffectUsingProcedure.execute(world, entity, new ItemStack((ItemLike)ManorsBountyModItems.STRAWBERRY_SHORTCAKE_SLICE.get()));
+                        FruitEffectUsingProcedure.execute(world, entity, new ItemStack((ItemLike)ItemsFood.STRAWBERRY_SHORTCAKE_SLICE.get()));
                         return InteractionResult.SUCCESS;
                     }
                 }

@@ -17,6 +17,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class PineappleCropBlock
 extends CropBlock {
@@ -27,7 +28,7 @@ extends CropBlock {
     }
 
     protected ItemLike getBaseSeedId() {
-        return (ItemLike)ManorsBountyModBlocks.PINEAPPLE_CROP.get();
+        return (ItemLike)BlocksPart2.PINEAPPLE_CROP.get();
     }
 
     protected boolean mayPlaceOn(BlockState state, BlockGetter world, BlockPos pos) {

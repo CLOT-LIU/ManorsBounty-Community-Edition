@@ -14,6 +14,7 @@ import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.LevelAccessor;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class ThrownBresseChickenEggHittingProcedure {
     public static void execute(LevelAccessor world, Entity immediatesourceentity) {
@@ -21,7 +22,7 @@ public class ThrownBresseChickenEggHittingProcedure {
             return;
         }
         if (world instanceof ServerLevel) {
-            ((ServerLevel)world).sendParticles((ParticleOptions)new ItemParticleOption(ParticleTypes.ITEM, new ItemStack((ItemLike)ManorsBountyModItems.BRESSE_CHICKEN_EGG.get())), immediatesourceentity.getX(), immediatesourceentity.getY(), immediatesourceentity.getZ(), 5, 0.1, -0.1, 0.1, 0.1);
+            ((ServerLevel)world).sendParticles((ParticleOptions)new ItemParticleOption(ParticleTypes.ITEM, new ItemStack((ItemLike)ItemsPlain.BRESSE_CHICKEN_EGG.get())), immediatesourceentity.getX(), immediatesourceentity.getY(), immediatesourceentity.getZ(), 5, 0.1, -0.1, 0.1, 0.1);
         }
         if (Math.random() < 0.0625 && world instanceof ServerLevel) {
             ServerLevel _level = (ServerLevel)world;

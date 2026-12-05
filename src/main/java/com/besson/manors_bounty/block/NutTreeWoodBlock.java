@@ -20,6 +20,7 @@ import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
+import com.besson.manors_bounty.init.BlocksPart6;
 
 public class NutTreeWoodBlock
 extends Block {
@@ -57,7 +58,7 @@ extends Block {
 
     public BlockState getToolModifiedState(BlockState blockstate, UseOnContext context, ToolAction itemAbility, boolean simulate) {
         if (ToolActions.AXE_STRIP == itemAbility && context.getItemInHand().canPerformAction(itemAbility)) {
-            return ((Block)ManorsBountyModBlocks.STRIPPED_NUT_TREE_WOOD.get()).withPropertiesOf(blockstate);
+            return ((Block)BlocksPart6.STRIPPED_NUT_TREE_WOOD.get()).withPropertiesOf(blockstate);
         }
         return super.getToolModifiedState(blockstate, context, itemAbility, simulate);
     }

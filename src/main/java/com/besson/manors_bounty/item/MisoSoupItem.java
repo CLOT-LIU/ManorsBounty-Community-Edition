@@ -13,11 +13,13 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.BlocksPart2;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class MisoSoupItem
 extends ItemNameBlockItem {
     public MisoSoupItem() {
-        super((Block)ManorsBountyModBlocks.MISO_SOUP_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(16).saturationMod(0.8f).alwaysEat().build()));
+        super((Block)BlocksPart2.MISO_SOUP_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(16).saturationMod(0.8f).alwaysEat().build()));
     }
 
     public UseAnim getUseAnimation(ItemStack itemstack) {
@@ -25,7 +27,7 @@ extends ItemNameBlockItem {
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModBlocks.FRUITWOOD_BOWL.get());
+        ItemStack retval = new ItemStack((ItemLike)BlocksPart4.FRUITWOOD_BOWL.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

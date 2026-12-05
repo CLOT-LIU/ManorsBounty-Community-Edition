@@ -9,6 +9,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class YogurtItem
 extends Item {
@@ -25,7 +26,7 @@ extends Item {
     }
 
     public ItemStack getCraftingRemainingItem(ItemStack itemstack) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_GLASS_BOTTLE.get());
+        return new ItemStack((ItemLike)ItemsPlain.DEFORMED_GLASS_BOTTLE.get());
     }
 
     public int getUseDuration(ItemStack itemstack) {
@@ -33,7 +34,7 @@ extends Item {
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_GLASS_BOTTLE.get());
+        ItemStack retval = new ItemStack((ItemLike)ItemsPlain.DEFORMED_GLASS_BOTTLE.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

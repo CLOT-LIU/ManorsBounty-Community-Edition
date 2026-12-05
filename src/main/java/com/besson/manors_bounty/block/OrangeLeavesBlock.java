@@ -6,6 +6,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class OrangeLeavesBlock
 extends FruitLeavesBlock {
@@ -15,12 +16,12 @@ extends FruitLeavesBlock {
 
     @Override
     protected ItemStack getDropFruit() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.ORANGE.get());
+        return new ItemStack((ItemLike)ItemsPlain.ORANGE.get());
     }
 
     @Override
     protected ItemStack getRareDropFruit() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.GRAPEFRUIT.get());
+        return new ItemStack((ItemLike)ItemsPlain.GRAPEFRUIT.get());
     }
 
     @Override

@@ -38,6 +38,7 @@ import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class PancakeBlockBlock
 extends BaseEntityBlock
@@ -106,7 +107,7 @@ implements EntityBlock {
         if (!dropsOriginal.isEmpty()) {
             return dropsOriginal;
         }
-        return Collections.singletonList(new ItemStack((ItemLike)ManorsBountyModItems.PANCAKE.get()));
+        return Collections.singletonList(new ItemStack((ItemLike)ItemsFood.PANCAKE.get()));
     }
 
     public InteractionResult use(BlockState blockstate, Level world, BlockPos pos, Player entity, InteractionHand hand, BlockHitResult hit) {

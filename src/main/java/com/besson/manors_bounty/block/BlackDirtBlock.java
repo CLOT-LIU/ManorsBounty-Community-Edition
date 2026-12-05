@@ -19,6 +19,7 @@ import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
 import net.minecraftforge.common.util.ForgeSoundType;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public class BlackDirtBlock
 extends Block {
@@ -36,7 +37,7 @@ extends Block {
 
     public BlockState getToolModifiedState(BlockState state, UseOnContext context, ToolAction action, boolean simulate) {
         if (ToolActions.HOE_TILL == action && context.getItemInHand().canPerformAction(action)) {
-            return ((Block)ManorsBountyModBlocks.RICH_BLACK_DIRT_FARMLAND.get()).defaultBlockState();
+            return ((Block)BlocksPart1.RICH_BLACK_DIRT_FARMLAND.get()).defaultBlockState();
         }
         return super.getToolModifiedState(state, context, action, simulate);
     }

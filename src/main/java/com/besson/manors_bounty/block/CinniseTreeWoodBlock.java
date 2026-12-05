@@ -29,6 +29,8 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart6;
 
 public class CinniseTreeWoodBlock
 extends Block {
@@ -71,11 +73,11 @@ extends Block {
                 ServerLevel serverLevel = (ServerLevel)level;
                 Vec3 clickPos = context.getClickLocation();
                 Vec3 offset = Vec3.atLowerCornerOf((Vec3i)context.getClickedFace().getNormal()).scale(0.5);
-                ItemEntity drop = new ItemEntity((Level)serverLevel, clickPos.x + offset.x, clickPos.y + offset.y, clickPos.z + offset.z, new ItemStack((ItemLike)ManorsBountyModItems.CINNAMON.get()));
+                ItemEntity drop = new ItemEntity((Level)serverLevel, clickPos.x + offset.x, clickPos.y + offset.y, clickPos.z + offset.z, new ItemStack((ItemLike)ItemsPlain.CINNAMON.get()));
                 drop.setPickUpDelay(10);
                 serverLevel.addFreshEntity((Entity)drop);
             }
-            return ((Block)ManorsBountyModBlocks.STRIPPED_CINNISE_TREE_WOOD.get()).withPropertiesOf(blockstate);
+            return ((Block)BlocksPart6.STRIPPED_CINNISE_TREE_WOOD.get()).withPropertiesOf(blockstate);
         }
         return super.getToolModifiedState(blockstate, context, itemAbility, simulate);
     }

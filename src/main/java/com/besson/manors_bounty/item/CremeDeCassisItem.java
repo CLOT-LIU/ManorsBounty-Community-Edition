@@ -14,11 +14,13 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class CremeDeCassisItem
 extends ItemNameBlockItem {
     public CremeDeCassisItem() {
-        super((Block)ManorsBountyModBlocks.CREME_DE_CASSIS_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(6).saturationMod(0.1f).alwaysEat().build()));
+        super((Block)BlocksPart4.CREME_DE_CASSIS_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(6).saturationMod(0.1f).alwaysEat().build()));
     }
 
     public UseAnim getUseAnimation(ItemStack itemstack) {
@@ -30,11 +32,11 @@ extends ItemNameBlockItem {
     }
 
     public ItemStack getCraftingRemainingItem(ItemStack itemstack) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_WINE_BOTTLE.get());
+        return new ItemStack((ItemLike)ItemsPlain.DEFORMED_WINE_BOTTLE.get());
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModItems.DEFORMED_WINE_BOTTLE.get());
+        ItemStack retval = new ItemStack((ItemLike)ItemsPlain.DEFORMED_WINE_BOTTLE.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

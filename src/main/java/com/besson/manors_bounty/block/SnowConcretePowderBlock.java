@@ -10,11 +10,12 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public class SnowConcretePowderBlock
 extends ConcretePowderBlock {
     public SnowConcretePowderBlock() {
-        super((Block)ManorsBountyModBlocks.SNOW_CONCRETE.get(), BlockBehaviour.Properties.of().mapColor(MapColor.DIAMOND).sound(SoundType.SNOW).strength(0.5f).instrument(NoteBlockInstrument.SNARE));
+        super((Block)BlocksPart1.SNOW_CONCRETE.get(), BlockBehaviour.Properties.of().mapColor(MapColor.DIAMOND).sound(SoundType.SNOW).strength(0.5f).instrument(NoteBlockInstrument.SNARE));
     }
 
     public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {

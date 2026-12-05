@@ -15,6 +15,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class TeaTreeBlock
 extends BerryBushBlock {
@@ -35,7 +36,7 @@ extends BerryBushBlock {
 
     @Override
     public ItemStack getDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.TEA_LEAVES.get());
+        return new ItemStack((ItemLike)ItemsFood.TEA_LEAVES.get());
     }
 
     @Override

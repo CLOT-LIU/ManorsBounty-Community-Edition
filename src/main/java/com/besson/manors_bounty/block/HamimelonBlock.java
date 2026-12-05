@@ -11,6 +11,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
+import com.besson.manors_bounty.init.BlocksPart6;
 
 public class HamimelonBlock
 extends StemGrownBlock {
@@ -23,11 +24,11 @@ extends StemGrownBlock {
     }
 
     public StemBlock getStem() {
-        return (StemBlock)ManorsBountyModBlocks.HAMIMELON_STEM.get();
+        return (StemBlock)BlocksPart6.HAMIMELON_STEM.get();
     }
 
     public AttachedStemBlock getAttachedStem() {
-        return (AttachedStemBlock)ManorsBountyModBlocks.HAMIMELON_ATTACHED_STEM.get();
+        return (AttachedStemBlock)BlocksPart6.HAMIMELON_ATTACHED_STEM.get();
     }
 }
 

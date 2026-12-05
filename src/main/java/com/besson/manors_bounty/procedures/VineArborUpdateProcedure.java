@@ -6,6 +6,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class VineArborUpdateProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z) {
@@ -80,7 +81,7 @@ public class VineArborUpdateProcedure {
                                             }
                                             if (n19 != 6) break block61;
                                         }
-                                        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_STAKE.get()) break block62;
+                                        if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).getBlock() == BlocksPart3.VINE_STAKE.get()) break block62;
                                     }
                                     int _value2 = 0;
                                     BlockPos _pos = BlockPos.containing((double)x, (double)y, (double)z);

@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class AlfalfaCropBlock
 extends CropBlock {
@@ -25,7 +26,7 @@ extends CropBlock {
     }
 
     protected ItemLike getBaseSeedId() {
-        return (ItemLike)ManorsBountyModItems.ALFALFA_SEED.get();
+        return (ItemLike)ItemsPlain.ALFALFA_SEED.get();
     }
 
     protected boolean mayPlaceOn(BlockState state, BlockGetter world, BlockPos pos) {

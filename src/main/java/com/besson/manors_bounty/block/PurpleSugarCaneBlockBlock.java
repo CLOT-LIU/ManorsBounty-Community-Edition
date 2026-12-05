@@ -19,6 +19,7 @@ import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class PurpleSugarCaneBlockBlock
 extends StackableCropBlock {
@@ -35,7 +36,7 @@ extends StackableCropBlock {
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.PURPLE_SUGAR_CANE.get());
+        return new ItemStack((ItemLike)ItemsPlain.PURPLE_SUGAR_CANE.get());
     }
 
     @Override

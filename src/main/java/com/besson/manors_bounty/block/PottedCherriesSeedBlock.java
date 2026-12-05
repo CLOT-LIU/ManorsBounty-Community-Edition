@@ -10,11 +10,12 @@ import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class PottedCherriesSeedBlock
 extends FlowerPotBlock {
     public PottedCherriesSeedBlock() {
-        super(() -> (FlowerPotBlock)Blocks.FLOWER_POT, () -> (Block)ManorsBountyModBlocks.CHERRIES_SEED.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+        super(() -> (FlowerPotBlock)Blocks.FLOWER_POT, () -> (Block)BlocksPart2.CHERRIES_SEED.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
         ((FlowerPotBlock)Blocks.FLOWER_POT).addPlant(ResourceLocation.parse("manors_bounty:cherries_seed"), () -> this);
     }
 

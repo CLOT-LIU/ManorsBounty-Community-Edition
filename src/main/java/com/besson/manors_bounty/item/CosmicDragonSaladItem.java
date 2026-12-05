@@ -12,15 +12,16 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class CosmicDragonSaladItem
 extends ItemNameBlockItem {
     public CosmicDragonSaladItem() {
-        super((Block)ManorsBountyModBlocks.COSMIC_DRAGON_SALAD_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(9).saturationMod(0.3f).build()));
+        super((Block)BlocksPart2.COSMIC_DRAGON_SALAD_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(9).saturationMod(0.3f).build()));
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModBlocks.MARBLE_BOWL.get());
+        ItemStack retval = new ItemStack((ItemLike)BlocksPart2.MARBLE_BOWL.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

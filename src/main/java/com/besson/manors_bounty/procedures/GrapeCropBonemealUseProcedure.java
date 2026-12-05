@@ -8,13 +8,14 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class GrapeCropBonemealUseProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z) {
         if (Math.random() < 0.45) {
             if (world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).canBeReplaced()) {
-                world.setBlock(BlockPos.containing((double)x, (double)y, (double)z), ((Block)ManorsBountyModBlocks.GRAPE_CROP.get()).defaultBlockState(), 3);
-            } else if (world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock() == ManorsBountyModBlocks.GRAPE_CROP.get()) {
+                world.setBlock(BlockPos.containing((double)x, (double)y, (double)z), ((Block)BlocksPart3.GRAPE_CROP.get()).defaultBlockState(), 3);
+            } else if (world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock() == BlocksPart3.GRAPE_CROP.get()) {
                 int n;
                 Property property = world.getBlockState(BlockPos.containing((double)x, (double)y, (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
                 if (property instanceof IntegerProperty) {

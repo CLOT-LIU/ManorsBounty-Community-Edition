@@ -7,11 +7,12 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class OtaIkaItem
 extends ItemNameBlockItem {
     public OtaIkaItem() {
-        super((Block)ManorsBountyModBlocks.OTA_IKA_BLOCK.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(4).saturationMod(0.3f).build()));
+        super((Block)BlocksPart4.OTA_IKA_BLOCK.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(4).saturationMod(0.3f).build()));
     }
 
     public InteractionResult useOn(UseOnContext context) {

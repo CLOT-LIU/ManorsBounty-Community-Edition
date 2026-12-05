@@ -15,6 +15,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class DragonFruitBlockBlock
 extends FallingBlock {
@@ -39,7 +40,7 @@ extends FallingBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.DRAGON_FRUIT.get());
+        return new ItemStack((ItemLike)ItemsPlain.DRAGON_FRUIT.get());
     }
 }
 

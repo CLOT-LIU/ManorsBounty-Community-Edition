@@ -20,6 +20,7 @@ import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraftforge.common.ToolAction;
 import net.minecraftforge.common.ToolActions;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class HawthornTreeLogBlock
 extends Block {
@@ -49,7 +50,7 @@ extends Block {
 
     public BlockState getToolModifiedState(BlockState blockstate, UseOnContext context, ToolAction itemAbility, boolean simulate) {
         if (ToolActions.AXE_STRIP == itemAbility && context.getItemInHand().canPerformAction(itemAbility)) {
-            return ((Block)ManorsBountyModBlocks.STRIPPED_HAWTHORN_TREE_LOG.get()).withPropertiesOf(blockstate);
+            return ((Block)BlocksPart3.STRIPPED_HAWTHORN_TREE_LOG.get()).withPropertiesOf(blockstate);
         }
         return super.getToolModifiedState(blockstate, context, itemAbility, simulate);
     }

@@ -66,6 +66,7 @@ import software.bernie.geckolib.core.animation.AnimationState;
 import software.bernie.geckolib.core.animation.RawAnimation;
 import software.bernie.geckolib.core.object.PlayState;
 import software.bernie.geckolib.util.GeckoLibUtil;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class BresseChickenEntity
 extends Animal
@@ -325,7 +326,7 @@ implements GeoEntity {
                 return false;
             }
             BlockPos below = this.chicken.blockPosition().below();
-            if (this.chicken.level().getBlockState(below).is((Block)ManorsBountyModBlocks.HAY_NEST.get())) {
+            if (this.chicken.level().getBlockState(below).is((Block)BlocksPart5.HAY_NEST.get())) {
                 return false;
             }
             this.targetNest = this.findNearestNest();
@@ -341,7 +342,7 @@ implements GeoEntity {
             if (this.targetNest == null || (Integer)this.chicken.entityData.get(DATA_EggLayTime) <= 0) {
                 return false;
             }
-            if (!this.chicken.level().getBlockState(this.targetNest).is((Block)ManorsBountyModBlocks.HAY_NEST.get())) {
+            if (!this.chicken.level().getBlockState(this.targetNest).is((Block)BlocksPart5.HAY_NEST.get())) {
                 return false;
             }
             return !this.chicken.isBaby();
@@ -356,7 +357,7 @@ implements GeoEntity {
                 this.stop();
                 return;
             }
-            if (this.targetNest == null || !this.chicken.level().getBlockState(this.targetNest).is((Block)ManorsBountyModBlocks.HAY_NEST.get())) {
+            if (this.targetNest == null || !this.chicken.level().getBlockState(this.targetNest).is((Block)BlocksPart5.HAY_NEST.get())) {
                 this.stop();
                 return;
             }
@@ -418,7 +419,7 @@ implements GeoEntity {
                     for (int dy = -4; dy <= 4; ++dy) {
                         double dist;
                         mutable.set(entityPos.getX() + dx, entityPos.getY() + dy, entityPos.getZ() + dz);
-                        if (!this.chicken.level().getBlockState((BlockPos)mutable).is((Block)ManorsBountyModBlocks.HAY_NEST.get()) || this.isNestFull(this.chicken.level(), (BlockPos)mutable) || !((dist = this.chicken.distanceToSqr((double)mutable.getX() + 0.5, mutable.getY() + 1, (double)mutable.getZ() + 0.5)) < closestDist)) continue;
+                        if (!this.chicken.level().getBlockState((BlockPos)mutable).is((Block)BlocksPart5.HAY_NEST.get()) || this.isNestFull(this.chicken.level(), (BlockPos)mutable) || !((dist = this.chicken.distanceToSqr((double)mutable.getX() + 0.5, mutable.getY() + 1, (double)mutable.getZ() + 0.5)) < closestDist)) continue;
                         closestDist = dist;
                         closest = mutable.immutable();
                         if (!(closestDist <= 4.0)) continue;

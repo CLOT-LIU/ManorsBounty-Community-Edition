@@ -7,12 +7,13 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class WildGrapeVineBonemealUseProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z) {
         if (Math.random() < 0.66 && world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).canBeReplaced()) {
             if (Math.random() > 0.05) {
-                world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)ManorsBountyModBlocks.WILD_GRAPE_VINE.get()).defaultBlockState(), 3);
+                world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), ((Block)BlocksPart4.WILD_GRAPE_VINE.get()).defaultBlockState(), 3);
             } else {
                 world.setBlock(BlockPos.containing((double)x, (double)(y - 1.0), (double)z), WildGrapeVineBonemealUseProcedure.blockStateWithInt(new Object(){
 
@@ -32,7 +33,7 @@ public class WildGrapeVineBonemealUseProcedure {
                         blockState = _bs;
                         return blockState;
                     }
-                }.with(((Block)ManorsBountyModBlocks.WILD_GRAPE_VINE.get()).defaultBlockState(), "blockstate", 2), "age", 2), 3);
+                }.with(((Block)BlocksPart4.WILD_GRAPE_VINE.get()).defaultBlockState(), "blockstate", 2), "age", 2), 3);
             }
         }
     }

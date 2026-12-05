@@ -13,11 +13,13 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.BlocksPart4;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class SuanmeitangItem
 extends ItemNameBlockItem {
     public SuanmeitangItem() {
-        super((Block)ManorsBountyModBlocks.SUANMEITANG_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(14).saturationMod(0.6f).build()));
+        super((Block)BlocksPart5.SUANMEITANG_BLOCK.get(), new Item.Properties().stacksTo(16).food(new FoodProperties.Builder().nutrition(14).saturationMod(0.6f).build()));
     }
 
     public UseAnim getUseAnimation(ItemStack itemstack) {
@@ -25,7 +27,7 @@ extends ItemNameBlockItem {
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModBlocks.FRUITWOOD_BOWL.get());
+        ItemStack retval = new ItemStack((ItemLike)BlocksPart4.FRUITWOOD_BOWL.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

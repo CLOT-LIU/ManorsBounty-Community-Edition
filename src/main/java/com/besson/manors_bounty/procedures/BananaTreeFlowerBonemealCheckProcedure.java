@@ -6,6 +6,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class BananaTreeFlowerBonemealCheckProcedure {
     /*
@@ -16,7 +17,7 @@ public class BananaTreeFlowerBonemealCheckProcedure {
         Property property;
         if (!world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).canBeReplaced()) {
             int n;
-            if (world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != ManorsBountyModBlocks.BANANA_TREE_BUNCH.get()) return false;
+            if (world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() != BlocksPart3.BANANA_TREE_BUNCH.get()) return false;
             property = world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock().getStateDefinition().getProperty("blockstate");
             if (property instanceof IntegerProperty) {
                 IntegerProperty _getip5 = (IntegerProperty)property;

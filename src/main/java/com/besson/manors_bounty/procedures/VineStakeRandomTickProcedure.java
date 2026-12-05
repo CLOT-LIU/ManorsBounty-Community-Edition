@@ -6,6 +6,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class VineStakeRandomTickProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -42,7 +43,7 @@ public class VineStakeRandomTickProcedure {
                     } else {
                         n4 = -1;
                     }
-                    if (n4 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_STAKE.get()) {
+                    if (n4 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart3.VINE_STAKE.get()) {
                         int n5;
                         int _value2 = 2;
                         _pos = BlockPos.containing((double)x, (double)y, (double)z);
@@ -79,7 +80,7 @@ public class VineStakeRandomTickProcedure {
                     } else {
                         n3 = -1;
                     }
-                    if (n3 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                    if (n3 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                         int _value3 = 1;
                         _pos = BlockPos.containing((double)x, (double)(y + 1.0), (double)z);
                         _bs = world.getBlockState(_pos);
@@ -131,7 +132,7 @@ public class VineStakeRandomTickProcedure {
                         } else {
                             n9 = -1;
                         }
-                        if (n9 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_STAKE.get()) {
+                        if (n9 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart3.VINE_STAKE.get()) {
                             int n10;
                             int _value5 = 4;
                             _pos = BlockPos.containing((double)x, (double)y, (double)z);
@@ -168,7 +169,7 @@ public class VineStakeRandomTickProcedure {
                         } else {
                             n8 = -1;
                         }
-                        if (n8 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                        if (n8 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                             int _value6 = 2;
                             _pos = BlockPos.containing((double)x, (double)(y + 1.0), (double)z);
                             _bs = world.getBlockState(_pos);
@@ -219,7 +220,7 @@ public class VineStakeRandomTickProcedure {
                         } else {
                             n14 = -1;
                         }
-                        if (n14 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_STAKE.get()) {
+                        if (n14 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart3.VINE_STAKE.get()) {
                             int n15;
                             int _value8 = 6;
                             _pos = BlockPos.containing((double)x, (double)y, (double)z);
@@ -256,7 +257,7 @@ public class VineStakeRandomTickProcedure {
                         } else {
                             n13 = -1;
                         }
-                        if (n13 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.VINE_ARBOR.get()) {
+                        if (n13 == 0 && world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart3.VINE_ARBOR.get()) {
                             int _value9 = 3;
                             _pos = BlockPos.containing((double)x, (double)(y + 1.0), (double)z);
                             _bs = world.getBlockState(_pos);

@@ -19,6 +19,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.HitResult;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class MyriclaveTreeSaplingBlock
 extends SaplingBlock {
@@ -35,7 +36,7 @@ extends SaplingBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.NUTMEG.get());
+        return new ItemStack((ItemLike)ItemsPlain.NUTMEG.get());
     }
 
     public boolean mayPlaceOn(BlockState groundState, BlockGetter worldIn, BlockPos pos) {

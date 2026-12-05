@@ -18,6 +18,8 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.items.IItemHandlerModifiable;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class BresseChickenTickProcedure {
     private static final int MAX_EGG_LAY_TIME = 9000;
@@ -42,13 +44,13 @@ public class BresseChickenTickProcedure {
         }
         int eggTime = (Integer)chicken.getEntityData().get(BresseChickenEntity.DATA_EggLayTime);
         String origin = (String)chicken.getEntityData().get(BresseChickenEntity.DATA_origin_texture);
-        ItemStack eggStack = "bresse_chicken_pink".equals(origin) ? new ItemStack((ItemLike)ManorsBountyModItems.PINK_BRESSE_CHICKEN_EGG.get()) : new ItemStack((ItemLike)ManorsBountyModItems.BRESSE_CHICKEN_EGG.get());
+        ItemStack eggStack = "bresse_chicken_pink".equals(origin) ? new ItemStack((ItemLike)ItemsPlain.PINK_BRESSE_CHICKEN_EGG.get()) : new ItemStack((ItemLike)ItemsPlain.BRESSE_CHICKEN_EGG.get());
         if (eggTime > 0) {
             chicken.getEntityData().set(BresseChickenEntity.DATA_EggLayTime, (eggTime - 1));
             return;
         }
         BlockPos belowPos = BlockPos.containing((double)x, (double)(y - 0.1), (double)z);
-        boolean onNest = world.getBlockState(belowPos).is((Block)ManorsBountyModBlocks.HAY_NEST.get());
+        boolean onNest = world.getBlockState(belowPos).is((Block)BlocksPart5.HAY_NEST.get());
         if (onNest && (be = world.getBlockEntity(belowPos)) != null && (placed = be.getCapability(ForgeCapabilities.ITEM_HANDLER, null).map(cap -> {
             if (!(cap instanceof IItemHandlerModifiable)) {
                 return false;

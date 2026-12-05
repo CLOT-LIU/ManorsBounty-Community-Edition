@@ -17,6 +17,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class YoungCoconutsRightClickProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -38,7 +39,7 @@ public class YoungCoconutsRightClickProcedure {
             if (property2 instanceof IntegerProperty && (_integerProp = (IntegerProperty)property2).getPossibleValues().contains(_value)) {
                 world.setBlock(_pos, (BlockState)_bs.setValue((Property)_integerProp, Integer.valueOf(_value)), 3);
             }
-            drop_item = new ItemStack((ItemLike)ManorsBountyModBlocks.YOUNG_COCONUT.get()).copy();
+            drop_item = new ItemStack((ItemLike)BlocksPart4.YOUNG_COCONUT.get()).copy();
             drop_item.setCount(2);
             if (world instanceof ServerLevel) {
                 ServerLevel _level = (ServerLevel)world;

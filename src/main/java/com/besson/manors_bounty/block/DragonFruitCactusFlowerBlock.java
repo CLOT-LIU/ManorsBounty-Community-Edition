@@ -17,6 +17,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public class DragonFruitCactusFlowerBlock
 extends Block
@@ -43,7 +44,7 @@ implements BonemealableBlock {
 
     public void randomTick(BlockState state, ServerLevel world, BlockPos pos, RandomSource random) {
         if (this.isOnCactus((LevelReader)world, pos) && random.nextFloat() < 0.2f) {
-            world.setBlock(pos, ((Block)ManorsBountyModBlocks.DRAGON_FRUIT_CROP.get()).defaultBlockState(), 3);
+            world.setBlock(pos, ((Block)BlocksPart2.DRAGON_FRUIT_CROP.get()).defaultBlockState(), 3);
         }
     }
 
@@ -56,7 +57,7 @@ implements BonemealableBlock {
     }
 
     public void performBonemeal(ServerLevel world, RandomSource random, BlockPos pos, BlockState state) {
-        world.setBlock(pos, ((Block)ManorsBountyModBlocks.DRAGON_FRUIT_CROP.get()).defaultBlockState(), 3);
+        world.setBlock(pos, ((Block)BlocksPart2.DRAGON_FRUIT_CROP.get()).defaultBlockState(), 3);
     }
 }
 

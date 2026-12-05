@@ -36,6 +36,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class PumpkinSpiceLatteBlockBlock
 extends BaseEntityBlock
@@ -106,7 +107,7 @@ implements EntityBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.PUMPKIN_SPICE_LATTE.get());
+        return new ItemStack((ItemLike)ItemsFood.PUMPKIN_SPICE_LATTE.get());
     }
 
     public List<ItemStack> getDrops(BlockState state, LootParams.Builder builder) {
@@ -114,7 +115,7 @@ implements EntityBlock {
         if (!dropsOriginal.isEmpty()) {
             return dropsOriginal;
         }
-        return Collections.singletonList(new ItemStack((ItemLike)ManorsBountyModItems.PUMPKIN_SPICE_LATTE.get()));
+        return Collections.singletonList(new ItemStack((ItemLike)ItemsFood.PUMPKIN_SPICE_LATTE.get()));
     }
 }
 

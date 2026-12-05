@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class CornCropBonemealUseProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -46,7 +47,7 @@ public class CornCropBonemealUseProcedure {
                         blockState = _bs;
                         return blockState;
                     }
-                }.with(((Block)ManorsBountyModBlocks.CORN_CROP.get()).defaultBlockState(), "blockstate", 3), "age", 1), 3);
+                }.with(((Block)BlocksPart5.CORN_CROP.get()).defaultBlockState(), "blockstate", 3), "age", 1), 3);
             } else {
                 int n2;
                 Property _value = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
@@ -83,7 +84,7 @@ public class CornCropBonemealUseProcedure {
                             blockState = _bs;
                             return blockState;
                         }
-                    }.with(((Block)ManorsBountyModBlocks.CORN_CROP.get()).defaultBlockState(), "blockstate", 3), "age", 2), 3);
+                    }.with(((Block)BlocksPart5.CORN_CROP.get()).defaultBlockState(), "blockstate", 3), "age", 2), 3);
                 }
             }
         }

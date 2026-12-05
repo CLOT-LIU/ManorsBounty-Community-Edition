@@ -17,6 +17,8 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.slf4j.Logger;
+import com.besson.manors_bounty.init.BlocksPart2;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 @Mod.EventBusSubscriber(value={Dist.CLIENT}, bus=Mod.EventBusSubscriber.Bus.MOD)
 public class ConnectedTextureHandler {
@@ -35,12 +37,12 @@ public class ConnectedTextureHandler {
     public static void onModelBake(ModelEvent.ModifyBakingResult event) {
         Map models = event.getModels();
         int count = 0;
-        count += ConnectedTextureHandler.swapModel(models, (Block)ManorsBountyModBlocks.SNOW_GLASS.get(), SNOW_GLASS_CT, false);
-        count += ConnectedTextureHandler.swapModel(models, (Block)ManorsBountyModBlocks.SNOW_GLASS_PANE.get(), SNOW_GLASS_CT, true);
-        count += ConnectedTextureHandler.swapModel(models, (Block)ManorsBountyModBlocks.LAVENDER_GLASS.get(), LAVENDER_GLASS_CT, false);
-        count += ConnectedTextureHandler.swapModel(models, (Block)ManorsBountyModBlocks.LAVENDER_GLASS_PANE.get(), LAVENDER_GLASS_CT, true);
-        count += ConnectedTextureHandler.swapModel(models, (Block)ManorsBountyModBlocks.TURQUOISE_GLASS.get(), TURQUOISE_GLASS_CT, false);
-        LOGGER.info("[CT] Swapped {} models total", (count += ConnectedTextureHandler.swapModel(models, (Block)ManorsBountyModBlocks.TURQUOISE_GLASSPANE.get(), TURQUOISE_GLASS_CT, true)));
+        count += ConnectedTextureHandler.swapModel(models, (Block)BlocksPart2.SNOW_GLASS.get(), SNOW_GLASS_CT, false);
+        count += ConnectedTextureHandler.swapModel(models, (Block)BlocksPart2.SNOW_GLASS_PANE.get(), SNOW_GLASS_CT, true);
+        count += ConnectedTextureHandler.swapModel(models, (Block)BlocksPart3.LAVENDER_GLASS.get(), LAVENDER_GLASS_CT, false);
+        count += ConnectedTextureHandler.swapModel(models, (Block)BlocksPart3.LAVENDER_GLASS_PANE.get(), LAVENDER_GLASS_CT, true);
+        count += ConnectedTextureHandler.swapModel(models, (Block)BlocksPart3.TURQUOISE_GLASS.get(), TURQUOISE_GLASS_CT, false);
+        LOGGER.info("[CT] Swapped {} models total", (count += ConnectedTextureHandler.swapModel(models, (Block)BlocksPart3.TURQUOISE_GLASSPANE.get(), TURQUOISE_GLASS_CT, true)));
     }
 
     private static int swapModel(Map<ResourceLocation, BakedModel> models, Block block, CTSpriteShiftEntry shift, boolean isPane) {

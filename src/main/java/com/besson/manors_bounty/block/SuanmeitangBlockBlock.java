@@ -33,6 +33,7 @@ import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class SuanmeitangBlockBlock
 extends BaseEntityBlock
@@ -88,7 +89,7 @@ implements EntityBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.SUANMEITANG.get());
+        return new ItemStack((ItemLike)ItemsPlain.SUANMEITANG.get());
     }
 
     public List<ItemStack> getDrops(BlockState state, LootParams.Builder builder) {
@@ -96,7 +97,7 @@ implements EntityBlock {
         if (!dropsOriginal.isEmpty()) {
             return dropsOriginal;
         }
-        return Collections.singletonList(new ItemStack((ItemLike)ManorsBountyModItems.SUANMEITANG.get()));
+        return Collections.singletonList(new ItemStack((ItemLike)ItemsPlain.SUANMEITANG.get()));
     }
 }
 

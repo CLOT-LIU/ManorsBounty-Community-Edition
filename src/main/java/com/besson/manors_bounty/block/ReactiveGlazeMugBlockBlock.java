@@ -26,6 +26,7 @@ import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class ReactiveGlazeMugBlockBlock
 extends Block {
@@ -90,7 +91,7 @@ extends Block {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.REACTIVE_GLAZE_MUG.get());
+        return new ItemStack((ItemLike)ItemsPlain.REACTIVE_GLAZE_MUG.get());
     }
 }
 

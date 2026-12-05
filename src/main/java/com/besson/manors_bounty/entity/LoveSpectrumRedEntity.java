@@ -21,12 +21,13 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.network.NetworkHooks;
 import net.minecraftforge.network.PlayMessages;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 @OnlyIn(value=Dist.CLIENT, _interface=ItemSupplier.class)
 public class LoveSpectrumRedEntity
 extends AbstractArrow
 implements ItemSupplier {
-    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ManorsBountyModItems.LOVE_SPECTRUM_RED_ITEM.get());
+    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ItemsPlain.LOVE_SPECTRUM_RED_ITEM.get());
 
     public LoveSpectrumRedEntity(PlayMessages.SpawnEntity packet, Level world) {
         super((EntityType)ManorsBountyModEntities.LOVE_SPECTRUM_RED.get(), world);

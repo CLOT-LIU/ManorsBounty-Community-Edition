@@ -7,11 +7,12 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class TiramisuItem
 extends ItemNameBlockItem {
     public TiramisuItem() {
-        super((Block)ManorsBountyModBlocks.TIRAMISU_BLOCK.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(16).saturationMod(0.6f).build()));
+        super((Block)BlocksPart5.TIRAMISU_BLOCK.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(16).saturationMod(0.6f).build()));
     }
 
     public InteractionResult useOn(UseOnContext context) {

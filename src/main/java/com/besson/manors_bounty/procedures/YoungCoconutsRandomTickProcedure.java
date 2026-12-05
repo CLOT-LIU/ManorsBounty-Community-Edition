@@ -14,10 +14,11 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class YoungCoconutsRandomTickProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
-        if (world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == ManorsBountyModBlocks.COCONUT_TREE_LEAVES.get()) {
+        if (world.getBlockState(BlockPos.containing((double)x, (double)(y + 1.0), (double)z)).getBlock() == BlocksPart4.COCONUT_TREE_LEAVES.get()) {
             int n;
             Property property = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
             if (property instanceof IntegerProperty) {
@@ -56,11 +57,11 @@ public class YoungCoconutsRandomTickProcedure {
                 }
                 if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 1.0), (double)z)).canBeReplaced() && world instanceof ServerLevel) {
                     ServerLevel _level = (ServerLevel)world;
-                    FallingBlockEntity.fall((Level)_level, (BlockPos)BlockPos.containing((double)x, (double)(y - 1.0), (double)z), (BlockState)((Block)ManorsBountyModBlocks.YOUNG_COCONUT.get()).defaultBlockState());
+                    FallingBlockEntity.fall((Level)_level, (BlockPos)BlockPos.containing((double)x, (double)(y - 1.0), (double)z), (BlockState)((Block)BlocksPart4.YOUNG_COCONUT.get()).defaultBlockState());
                 }
                 if (world.getBlockState(BlockPos.containing((double)x, (double)(y - 2.0), (double)z)).canBeReplaced() && world instanceof ServerLevel) {
                     ServerLevel _level = (ServerLevel)world;
-                    FallingBlockEntity.fall((Level)_level, (BlockPos)BlockPos.containing((double)x, (double)(y - 2.0), (double)z), (BlockState)((Block)ManorsBountyModBlocks.YOUNG_COCONUT.get()).defaultBlockState());
+                    FallingBlockEntity.fall((Level)_level, (BlockPos)BlockPos.containing((double)x, (double)(y - 2.0), (double)z), (BlockState)((Block)BlocksPart4.YOUNG_COCONUT.get()).defaultBlockState());
                 }
                 if (world instanceof Level) {
                     Level _level = (Level)world;

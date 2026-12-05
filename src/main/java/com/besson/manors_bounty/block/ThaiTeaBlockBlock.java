@@ -32,6 +32,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class ThaiTeaBlockBlock
 extends Block
@@ -106,7 +107,7 @@ implements SimpleWaterloggedBlock {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.THAI_TEA.get());
+        return new ItemStack((ItemLike)ItemsFood.THAI_TEA.get());
     }
 }
 

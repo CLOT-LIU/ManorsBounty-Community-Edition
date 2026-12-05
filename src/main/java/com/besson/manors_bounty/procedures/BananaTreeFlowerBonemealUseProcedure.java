@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 public class BananaTreeFlowerBonemealUseProcedure {
     /*
@@ -28,7 +29,7 @@ public class BananaTreeFlowerBonemealUseProcedure {
                 n3 = -1;
             }
             if (n3 < 2) {
-                world.setBlock(BlockPos.containing((double)x, (double)(y + 1.0), (double)z), ((Block)ManorsBountyModBlocks.BANANA_TREE_BUNCH.get()).defaultBlockState(), 3);
+                world.setBlock(BlockPos.containing((double)x, (double)(y + 1.0), (double)z), ((Block)BlocksPart3.BANANA_TREE_BUNCH.get()).defaultBlockState(), 3);
                 return;
             }
         }

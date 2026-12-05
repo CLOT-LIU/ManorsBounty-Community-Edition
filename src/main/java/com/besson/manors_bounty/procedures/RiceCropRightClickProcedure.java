@@ -22,6 +22,7 @@ import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsFood;
 
 public class RiceCropRightClickProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, BlockState blockstate, Entity entity) {
@@ -94,7 +95,7 @@ public class RiceCropRightClickProcedure {
                         if (property3 instanceof IntegerProperty && (_integerProp = (IntegerProperty)property3).getPossibleValues().contains(_value)) {
                             world.setBlock(_pos, (BlockState)_bs.setValue((Property)_integerProp, Integer.valueOf(_value)), 3);
                         }
-                        drop_item = new ItemStack((ItemLike)ManorsBountyModItems.RICE_PANICLE.get()).copy();
+                        drop_item = new ItemStack((ItemLike)ItemsFood.RICE_PANICLE.get()).copy();
                         drop_item.setCount(Mth.nextInt((RandomSource)RandomSource.create(), (int)3, (int)4));
                         if (world instanceof ServerLevel) {
                             ServerLevel _level = (ServerLevel)world;
@@ -160,7 +161,7 @@ public class RiceCropRightClickProcedure {
                         if (property4 instanceof IntegerProperty && (_integerProp = (IntegerProperty)property4).getPossibleValues().contains(_value)) {
                             world.setBlock(_pos, (BlockState)_bs.setValue((Property)_integerProp, Integer.valueOf(_value)), 3);
                         }
-                        drop_item = new ItemStack((ItemLike)ManorsBountyModItems.RICE_PANICLE.get()).copy();
+                        drop_item = new ItemStack((ItemLike)ItemsFood.RICE_PANICLE.get()).copy();
                         drop_item.setCount(Mth.nextInt((RandomSource)RandomSource.create(), (int)3, (int)4));
                         if (world instanceof ServerLevel) {
                             ServerLevel _level2 = (ServerLevel)world;

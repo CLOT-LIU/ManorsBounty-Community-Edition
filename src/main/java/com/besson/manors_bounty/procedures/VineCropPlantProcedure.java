@@ -18,6 +18,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.fml.common.Mod;
+import com.besson.manors_bounty.init.BlocksPart3;
 
 @Mod.EventBusSubscriber
 public class VineCropPlantProcedure {
@@ -32,7 +33,7 @@ public class VineCropPlantProcedure {
         BlockPos soundPos = null;
 
         // Try placing on vine stake above (if vine stake above, dirt here, direction UP, and stake state is 0)
-        if (world.getBlockState(BlockPos.containing(x, y + 1.0, z)).getBlock() == ManorsBountyModBlocks.VINE_STAKE.get()
+        if (world.getBlockState(BlockPos.containing(x, y + 1.0, z)).getBlock() == BlocksPart3.VINE_STAKE.get()
                 && world.getBlockState(BlockPos.containing(x, y, z)).is(BlockTags.create(ResourceLocation.parse("minecraft:dirt")))
                 && direction == Direction.UP) {
             Property<?> prop = world.getBlockState(BlockPos.containing(x, y + 1.0, z)).getBlock().getStateDefinition().getProperty("blockstate");
@@ -54,7 +55,7 @@ public class VineCropPlantProcedure {
         }
         // Try placing on current position (if current is vine stake and below is dirt)
         if (!placed) {
-            if (world.getBlockState(BlockPos.containing(x, y, z)).getBlock() == ManorsBountyModBlocks.VINE_STAKE.get()
+            if (world.getBlockState(BlockPos.containing(x, y, z)).getBlock() == BlocksPart3.VINE_STAKE.get()
                     && world.getBlockState(BlockPos.containing(x, y - 1.0, z)).is(BlockTags.create(ResourceLocation.parse("minecraft:dirt")))) {
                 Property<?> prop = blockstate.getBlock().getStateDefinition().getProperty("blockstate");
                 int v1 = -1;

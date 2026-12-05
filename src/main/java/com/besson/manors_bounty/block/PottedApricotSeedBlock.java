@@ -10,11 +10,12 @@ import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class PottedApricotSeedBlock
 extends FlowerPotBlock {
     public PottedApricotSeedBlock() {
-        super(() -> (FlowerPotBlock)Blocks.FLOWER_POT, () -> (Block)ManorsBountyModBlocks.APRICOT_SEED.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+        super(() -> (FlowerPotBlock)Blocks.FLOWER_POT, () -> (Block)BlocksPart4.APRICOT_SEED.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
         ((FlowerPotBlock)Blocks.FLOWER_POT).addPlant(ResourceLocation.parse("manors_bounty:apricot_seed"), () -> this);
     }
 

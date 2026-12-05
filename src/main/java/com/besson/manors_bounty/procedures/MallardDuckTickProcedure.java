@@ -18,6 +18,8 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.items.IItemHandlerModifiable;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 public class MallardDuckTickProcedure {
     private static final int MAX_EGG_LAY_TIME = 9000;
@@ -37,9 +39,9 @@ public class MallardDuckTickProcedure {
             duck.getEntityData().set(MallardDuckEntity.DATA_EggLayTime, (eggTime - 1));
             return;
         }
-        ItemStack eggStack = new ItemStack((ItemLike)ManorsBountyModItems.MALLARD_DUCK_EGG.get());
+        ItemStack eggStack = new ItemStack((ItemLike)ItemsPlain.MALLARD_DUCK_EGG.get());
         BlockPos belowPos = BlockPos.containing((double)x, (double)(y - 0.1), (double)z);
-        boolean onNest = world.getBlockState(belowPos).is((Block)ManorsBountyModBlocks.HAY_NEST.get());
+        boolean onNest = world.getBlockState(belowPos).is((Block)BlocksPart5.HAY_NEST.get());
         if (onNest && (be = world.getBlockEntity(belowPos)) != null && (placed = be.getCapability(ForgeCapabilities.ITEM_HANDLER, null).map(cap -> {
             if (!(cap instanceof IItemHandlerModifiable)) {
                 return false;

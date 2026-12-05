@@ -19,6 +19,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class MallardDuckEggBlockBlock
 extends Block {
@@ -58,7 +59,7 @@ extends Block {
     }
 
     public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-        return new ItemStack((ItemLike)ManorsBountyModItems.MALLARD_DUCK_EGG.get());
+        return new ItemStack((ItemLike)ItemsPlain.MALLARD_DUCK_EGG.get());
     }
 }
 

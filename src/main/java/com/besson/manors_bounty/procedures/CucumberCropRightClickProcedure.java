@@ -19,6 +19,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class CucumberCropRightClickProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -52,7 +53,7 @@ public class CucumberCropRightClickProcedure {
             if (property2 instanceof IntegerProperty && (_integerProp = (IntegerProperty)property2).getPossibleValues().contains(_value)) {
                 world.setBlock(_pos, (BlockState)_bs2.setValue((Property)_integerProp, Integer.valueOf(_value)), 3);
             }
-            drop_item = new ItemStack((ItemLike)ManorsBountyModItems.CUCUMBER.get()).copy();
+            drop_item = new ItemStack((ItemLike)ItemsPlain.CUCUMBER.get()).copy();
             drop_item.setCount(3);
             if (world instanceof ServerLevel) {
                 ServerLevel _level = (ServerLevel)world;

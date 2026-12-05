@@ -6,6 +6,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class WildJalapenoBushBlock
 extends BerryBushBlock {
@@ -18,7 +19,7 @@ extends BerryBushBlock {
 
     @Override
     public ItemStack getDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.WILD_JALAPENO.get());
+        return new ItemStack((ItemLike)ItemsPlain.WILD_JALAPENO.get());
     }
 
     @Override

@@ -25,12 +25,13 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.network.NetworkHooks;
 import net.minecraftforge.network.PlayMessages;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 @OnlyIn(value=Dist.CLIENT, _interface=ItemSupplier.class)
 public class ThrownTurkeyEggEntity
 extends AbstractArrow
 implements ItemSupplier {
-    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ManorsBountyModItems.TURKEY_EGG.get());
+    public static final ItemStack PROJECTILE_ITEM = new ItemStack((ItemLike)ItemsPlain.TURKEY_EGG.get());
 
     public ThrownTurkeyEggEntity(PlayMessages.SpawnEntity packet, Level world) {
         super((EntityType)ManorsBountyModEntities.THROWN_TURKEY_EGG.get(), world);

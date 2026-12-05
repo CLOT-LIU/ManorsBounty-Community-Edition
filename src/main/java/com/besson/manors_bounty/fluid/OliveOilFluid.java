@@ -12,10 +12,12 @@ import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraftforge.fluids.FluidType;
 import net.minecraftforge.fluids.ForgeFlowingFluid;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public abstract class OliveOilFluid
 extends ForgeFlowingFluid {
-    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.OLIVE_OIL_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.OLIVE_OIL.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_OLIVE_OIL.get()).explosionResistance(100.0f).tickRate(10).levelDecreasePerBlock(2).slopeFindDistance(1).bucket(() -> (Item)ManorsBountyModItems.OLIVE_OIL_BUCKET.get()).block(() -> (LiquidBlock)ManorsBountyModBlocks.OLIVE_OIL.get());
+    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.OLIVE_OIL_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.OLIVE_OIL.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_OLIVE_OIL.get()).explosionResistance(100.0f).tickRate(10).levelDecreasePerBlock(2).slopeFindDistance(1).bucket(() -> (Item)ItemsPlain.OLIVE_OIL_BUCKET.get()).block(() -> (LiquidBlock)BlocksPart1.OLIVE_OIL.get());
 
     private OliveOilFluid() {
         super(PROPERTIES);

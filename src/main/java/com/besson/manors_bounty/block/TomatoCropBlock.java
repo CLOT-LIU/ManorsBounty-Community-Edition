@@ -6,6 +6,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class TomatoCropBlock
 extends DoubleCropBlock {
@@ -24,7 +25,7 @@ extends DoubleCropBlock {
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.TOMATO_SEED.get());
+        return new ItemStack((ItemLike)ItemsPlain.TOMATO_SEED.get());
     }
 
     @Override

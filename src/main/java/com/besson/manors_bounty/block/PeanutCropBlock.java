@@ -12,6 +12,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class PeanutCropBlock
 extends CropBlock {
@@ -22,7 +23,7 @@ extends CropBlock {
     }
 
     protected ItemLike getBaseSeedId() {
-        return (ItemLike)ManorsBountyModItems.PEANUT.get();
+        return (ItemLike)ItemsPlain.PEANUT.get();
     }
 
     public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {

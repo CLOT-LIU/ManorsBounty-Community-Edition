@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class CornCropBlock
 extends StackableCropBlock {
@@ -18,7 +19,7 @@ extends StackableCropBlock {
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.CORN_SEED.get());
+        return new ItemStack((ItemLike)ItemsPlain.CORN_SEED.get());
     }
 
     @Override

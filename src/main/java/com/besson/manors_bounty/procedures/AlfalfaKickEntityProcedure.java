@@ -15,6 +15,7 @@ import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 @Mod.EventBusSubscriber
 public class AlfalfaKickEntityProcedure {
@@ -49,7 +50,7 @@ public class AlfalfaKickEntityProcedure {
                         } else {
                             itemStack3 = ItemStack.EMPTY;
                         }
-                        if (itemStack3.getItem() != ManorsBountyModItems.ALFALFA.get() || !(entity instanceof Animal)) break block16;
+                        if (itemStack3.getItem() != ItemsPlain.ALFALFA.get() || !(entity instanceof Animal)) break block16;
                         _animal = (Animal)entity;
                         if (!(sourceentity instanceof Player)) break block16;
                         _player = (Player)sourceentity;

@@ -13,11 +13,12 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public class BlueberryItem
 extends ItemNameBlockItem {
     public BlueberryItem() {
-        super((Block)ManorsBountyModBlocks.BLUEBERRY_BUSH.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationMod(0.1f).build()));
+        super((Block)BlocksPart1.BLUEBERRY_BUSH.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationMod(0.1f).build()));
     }
 
     public InteractionResultHolder<ItemStack> use(Level world, Player entity, InteractionHand hand) {

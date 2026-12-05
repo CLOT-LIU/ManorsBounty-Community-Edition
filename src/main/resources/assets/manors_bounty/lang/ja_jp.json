@@ -1702,5 +1702,6 @@
   "sound.manors_bounty.teapot_cup_place": "ティーポット・カップが設置される",
   "sound.manors_bounty.teapot_done": "ティーポット・注ぐ",
   "sound.manors_bounty.teapot_open": "ティーポット・蓋を開ける",
-  "sound.manors_bounty.teapot_running": "ティーポットがブクブク"
+  "sound.manors_bounty.teapot_running": "ティーポットがブクブク",
+  "sound.manors_bounty.ice_cream_machine_done": "Ice Cream Machine Done"
 }

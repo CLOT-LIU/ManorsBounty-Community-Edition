@@ -16,6 +16,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.BlocksPart1;
 
 public class BlackDirtChangeProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -44,7 +45,7 @@ public class BlackDirtChangeProcedure {
                         }
                         if (!itemStack.is(ItemTags.create((ResourceLocation)ResourceLocation.parse("forge:tools/hoes")))) break block15;
                     }
-                    world.setBlock(BlockPos.containing((double)x, (double)y, (double)z), ((Block)ManorsBountyModBlocks.RICH_BLACK_DIRT_FARMLAND.get()).defaultBlockState(), 3);
+                    world.setBlock(BlockPos.containing((double)x, (double)y, (double)z), ((Block)BlocksPart1.RICH_BLACK_DIRT_FARMLAND.get()).defaultBlockState(), 3);
                     if (world instanceof Level) {
                         Level _level = (Level)world;
                         if (!_level.isClientSide()) {

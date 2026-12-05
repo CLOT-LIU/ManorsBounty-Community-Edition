@@ -10,6 +10,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class StrawberryBushBlock
 extends BerryBushBlock {
@@ -22,17 +23,17 @@ extends BerryBushBlock {
 
     @Override
     public ItemStack getDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.STRAWBERRY.get());
+        return new ItemStack((ItemLike)ItemsPlain.STRAWBERRY.get());
     }
 
     @Override
     protected ItemStack getSeedItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.STRAWBERRY_SEED.get());
+        return new ItemStack((ItemLike)ItemsPlain.STRAWBERRY_SEED.get());
     }
 
     @Override
     public ItemStack getRareDropItem() {
-        return new ItemStack((ItemLike)ManorsBountyModItems.PINEBERRY.get());
+        return new ItemStack((ItemLike)ItemsPlain.PINEBERRY.get());
     }
 
     @Override

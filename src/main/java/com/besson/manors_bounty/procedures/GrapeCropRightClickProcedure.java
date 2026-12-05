@@ -20,6 +20,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class GrapeCropRightClickProcedure {
     public static InteractionResult execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
@@ -56,7 +57,7 @@ public class GrapeCropRightClickProcedure {
             }
             if (world instanceof ServerLevel) {
                 ServerLevel _level = (ServerLevel)world;
-                ItemEntity entityToSpawn = new ItemEntity((Level)_level, x + 0.5, y, z + 0.5, new ItemStack((ItemLike)ManorsBountyModItems.GRAPE.get()));
+                ItemEntity entityToSpawn = new ItemEntity((Level)_level, x + 0.5, y, z + 0.5, new ItemStack((ItemLike)ItemsPlain.GRAPE.get()));
                 entityToSpawn.setPickUpDelay(10);
                 _level.addFreshEntity(entityToSpawn);
             }
@@ -102,7 +103,7 @@ public class GrapeCropRightClickProcedure {
             }
             if (world instanceof ServerLevel) {
                 ServerLevel _level2 = (ServerLevel)world;
-                ItemEntity entityToSpawn = new ItemEntity((Level)_level2, x + 0.5, y, z + 0.5, new ItemStack((ItemLike)ManorsBountyModItems.MUSCAT_GRAPE.get()));
+                ItemEntity entityToSpawn = new ItemEntity((Level)_level2, x + 0.5, y, z + 0.5, new ItemStack((ItemLike)ItemsPlain.MUSCAT_GRAPE.get()));
                 entityToSpawn.setPickUpDelay(10);
                 _level2.addFreshEntity(entityToSpawn);
             }

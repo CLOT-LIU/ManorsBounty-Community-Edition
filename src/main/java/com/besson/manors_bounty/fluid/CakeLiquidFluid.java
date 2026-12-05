@@ -12,10 +12,12 @@ import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraftforge.fluids.FluidType;
 import net.minecraftforge.fluids.ForgeFlowingFluid;
+import com.besson.manors_bounty.init.ItemsFood;
+import com.besson.manors_bounty.init.BlocksPart2;
 
 public abstract class CakeLiquidFluid
 extends ForgeFlowingFluid {
-    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.CAKE_LIQUID_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.CAKE_LIQUID.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_CAKE_LIQUID.get()).explosionResistance(100.0f).tickRate(30).levelDecreasePerBlock(2).slopeFindDistance(1).bucket(() -> (Item)ManorsBountyModItems.CAKE_LIQUID_BUCKET.get()).block(() -> (LiquidBlock)ManorsBountyModBlocks.CAKE_LIQUID.get());
+    public static final ForgeFlowingFluid.Properties PROPERTIES = new ForgeFlowingFluid.Properties(() -> (FluidType)ManorsBountyModFluidTypes.CAKE_LIQUID_TYPE.get(), () -> (Fluid)ManorsBountyModFluids.CAKE_LIQUID.get(), () -> (Fluid)ManorsBountyModFluids.FLOWING_CAKE_LIQUID.get()).explosionResistance(100.0f).tickRate(30).levelDecreasePerBlock(2).slopeFindDistance(1).bucket(() -> (Item)ItemsFood.CAKE_LIQUID_BUCKET.get()).block(() -> (LiquidBlock)BlocksPart2.CAKE_LIQUID.get());
 
     private CakeLiquidFluid() {
         super(PROPERTIES);

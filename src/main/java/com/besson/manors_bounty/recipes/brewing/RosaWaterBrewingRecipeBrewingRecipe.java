@@ -10,6 +10,8 @@ import net.minecraftforge.common.brewing.IBrewingRecipe;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
+import com.besson.manors_bounty.init.ItemsPlain;
+import com.besson.manors_bounty.init.BlocksPart5;
 
 @Mod.EventBusSubscriber(bus=Mod.EventBusSubscriber.Bus.MOD)
 public class RosaWaterBrewingRecipeBrewingRecipe
@@ -20,16 +22,16 @@ implements IBrewingRecipe {
     }
 
     public boolean isInput(ItemStack input) {
-        return Ingredient.of((ItemStack[])new ItemStack[]{new ItemStack((ItemLike)ManorsBountyModItems.BOTTLED_WATER.get())}).test(input);
+        return Ingredient.of((ItemStack[])new ItemStack[]{new ItemStack((ItemLike)ItemsPlain.BOTTLED_WATER.get())}).test(input);
     }
 
     public boolean isIngredient(ItemStack ingredient) {
-        return Ingredient.of((ItemStack[])new ItemStack[]{new ItemStack((ItemLike)ManorsBountyModBlocks.ROSE.get())}).test(ingredient);
+        return Ingredient.of((ItemStack[])new ItemStack[]{new ItemStack((ItemLike)BlocksPart5.ROSE.get())}).test(ingredient);
     }
 
     public ItemStack getOutput(ItemStack input, ItemStack ingredient) {
         if (this.isInput(input) && this.isIngredient(ingredient)) {
-            return new ItemStack((ItemLike)ManorsBountyModItems.ROSA_WATER.get());
+            return new ItemStack((ItemLike)ItemsPlain.ROSA_WATER.get());
         }
         return ItemStack.EMPTY;
     }

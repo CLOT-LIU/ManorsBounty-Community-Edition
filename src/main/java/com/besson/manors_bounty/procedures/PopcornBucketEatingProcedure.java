@@ -18,6 +18,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraftforge.items.ItemHandlerHelper;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.besson.manors_bounty.init.ItemsPlain;
 
 public class PopcornBucketEatingProcedure {
     public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, ItemStack itemstack) {
@@ -49,7 +50,7 @@ public class PopcornBucketEatingProcedure {
                 EnchantmentHelper.setEnchantments((Map)_enchantments, (ItemStack)itemstack);
             }
         }
-        if (itemstack.getItem() == ManorsBountyModItems.POPCORN_BUCKET.get()) {
+        if (itemstack.getItem() == ItemsPlain.POPCORN_BUCKET.get()) {
             if (itemstack.getDamageValue() == 17) {
                 _ist = itemstack;
                 if (_ist.hurt(1, RandomSource.create(), null)) {
@@ -58,7 +59,7 @@ public class PopcornBucketEatingProcedure {
                 }
                 if (entity instanceof Player) {
                     _player = (Player)entity;
-                    ItemStack _setstack = new ItemStack((ItemLike)ManorsBountyModItems.EMPTY_POPCORN_BUCKET.get()).copy();
+                    ItemStack _setstack = new ItemStack((ItemLike)ItemsPlain.EMPTY_POPCORN_BUCKET.get()).copy();
                     _setstack.setCount(1);
                     ItemHandlerHelper.giveItemToPlayer((Player)_player, (ItemStack)_setstack);
                 }
@@ -69,7 +70,7 @@ public class PopcornBucketEatingProcedure {
                     _ist.setDamageValue(0);
                 }
             }
-        } else if (itemstack.getItem() == ManorsBountyModItems.SALTED_POPCORN_BUCKET.get()) {
+        } else if (itemstack.getItem() == ItemsPlain.SALTED_POPCORN_BUCKET.get()) {
             if (itemstack.getDamageValue() == 17) {
                 _ist = itemstack;
                 if (_ist.hurt(1, RandomSource.create(), null)) {
@@ -78,7 +79,7 @@ public class PopcornBucketEatingProcedure {
                 }
                 if (entity instanceof Player) {
                     _player = (Player)entity;
-                    ItemStack _setstack = new ItemStack((ItemLike)ManorsBountyModItems.EMPTY_SALTED_POPCORN_BUCKET.get()).copy();
+                    ItemStack _setstack = new ItemStack((ItemLike)ItemsPlain.EMPTY_SALTED_POPCORN_BUCKET.get()).copy();
                     _setstack.setCount(1);
                     ItemHandlerHelper.giveItemToPlayer((Player)_player, (ItemStack)_setstack);
                 }

@@ -8,6 +8,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
+import com.besson.manors_bounty.init.BlocksPart4;
 
 public class CookedRiceItem
 extends Item {
@@ -20,11 +21,11 @@ extends Item {
     }
 
     public ItemStack getCraftingRemainingItem(ItemStack itemstack) {
-        return new ItemStack((ItemLike)ManorsBountyModBlocks.FRUITWOOD_BOWL.get());
+        return new ItemStack((ItemLike)BlocksPart4.FRUITWOOD_BOWL.get());
     }
 
     public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-        ItemStack retval = new ItemStack((ItemLike)ManorsBountyModBlocks.FRUITWOOD_BOWL.get());
+        ItemStack retval = new ItemStack((ItemLike)BlocksPart4.FRUITWOOD_BOWL.get());
         super.finishUsingItem(itemstack, world, entity);
         if (itemstack.isEmpty()) {
             return retval;

@@ -11,7 +11,7 @@ public class ManorsBountyModFuels {
     @SubscribeEvent
     public static void furnaceFuelBurnTimeEvent(FurnaceFuelBurnTimeEvent event) {
         ItemStack itemstack = event.getItemStack();
-        if (itemstack.getItem() == ManorsBountyModItems.CINDER.get()) {
+        if (itemstack.getItem() == ItemsPlain.CINDER.get()) {
             event.setBurnTime(30);
         }
     }
